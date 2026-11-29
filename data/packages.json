@@ -385716,6 +385716,95 @@
         "_attr": "diskhash",
         "_repo": "milahu"
     },
+    "nur.repos.milahu.displaylink-agree-eula": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "DL-7xxx, DL-6xxx, DL-5xxx, DL-41xx and DL-3x00 Driver for Linux",
+            "homepage": "https://www.displaylink.com/",
+            "hydraPlatforms": [],
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "displaylink",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "displaylink",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "DisplayLinkManager",
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/b2w5xp6kjll9sfyg6mk4hw7819ln1mjl-source/pkgs/by-name/di/displaylink/package.nix",
+                "line": 98
+            },
+            "name": "displaylink-6.3.0-48",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "i686-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/milahu/nur-packages/blob/HEAD/pkgs/by-name/di/displaylink/package.nix#L93",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "displaylink-6.3.0-48",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "displaylink",
+        "system": "x86_64-linux",
+        "version": "6.3.0-48",
+        "_attr": "displaylink-agree-eula",
+        "_repo": "milahu"
+    },
     "nur.repos.milahu.distribyted": {
         "meta": {
             "available": true,
@@ -392326,6 +392415,64 @@
         "system": "x86_64-linux",
         "version": "1.2.3",
         "_attr": "gtk-gnutella",
+        "_repo": "milahu"
+    },
+    "nur.repos.milahu.gtk2-broken": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "gtk+",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "gtk+",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "gtk+-2.24.33",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/milahu/nur-packages/blob/HEAD/pkgs/by-name/gt/gtk2/package.nix#L40",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "gtk+-2.24.33",
+        "outputName": "out",
+        "outputs": {
+            "dev": null,
+            "devdoc": null,
+            "out": null
+        },
+        "pname": "gtk+",
+        "system": "x86_64-linux",
+        "version": "2.24.33",
+        "_attr": "gtk2-broken",
         "_repo": "milahu"
     },
     "nur.repos.milahu.gumtree": {
@@ -435695,6 +435842,105 @@
         "_attr": "ricochet-refresh",
         "_repo": "milahu"
     },
+    "nur.repos.milahu.sane-frontends": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Scanner Access Now Easy",
+            "homepage": "http://www.sane-project.org/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "sane-frontends",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "sane-frontends",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "maintainers": [],
+            "name": "sane-frontends-1.0.14",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/milahu/nur-packages/blob/HEAD/pkgs/by-name/sa/sane-frontends/package.nix#L84",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "sane-frontends-1.0.14",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "sane-frontends",
+        "system": "x86_64-linux",
+        "version": "1.0.14",
+        "_attr": "sane-frontends",
+        "_repo": "milahu"
+    },
     "nur.repos.milahu.scribeocr": {
         "meta": {
             "available": true,
@@ -441953,189 +442199,6 @@
         "system": "x86_64-linux",
         "version": "2022-11-22",
         "_attr": "yacy",
-        "_repo": "milahu"
-    },
-    "nur.repos.milahu.yt-dlp": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/yt-dlp/yt-dlp/releases/tag/2024.07.25",
-            "description": "Command-line tool to download videos from YouTube.com and other sites (youtube-dl fork)",
-            "homepage": "https://github.com/yt-dlp/yt-dlp/",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "yt-dlp",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "yt-dlp",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "isBuildPythonPackage": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin",
-                "aarch64-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "The Unlicense",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "unlicense",
-                "spdxId": "Unlicense",
-                "url": "https://spdx.org/licenses/Unlicense.html"
-            },
-            "longDescription": "yt-dlp is a youtube-dl fork based on the now inactive youtube-dlc.\n\nyoutube-dl is a small, Python-based command-line program\nto download videos from YouTube.com and a few more sites.\nyoutube-dl is released to the public domain, which means\nyou can modify it, redistribute it or use it however you like.\n",
-            "mainProgram": "yt-dlp",
-            "maintainers": [
-                {
-                    "email": "mkg20001+nix@gmail.com",
-                    "github": "mkg20001",
-                    "githubId": 7735145,
-                    "keys": [
-                        {
-                            "fingerprint": "E90C BA34 55B3 6236 740C  038F 0D94 8CE1 9CF4 9C5F"
-                        }
-                    ],
-                    "matrix": "@mkg20001:matrix.org",
-                    "name": "Maciej Kr\u00fcger"
-                },
-                {
-                    "email": "sandro.jaeckel@gmail.com",
-                    "github": "SuperSandro2000",
-                    "githubId": 7258858,
-                    "matrix": "@sandro:supersandro.de",
-                    "name": "Sandro J\u00e4ckel"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/milahu/pkgs/tools/misc/yt-dlp/default.nix",
-                "line": 97
-            },
-            "name": "python3.14-yt-dlp-2024.07.25",
-            "nonTeamMaintainers": [
-                {
-                    "email": "mkg20001+nix@gmail.com",
-                    "github": "mkg20001",
-                    "githubId": 7735145,
-                    "keys": [
-                        {
-                            "fingerprint": "E90C BA34 55B3 6236 740C  038F 0D94 8CE1 9CF4 9C5F"
-                        }
-                    ],
-                    "matrix": "@mkg20001:matrix.org",
-                    "name": "Maciej Kr\u00fcger"
-                },
-                {
-                    "email": "sandro.jaeckel@gmail.com",
-                    "github": "SuperSandro2000",
-                    "githubId": 7258858,
-                    "matrix": "@sandro:supersandro.de",
-                    "name": "Sandro J\u00e4ckel"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin",
-                "aarch64-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/pkgs/tools/misc/yt-dlp/default.nix#L86",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "python3.14-yt-dlp-2024.07.25",
-        "outputName": "out",
-        "outputs": {
-            "dist": null,
-            "out": null
-        },
-        "pname": "python3.14-yt-dlp",
-        "system": "x86_64-linux",
-        "version": "2024.07.25",
-        "_attr": "yt-dlp",
         "_repo": "milahu"
     },
     "nur.repos.milahu.zenity": {
@@ -1015897,7 +1015960,7 @@
             },
             "mainProgram": "gridcraft",
             "maintainers": [],
-            "name": "gridcraft-0.19.1",
+            "name": "gridcraft-0.20.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1015915,14 +1015978,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gridcraft-0.19.1",
+        "name": "gridcraft-0.20.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gridcraft",
         "system": "x86_64-linux",
-        "version": "0.19.1",
+        "version": "0.20.0",
         "_attr": "gridcraft",
         "_repo": "uriotv"
     },
