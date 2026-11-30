@@ -106888,7 +106888,7 @@
             },
             "mainProgram": "rpcs3",
             "maintainers": [],
-            "name": "rpcs3-0.0.43-20652",
+            "name": "rpcs3-0.0.43-20674",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -106912,14 +106912,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rpcs3-0.0.43-20652",
+        "name": "rpcs3-0.0.43-20674",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rpcs3",
         "system": "x86_64-linux",
-        "version": "0.0.43-20652",
+        "version": "0.0.43-20674",
         "_attr": "rpcs3-bin",
         "_repo": "arch-fan"
     },
@@ -445162,19 +445162,95 @@
     "nur.repos.mio.antigravity-manager": {
         "meta": {
             "available": false,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
+            "broken": false,
+            "description": "Antigravity account switcher and quota monitor",
+            "downloadPage": "https://github.com/lbjlaq/Antigravity-Manager/releases",
+            "homepage": "https://github.com/lbjlaq/Antigravity-Manager",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "antigravity-manager",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "antigravity-manager",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
                     },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Creative Commons Attribution Non Commercial Share Alike 4.0",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "cc-by-nc-sa-40",
+                "spdxId": "CC-BY-NC-SA-4.0",
+                "url": "https://spdx.org/licenses/CC-BY-NC-SA-4.0.html"
+            },
+            "mainProgram": "antigravity-manager",
+            "maintainers": [],
+            "name": "antigravity-manager-0.0.6",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-darwin",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/an/antigravity-manager/release.nix#L41",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
                 }
             ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "antigravity-manager-0.0.6",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "antigravity-manager",
+        "system": "x86_64-linux",
+        "version": "0.0.6",
+        "_attr": "antigravity-manager",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.antigravity-tools": {
+        "meta": {
+            "available": false,
             "broken": false,
-            "description": "Antigravity account manager and switcher",
+            "description": "Antigravity account manager and AI protocol proxy",
             "downloadPage": "https://github.com/lbjlaq/Antigravity-Manager/releases",
             "homepage": "https://github.com/lbjlaq/Antigravity-Manager",
             "identifiers": {
@@ -445219,33 +445295,42 @@
             },
             "mainProgram": "antigravity-tools",
             "maintainers": [],
-            "name": "antigravity-tools-am-v0.0.6",
+            "name": "antigravity-tools-5.0.4",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
             "platforms": [
-                "aarch64-darwin"
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-darwin",
+                "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/an/antigravity-manager/package.nix#L77",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/an/antigravity-manager/release.nix#L41",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
                 }
             },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-tools-am-v0.0.6",
+        "name": "antigravity-tools-5.0.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "antigravity-tools-am-v0.0.6",
+        "pname": "antigravity-tools",
         "system": "x86_64-linux",
-        "version": "",
-        "_attr": "antigravity-manager",
+        "version": "5.0.4",
+        "_attr": "antigravity-tools",
         "_repo": "mio"
     },
     "nur.repos.mio.anyps5": {
