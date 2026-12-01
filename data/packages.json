@@ -208804,7 +208804,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5263",
+            "name": "magpie-0.1.5291",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -208830,14 +208830,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5263",
+        "name": "magpie-0.1.5291",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5263",
+        "version": "0.1.5291",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -376981,7 +376981,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/yaasm.nix",
                 "line": 36
             },
-            "name": "yaasm-0-unstable-2026-11-30",
+            "name": "yaasm-0-unstable-2026-12-01",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -377038,14 +377038,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "yaasm-0-unstable-2026-11-30",
+        "name": "yaasm-0-unstable-2026-12-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "yaasm",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-30",
+        "version": "0-unstable-2026-12-01",
         "_attr": "yaasm",
         "_repo": "merrkry"
     },
@@ -439099,6 +439099,167 @@
         "system": "x86_64-linux",
         "version": "2.0.12",
         "_attr": "swig2",
+        "_repo": "milahu"
+    },
+    "nur.repos.milahu.tagspaces": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/tagspaces/tagspaces/blob/70e2b93b024de912e53ea2835adad4e7ac1b1156/CHANGELOG.md",
+            "description": "Document manager with tagging support",
+            "homepage": "https://github.com/tagspaces/tagspaces",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tagspaces",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tagspaces",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "tagspaces",
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/milahu/pkgs/by-name/ta/tagspaces/package.nix",
+                "line": 291
+            },
+            "name": "tagspaces-6.14.3",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/pkgs/by-name/ta/tagspaces/package.nix#L287",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "tagspaces-6.14.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "tagspaces",
+        "system": "x86_64-linux",
+        "version": "6.14.3",
+        "_attr": "tagspaces",
         "_repo": "milahu"
     },
     "nur.repos.milahu.tap-bpm-cli": {
@@ -558874,7 +559035,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ks/ksh93/package.nix",
                 "line": 93
             },
-            "name": "ksh93-1.0.10-unstable-2026-11-29",
+            "name": "ksh93-1.0.10-unstable-2026-12-01",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -558944,14 +559105,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ksh93-1.0.10-unstable-2026-11-29",
+        "name": "ksh93-1.0.10-unstable-2026-12-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ksh93",
         "system": "x86_64-linux",
-        "version": "1.0.10-unstable-2026-11-29",
+        "version": "1.0.10-unstable-2026-12-01",
         "_attr": "ksh93",
         "_repo": "prince213"
     },
@@ -725242,7 +725403,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.52.0",
+            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.53.0",
             "description": "MCP server for controlling a real iPhone via macOS iPhone Mirroring",
             "downloadPage": "https://github.com/jfarcand/mirroir-mcp/releases",
             "homepage": "https://mirroir.dev/",
@@ -725306,7 +725467,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/mi/mirroir-mcp/package.nix",
                 "line": 52
             },
-            "name": "mirroir-mcp-0.52.0",
+            "name": "mirroir-mcp-0.53.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -725332,14 +725493,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mirroir-mcp-0.52.0",
+        "name": "mirroir-mcp-0.53.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mirroir-mcp",
         "system": "x86_64-linux",
-        "version": "0.52.0",
+        "version": "0.53.0",
         "_attr": "mirroir-mcp",
         "_repo": "prince213"
     },
@@ -729006,7 +729167,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.0",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.1",
             "description": "LLM gateway",
             "downloadPage": "https://github.com/TokenFlux/TokenRouter/releases",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
@@ -729082,7 +729243,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 122
             },
-            "name": "tokenrouter-0.8.0",
+            "name": "tokenrouter-0.8.1",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -729137,14 +729298,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.8.0",
+        "name": "tokenrouter-0.8.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.8.0",
+        "version": "0.8.1",
         "_attr": "tokenrouter",
         "_repo": "prince213"
     },
@@ -976106,7 +976267,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "op-broker-0.1.1",
+            "name": "op-broker-0.2.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -976133,14 +976294,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "op-broker-0.1.1",
+        "name": "op-broker-0.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "op-broker",
         "system": "x86_64-linux",
-        "version": "0.1.1",
+        "version": "0.2.0",
         "_attr": "op-broker",
         "_repo": "sylr"
     },
@@ -979003,6 +979164,116 @@
         "system": "x86_64-linux",
         "version": "0.4.1",
         "_attr": "jakym",
+        "_repo": "szanko"
+    },
+    "nur.repos.szanko.knime": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Data analytics, reporting and integration platform",
+            "homepage": "https://www.knime.com/knime-analytics-platform",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "knime",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "knime",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU General Public License v3.0 only",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "gpl3Only",
+                    "spdxId": "GPL-3.0-only",
+                    "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Eclipse Public License 2.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "epl20",
+                    "spdxId": "EPL-2.0",
+                    "url": "https://spdx.org/licenses/EPL-2.0.html"
+                }
+            ],
+            "longDescription": "KNIME Analytics Platform is the open source software for creating data-science\nworkflows via a visual drag-and-drop node editor. It provides hundreds of nodes\nfor data I/O, transformation, analysis, and visualization.\n",
+            "mainProgram": "knime",
+            "maintainers": [
+                {
+                    "email": "szanko_dev@proton.me",
+                    "github": "SZanko",
+                    "githubId": 38001059,
+                    "name": "Stefan Zanko"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/szanko/pkgs/knime/default.nix",
+                "line": 139
+            },
+            "name": "knime-5.12.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "szanko_dev@proton.me",
+                    "github": "SZanko",
+                    "githubId": 38001059,
+                    "name": "Stefan Zanko"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/szanko/pkgs/knime/default.nix#L128",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "knime-5.12.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "knime",
+        "system": "x86_64-linux",
+        "version": "5.12.0",
+        "_attr": "knime",
         "_repo": "szanko"
     },
     "nur.repos.szanko.mmio": {
@@ -1136438,7 +1136709,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.5262",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.5290",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1136495,7 +1136766,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 145
             },
-            "name": "magpie-0.1.5262",
+            "name": "magpie-0.1.5290",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1136539,14 +1136810,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5262",
+        "name": "magpie-0.1.5290",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5262",
+        "version": "0.1.5290",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
