@@ -321092,8 +321092,19 @@
     "nur.repos.jimmywang0417.cc-switch": {
         "meta": {
             "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
             "broken": false,
-            "description": "All-in-One Assistant for Claude Code, Codex & Gemini CLI",
+            "description": "CC Switch with a configurable Linux tray Quick Panel",
             "homepage": "https://github.com/farion1231/cc-switch",
             "identifiers": {
                 "cpeParts": {
@@ -321145,19 +321156,13 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/cc-switch/default.nix#L89",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/cc-switch/default.nix#L97",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
                 }
             },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
             "unfree": false,
             "unsupported": false
         },
@@ -321170,94 +321175,6 @@
         "system": "x86_64-linux",
         "version": "4.0.40",
         "_attr": "cc-switch",
-        "_repo": "jimmywang0417"
-    },
-    "nur.repos.jimmywang0417.cc-switch-no-quick-panel": {
-        "meta": {
-            "available": true,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
-                    },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
-                }
-            ],
-            "broken": false,
-            "description": "CC Switch with its native Linux tray menu and no quick panel entry",
-            "homepage": "https://github.com/farion1231/cc-switch",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "cc-switch-no-quick-panel",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "cc-switch-no-quick-panel",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "cc-switch",
-            "maintainers": [],
-            "name": "cc-switch-no-quick-panel-4.0.39",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/cc-switch-no-quick-panel/default.nix#L93",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "cc-switch-no-quick-panel-4.0.39",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "cc-switch-no-quick-panel",
-        "system": "x86_64-linux",
-        "version": "4.0.39",
-        "_attr": "cc-switch-no-quick-panel",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.claude-cage": {
