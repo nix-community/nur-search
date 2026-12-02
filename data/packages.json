@@ -233563,6 +233563,175 @@
         "_attr": "kiri",
         "_repo": "elzorrorebelde"
     },
+    "nur.repos.elzorrorebelde.media-rpc": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Discord Rich Presence client for Jellyfin, Audiobookshelf and Navidrome",
+            "homepage": "https://github.com/MakD/media-rpc",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "media-rpc",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "media-rpc",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "media-rpc polls your Jellyfin, Audiobookshelf or Navidrome instance and\npublishes what is currently playing as Discord Rich Presence, including\ncover art, timestamps and links. It talks to Discord either through the\nlocal RPC socket or through the gateway.\n\nThe main script lives in $out/share/media-rpc. Configuration is read from\n$XDG_CONFIG_HOME/media-rpc/env (a dotenv file) and caches are stored in\n$XDG_CACHE_HOME/media-rpc.\n",
+            "mainProgram": "media-rpc",
+            "maintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/media-rpc/default.nix",
+                "line": 106
+            },
+            "name": "media-rpc-unstable-2026-11-11",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "x86_64-solaris",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/media-rpc/default.nix#L93",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "media-rpc-unstable-2026-11-11",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "media-rpc-unstable",
+        "system": "x86_64-linux",
+        "version": "2026-11-11",
+        "_attr": "media-rpc",
+        "_repo": "elzorrorebelde"
+    },
     "nur.repos.elzorrorebelde.mkpsxiso": {
         "meta": {
             "available": true,
@@ -329774,7 +329943,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/k3a/pkgs/ib-tws/default.nix",
                 "line": 161
             },
-            "name": "ib-tws-10.53.1a",
+            "name": "ib-tws-10.53.1b",
             "nonTeamMaintainers": [
                 {
                     "email": "git+nix@catmail.app",
@@ -329794,14 +329963,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ib-tws-10.53.1a",
+        "name": "ib-tws-10.53.1b",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ib-tws",
         "system": "x86_64-linux",
-        "version": "10.53.1a",
+        "version": "10.53.1b",
         "_attr": "ib-tws",
         "_repo": "k3a"
     },
@@ -357827,7 +357996,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lmdevv/pkgs/code-cursor/default.nix",
                 "line": 93
             },
-            "name": "cursor-3.32.24",
+            "name": "cursor-3.32.25",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -357852,14 +358021,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "cursor-3.32.24",
+        "name": "cursor-3.32.25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cursor",
         "system": "x86_64-linux",
-        "version": "3.32.24",
+        "version": "3.32.25",
         "_attr": "code-cursor",
         "_repo": "lmdevv"
     },
@@ -483854,6 +484023,226 @@
         "_attr": "privacy-badger",
         "_repo": "mio"
     },
+    "nur.repos.mio.projectdodo": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Nycolazs/ProjectDodo/commits/main",
+            "description": "Native Animal Crossing: New Horizons recompilation launcher",
+            "homepage": "https://github.com/Nycolazs/ProjectDodo",
+            "hydraPlatforms": [],
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "projectdodo",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "projectdodo",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Project Dodo is a native recompilation of Animal Crossing: New Horizons.\nThis package builds its launcher, its player and its game-folder\npreparation from source. The game's own recompiled code and data come\nfrom the user's own dump: the launcher prepares them locally into a game\nfolder, which the player built here runs; nothing derived from the game\nis included in this package or built by Nix.\n",
+            "mainProgram": "acnhrecomp",
+            "maintainers": [],
+            "name": "projectdodo-0.12.1-unstable-2026-12-01",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo/package.nix#L404",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "projectdodo-0.12.1-unstable-2026-12-01",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "projectdodo",
+        "system": "x86_64-linux",
+        "version": "0.12.1-unstable-2026-12-01",
+        "_attr": "projectdodo",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.projectdodo-launcher": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Nycolazs/ProjectDodo/commits/main",
+            "description": "Native Animal Crossing: New Horizons recompilation launcher",
+            "homepage": "https://github.com/Nycolazs/ProjectDodo",
+            "hydraPlatforms": [],
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "projectdodo",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "projectdodo",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Project Dodo is a native recompilation of Animal Crossing: New Horizons.\nThis package builds its launcher, its player and its game-folder\npreparation from source. The game's own recompiled code and data come\nfrom the user's own dump: the launcher prepares them locally into a game\nfolder, which the player built here runs; nothing derived from the game\nis included in this package or built by Nix.\n",
+            "mainProgram": "acnhrecomp",
+            "maintainers": [],
+            "name": "projectdodo-0.12.1-unstable-2026-12-01",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo/package.nix#L404",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "projectdodo-0.12.1-unstable-2026-12-01",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "projectdodo",
+        "system": "x86_64-linux",
+        "version": "0.12.1-unstable-2026-12-01",
+        "_attr": "projectdodo-launcher",
+        "_repo": "mio"
+    },
     "nur.repos.mio.prospect-mail": {
         "meta": {
             "available": true,
@@ -521478,7 +521867,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/lmfpd/default.nix",
                 "line": 55
             },
-            "name": "lmfpd-0.0.1796110565419",
+            "name": "lmfpd-0.0.1796221457071",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -521497,14 +521886,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lmfpd-0.0.1796110565419",
+        "name": "lmfpd-0.0.1796221457071",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lmfpd",
         "system": "x86_64-linux",
-        "version": "0.0.1796110565419",
+        "version": "0.0.1796221457071",
         "_attr": "lmfpd",
         "_repo": "mzwing"
     },
@@ -521512,7 +521901,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.100",
+            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.102",
             "description": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit",
             "homepage": "https://github.com/cortexkit/magic-context",
             "identifiers": {
@@ -521566,7 +521955,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/magic-context/default.nix",
                 "line": 47
             },
-            "name": "magic-context-0.49.100",
+            "name": "magic-context-0.49.102",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -521585,14 +521974,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.100",
+        "name": "magic-context-0.49.102",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.100",
+        "version": "0.49.102",
         "_attr": "magic-context",
         "_repo": "mzwing"
     },
@@ -522005,7 +522394,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/obelisk/default.nix",
                 "line": 45
             },
-            "name": "obelisk-0.3.2",
+            "name": "obelisk-0.4.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -522024,14 +522413,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "obelisk-0.3.2",
+        "name": "obelisk-0.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "obelisk",
         "system": "x86_64-linux",
-        "version": "0.3.2",
+        "version": "0.4.0",
         "_attr": "obelisk",
         "_repo": "mzwing"
     },
