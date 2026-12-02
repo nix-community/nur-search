@@ -277068,7 +277068,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "shopware-cli-0.22.0",
+            "name": "shopware-cli-0.22.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -277095,14 +277095,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "shopware-cli-0.22.0",
+        "name": "shopware-cli-0.22.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "shopware-cli",
         "system": "x86_64-linux",
-        "version": "0.22.0",
+        "version": "0.22.1",
         "_attr": "shopware-cli",
         "_repo": "friendsofshopware"
     },
@@ -462067,7 +462067,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/do/doaxvb-re/package.nix#L74",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/do/doaxvb-re/package.nix#L78",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -503205,6 +503205,260 @@
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
+    "nur.repos.moraxyc.crossdesk": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/kunkundi/crossdesk/releases/tag/v1.7.8-1-20261201",
+            "description": "Lightweight cross-platform remote desktop software",
+            "homepage": "https://github.com/kunkundi/crossdesk",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "crossdesk",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "crossdesk",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "crossdesk",
+            "maintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
+                "line": 230
+            },
+            "name": "crossdesk-1.7.8-1-20261201",
+            "nonTeamMaintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix#L226",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "crossdesk-1.7.8-1-20261201",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "crossdesk",
+        "system": "x86_64-linux",
+        "version": "1.7.8-1-20261201",
+        "_attr": "crossdesk",
+        "_repo": "moraxyc"
+    },
+    "nur.repos.moraxyc.crossdesk-server": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.43",
+            "description": "Signaling server for the CrossDesk remote desktop",
+            "homepage": "https://github.com/kunkundi/crossdesk-server",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "crossdesk-server",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "crossdesk-server",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Lesser General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "lgpl3Only",
+                "spdxId": "LGPL-3.0-only",
+                "url": "https://spdx.org/licenses/LGPL-3.0-only.html"
+            },
+            "mainProgram": "crossdesk_server",
+            "maintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix",
+                "line": 145
+            },
+            "name": "crossdesk-server-1.1.43",
+            "nonTeamMaintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix#L141",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "crossdesk-server-1.1.43",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "crossdesk-server",
+        "system": "x86_64-linux",
+        "version": "1.1.43",
+        "_attr": "crossdesk-server",
+        "_repo": "moraxyc"
+    },
     "nur.repos.moraxyc.dae": {
         "meta": {
             "available": true,
@@ -512518,6 +512772,134 @@
         "system": "x86_64-linux",
         "version": "2026-11-30",
         "_attr": "sing-rules-geo",
+        "_repo": "moraxyc"
+    },
+    "nur.repos.moraxyc.slint-cpp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/slint-ui/slint/blob/v1.19.1/CHANGELOG.md",
+            "description": "C++ API of the Slint declarative GUI toolkit",
+            "homepage": "https://slint.dev",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "slint-cpp",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "slint-cpp",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU General Public License v3.0 only",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "gpl3Only",
+                    "spdxId": "GPL-3.0-only",
+                    "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+                }
+            ],
+            "maintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/sl/slint-cpp/package.nix",
+                "line": 106
+            },
+            "name": "slint-cpp-1.19.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/moraxyc/pkgs/by-name/sl/slint-cpp/package.nix#L102",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "slint-cpp-1.19.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "slint-cpp",
+        "system": "x86_64-linux",
+        "version": "1.19.1",
+        "_attr": "slint-cpp",
         "_repo": "moraxyc"
     },
     "nur.repos.moraxyc.subconverter": {
