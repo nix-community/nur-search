@@ -19657,7 +19657,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5275",
+            "name": "magpie-0.1.5428",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -19675,14 +19675,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5275",
+        "name": "magpie-0.1.5428",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5275",
+        "version": "0.1.5428",
         "_attr": "magpie",
         "_repo": "Emin017"
     },
@@ -206353,6 +206353,132 @@
         "system": "x86_64-linux",
         "version": "0.99",
         "_attr": "astrometry-net",
+        "_repo": "congee"
+    },
+    "nur.repos.congee.ccometixline": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/Haleclipse/CCometixLine/blob/v2.0.1/CHANGELOG.md",
+            "description": "Claude Code status line written in Rust",
+            "homepage": "https://github.com/Haleclipse/CCometixLine",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "ccometixline",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "ccometixline",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "ccline",
+            "maintainers": [],
+            "name": "ccometixline-2.0.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/congee/pkgs/ccometixline/default.nix#L34",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "ccometixline-2.0.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "ccometixline",
+        "system": "x86_64-linux",
+        "version": "2.0.1",
+        "_attr": "ccometixline",
         "_repo": "congee"
     },
     "nur.repos.congee.engram": {
@@ -502870,7 +502996,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.11",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.12",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -502947,7 +503073,7 @@
                 "file": "/nix/store/r88gxcdviidyc9y0fgq4gnpfigl7z6bg-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.11",
+            "name": "cliproxyapi-8.1.12",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -503016,14 +503142,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.11",
+        "name": "cliproxyapi-8.1.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.11",
+        "version": "8.1.12",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
