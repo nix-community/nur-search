@@ -211851,7 +211851,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5365",
+            "name": "magpie-0.1.5403",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -211877,14 +211877,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5365",
+        "name": "magpie-0.1.5403",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5365",
+        "version": "0.1.5403",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -462006,6 +462006,94 @@
         "_attr": "discordchatexporter-desktop_patched",
         "_repo": "mio"
     },
+    "nur.repos.mio.doaxvb-re": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/NoRain211/doaxvb-re/releases/tag/v0.8.1",
+            "description": "Native DOAXVB recompilation built from a supplied Xbox ISO",
+            "homepage": "https://github.com/NoRain211/doaxvb-re",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "doaxvb-re",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "doaxvb-re",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Recompiles Dead or Alive Xtreme Beach Volleyball from a user-supplied\nUSA game ISO during the Nix build. Supply the ISO as the package argument\n`isoFile`; the resulting derivation contains the compiled game runner.\n",
+            "mainProgram": "doaxvb-re",
+            "maintainers": [],
+            "name": "doaxvb-re-0.8.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "x86_64-darwin",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/do/doaxvb-re/package.nix#L74",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "doaxvb-re-0.8.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "doaxvb-re",
+        "system": "x86_64-linux",
+        "version": "0.8.1",
+        "_attr": "doaxvb-re",
+        "_repo": "mio"
+    },
     "nur.repos.mio.doaxvb-re-launcher": {
         "meta": {
             "available": true,
@@ -518776,6 +518864,98 @@
         "_attr": "autocli",
         "_repo": "mzwing"
     },
+    "nur.repos.mzwing.bakamusic": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Zencok/BakaMusic/releases/tag/v1.9.7",
+            "description": "Plugin-based, customizable, ad-free music player",
+            "homepage": "https://github.com/Zencok/BakaMusic",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "bakamusic",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "bakamusic",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "bakamusic",
+            "maintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/bakamusic/default.nix",
+                "line": 353
+            },
+            "name": "bakamusic-1.9.7",
+            "nonTeamMaintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mzwing/pkgs/bakamusic/default.nix#L348",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bakamusic-1.9.7",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bakamusic",
+        "system": "x86_64-linux",
+        "version": "1.9.7",
+        "_attr": "bakamusic",
+        "_repo": "mzwing"
+    },
     "nur.repos.mzwing.caddy-naive": {
         "meta": {
             "available": true,
@@ -519407,7 +519587,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.25.0",
+            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.25.3",
             "description": "CNB CLI is the command line tool of CNB platform OpenAPI",
             "homepage": "https://docs.cnb.cool/zh/develops/cnb-cli.html",
             "identifiers": {
@@ -519461,7 +519641,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/cnb-cli/default.nix",
                 "line": 42
             },
-            "name": "cnb-cli-1.25.0",
+            "name": "cnb-cli-1.25.3",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -519480,14 +519660,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cnb-cli-1.25.0",
+        "name": "cnb-cli-1.25.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cnb-cli",
         "system": "x86_64-linux",
-        "version": "1.25.0",
+        "version": "1.25.3",
         "_attr": "cnb-cli",
         "_repo": "mzwing"
     },
@@ -520744,7 +520924,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.97",
+            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.100",
             "description": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit",
             "homepage": "https://github.com/cortexkit/magic-context",
             "identifiers": {
@@ -520798,7 +520978,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/magic-context/default.nix",
                 "line": 47
             },
-            "name": "magic-context-0.49.97",
+            "name": "magic-context-0.49.100",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -520817,14 +520997,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.97",
+        "name": "magic-context-0.49.100",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.97",
+        "version": "0.49.100",
         "_attr": "magic-context",
         "_repo": "mzwing"
     },
