@@ -450427,116 +450427,6 @@
         "_attr": "sshrm",
         "_repo": "minegameYTB"
     },
-    "nur.repos.mio.acnhrecomp": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/Nycolazs/ACNHRecomp/releases/tag/v0.12.1",
-            "description": "Native PC port of Animal Crossing: New Horizons (launcher)",
-            "homepage": "https://github.com/Nycolazs/ACNHRecomp",
-            "hydraPlatforms": [],
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "acnhrecomp",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "acnhrecomp",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU General Public License v3.0 or later",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl3Plus",
-                "spdxId": "GPL-3.0-or-later",
-                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
-            },
-            "longDescription": "ACNHRecomp is a native recompilation of Animal Crossing: New Horizons.\nThis package builds the from-source launcher, which prepares the game\nfrom the user's own extracted game files; the game's recompiled code is\nnot included and cannot be built without those files.\n",
-            "mainProgram": "acnhrecomp",
-            "maintainers": [],
-            "name": "acnhrecomp-0.12.1",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ac/acnhrecomp/package.nix#L139",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "sourceProvenance": [
-                {
-                    "isSource": true,
-                    "shortName": "fromSource"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "acnhrecomp-0.12.1",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "acnhrecomp",
-        "system": "x86_64-linux",
-        "version": "0.12.1",
-        "_attr": "acnhrecomp",
-        "_repo": "mio"
-    },
     "nur.repos.mio.adobe-acrobat-reader": {
         "meta": {
             "available": false,
@@ -483354,6 +483244,116 @@
         "system": "x86_64-linux",
         "version": "2026.9.15",
         "_attr": "privacy-badger",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.projectdodo": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Nycolazs/ProjectDodo/commits/main",
+            "description": "Native Animal Crossing: New Horizons recompilation launcher",
+            "homepage": "https://github.com/Nycolazs/ProjectDodo",
+            "hydraPlatforms": [],
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "projectdodo",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "projectdodo",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Project Dodo is a native recompilation of Animal Crossing: New Horizons.\nThis package builds its launcher from source. The launcher can prepare a\nplayable build from the user's own extracted game files; game-derived\ncode is generated locally by the launcher and is not included here.\n",
+            "mainProgram": "acnhrecomp",
+            "maintainers": [],
+            "name": "projectdodo-0.12.1-unstable-2026-12-01",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo/package.nix#L164",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "projectdodo-0.12.1-unstable-2026-12-01",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "projectdodo",
+        "system": "x86_64-linux",
+        "version": "0.12.1-unstable-2026-12-01",
+        "_attr": "projectdodo",
         "_repo": "mio"
     },
     "nur.repos.mio.prospect-mail": {
@@ -518570,98 +518570,6 @@
         "system": "x86_64-linux",
         "version": "0.3.8",
         "_attr": "autocli",
-        "_repo": "mzwing"
-    },
-    "nur.repos.mzwing.bakamusic": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/Zencok/BakaMusic/releases/tag/v1.9.7",
-            "description": "Plugin-based, customizable, ad-free music player",
-            "homepage": "https://github.com/Zencok/BakaMusic",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "bakamusic",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "bakamusic",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU Affero General Public License v3.0 only",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "agpl3Only",
-                "spdxId": "AGPL-3.0-only",
-                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
-            },
-            "mainProgram": "bakamusic",
-            "maintainers": [
-                {
-                    "name": "mzwing"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 7,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/bakamusic/default.nix",
-                "line": 345
-            },
-            "name": "bakamusic-1.9.7",
-            "nonTeamMaintainers": [
-                {
-                    "name": "mzwing"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mzwing/pkgs/bakamusic/default.nix#L340",
-            "problems": {},
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "bakamusic-1.9.7",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "bakamusic",
-        "system": "x86_64-linux",
-        "version": "1.9.7",
-        "_attr": "bakamusic",
         "_repo": "mzwing"
     },
     "nur.repos.mzwing.caddy-naive": {
