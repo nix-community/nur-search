@@ -47686,7 +47686,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/claude-code/default.nix",
                 "line": 56
             },
-            "name": "claude-code-2.1.330",
+            "name": "claude-code-2.1.334",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -47711,14 +47711,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "claude-code-2.1.330",
+        "name": "claude-code-2.1.334",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-code",
         "system": "x86_64-linux",
-        "version": "2.1.330",
+        "version": "2.1.334",
         "_attr": "claude-code",
         "_repo": "Sittymin"
     },
@@ -47774,7 +47774,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/claude-desktop/default.nix",
                 "line": 241
             },
-            "name": "claude-desktop-6.28899.6",
+            "name": "claude-desktop-18.19841.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -47799,14 +47799,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "claude-desktop-6.28899.6",
+        "name": "claude-desktop-18.19841.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-desktop",
         "system": "x86_64-linux",
-        "version": "6.28899.6",
+        "version": "18.19841.1",
         "_attr": "claude-desktop",
         "_repo": "Sittymin"
     },
@@ -242131,7 +242131,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/falconprogrammer/pkgs/spec-kit/default.nix",
                 "line": 55
             },
-            "name": "spec-kit-1.4.6",
+            "name": "spec-kit-1.4.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -242179,7 +242179,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "spec-kit-1.4.6",
+        "name": "spec-kit-1.4.7",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -242187,7 +242187,7 @@
         },
         "pname": "spec-kit",
         "system": "x86_64-linux",
-        "version": "1.4.6",
+        "version": "1.4.7",
         "_attr": "spec-kit",
         "_repo": "falconprogrammer"
     },
@@ -479891,7 +479891,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Notepad++ (official Windows build, run with Raven)",
+            "description": "Notepad++ (MinGW UCRT source build, run with Raven)",
             "homepage": "https://notepad-plus-plus.org/",
             "identifiers": {
                 "cpeParts": {
@@ -479933,7 +479933,7 @@
                 "spdxId": "GPL-3.0-or-later",
                 "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
             },
-            "longDescription": "Stages the official Notepad++ portable x64 build into a Raven prefix and\nlaunches it with raven --run-process. Raven currently targets the MSVC\nWindows builds (MinGW PEs need msvcrt exports Raven does not provide yet).\nOverride the prefix with RAVEN_PREFIX.\n",
+            "longDescription": "Cross-compiles Notepad++ from source with MinGW-w64 and UCRT, stages it into\na Raven prefix, and launches it with Raven. Override the prefix with\nRAVEN_PREFIX.\n",
             "mainProgram": "notepad-plus-plus-raven",
             "maintainers": [
                 "maydayv7"
@@ -479941,7 +479941,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/no/notepad-plus-plus-raven/package.nix",
-                "line": 125
+                "line": 100
             },
             "name": "notepad-plus-plus-raven-8.9.9.1",
             "nonTeamMaintainers": [
@@ -479953,7 +479953,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/no/notepad-plus-plus-raven/package.nix#L117",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/no/notepad-plus-plus-raven/package.nix#L93",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -484824,7 +484824,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L404",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L470",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -484934,7 +484934,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L404",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L470",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -486152,7 +486152,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/ra/raven/package.nix",
-                "line": 383
+                "line": 392
             },
             "name": "raven-0-unstable-2026-11-30",
             "nonTeamMaintainers": [],
@@ -486162,7 +486162,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ra/raven/package.nix#L367",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ra/raven/package.nix#L376",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1019851,7 +1019851,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/duckdb/duckdb/releases/tag/v2.0.0",
+            "changelog": "https://github.com/duckdb/duckdb/releases/tag/v2.0.1",
             "description": "Embeddable SQL OLAP Database Management System",
             "homepage": "https://duckdb.org/",
             "identifiers": {
@@ -1019908,7 +1019908,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/trev/packages/duckdb/default.nix",
                 "line": 630
             },
-            "name": "duckdb-2.0.0",
+            "name": "duckdb-2.0.1",
             "nonTeamMaintainers": [
                 {
                     "email": "me@trev.xyz",
@@ -1020006,7 +1020006,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "duckdb-2.0.0",
+        "name": "duckdb-2.0.1",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -1020015,7 +1020015,7 @@
         },
         "pname": "duckdb",
         "system": "x86_64-linux",
-        "version": "2.0.0",
+        "version": "2.0.1",
         "_attr": "duckdb",
         "_repo": "trev"
     },
