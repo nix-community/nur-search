@@ -3784,7 +3784,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Adamekka/pkgs/chatgpt/default.nix",
                 "line": 23
             },
-            "name": "chatgpt-26.1120.50957",
+            "name": "chatgpt-26.1123.101703",
             "nonTeamMaintainers": [
                 {
                     "github": "Adamekka",
@@ -3810,14 +3810,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1120.50957",
+        "name": "chatgpt-26.1123.101703",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1120.50957",
+        "version": "26.1123.101703",
         "_attr": "chatgpt",
         "_repo": "Adamekka"
     },
@@ -212118,7 +212118,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5480",
+            "name": "magpie-0.1.5507",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -212144,14 +212144,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5480",
+        "name": "magpie-0.1.5507",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5480",
+        "version": "0.1.5507",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -474366,7 +474366,7 @@
             "platforms": [
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/la/launchnext/package.nix#L120",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/la/launchnext/package.nix#L121",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -479098,6 +479098,113 @@
         "system": "x86_64-linux",
         "version": "0.3.0",
         "_attr": "nearme",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.nectarlink": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Connect an Android phone with a desktop computer",
+            "homepage": "https://github.com/thtbee/nectarlink",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nectarlink",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nectarlink",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "nectarlink-desktop",
+            "maintainers": [],
+            "name": "nectarlink-0.1.6",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ne/nectarlink/package.nix#L142",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "nectarlink-0.1.6",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nectarlink",
+        "system": "x86_64-linux",
+        "version": "0.1.6",
+        "_attr": "nectarlink",
         "_repo": "mio"
     },
     "nur.repos.mio.needy-girl-overdose-theme": {
@@ -488407,6 +488514,127 @@
         "system": "x86_64-linux",
         "version": "1.3.3",
         "_attr": "ryubing_patched",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.s-vhs": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Scriptable terminal recorder using tmux and asciinema",
+            "homepage": "https://github.com/dimk90/s-vhs",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "s-vhs",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "s-vhs",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "s-vhs.sh",
+            "maintainers": [],
+            "name": "s-vhs-0.7.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "x86_64-solaris",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sv/s-vhs/package.nix#L43",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "s-vhs-0.7.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "s-vhs",
+        "system": "x86_64-linux",
+        "version": "0.7.2",
+        "_attr": "s-vhs",
         "_repo": "mio"
     },
     "nur.repos.mio.sem-cli": {
@@ -566359,7 +566587,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v46.1.0/packages/pi-permission-system/CHANGELOG.md",
+            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v46.1.1/packages/pi-permission-system/CHANGELOG.md",
             "description": "Permission enforcement extension for the Pi coding agent",
             "downloadPage": "https://github.com/gotgenes/pi-packages/releases",
             "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system",
@@ -566422,7 +566650,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/go/gotgenes-pi-permission-system/package.nix",
                 "line": 65
             },
-            "name": "gotgenes-pi-permission-system-46.1.0",
+            "name": "gotgenes-pi-permission-system-46.1.1",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -566468,14 +566696,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gotgenes-pi-permission-system-46.1.0",
+        "name": "gotgenes-pi-permission-system-46.1.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gotgenes-pi-permission-system",
         "system": "x86_64-linux",
-        "version": "46.1.0",
+        "version": "46.1.1",
         "_attr": "gotgenes-pi-permission-system",
         "_repo": "prince213"
     },
@@ -567176,7 +567404,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/teras/Jubler/blob/v11.0.0-alpha/Changelog.md",
+            "changelog": "https://github.com/teras/Jubler/blob/v11.0.0-alpha2/Changelog.md",
             "description": "Subtitle editor for text-based subtitles",
             "downloadPage": "https://github.com/teras/Jubler/releases",
             "homepage": "https://jubler.org/",
@@ -567238,9 +567466,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ju/jubler/package.nix",
-                "line": 84
+                "line": 80
             },
-            "name": "jubler-11.0.0-alpha",
+            "name": "jubler-11.0.0-alpha2",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -567285,19 +567513,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ju/jubler/package.nix#L79",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ju/jubler/package.nix#L75",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "jubler-11.0.0-alpha",
+        "name": "jubler-11.0.0-alpha2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "jubler",
         "system": "x86_64-linux",
-        "version": "11.0.0-alpha",
+        "version": "11.0.0-alpha2",
         "_attr": "jubler",
         "_repo": "prince213"
     },
@@ -735375,7 +735603,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.70.4/packages/pi-usage/CHANGELOG.md",
+            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.70.5/packages/pi-usage/CHANGELOG.md",
             "description": "Pi extension that shows current-account usage and DeepSeek API balance for supported providers",
             "downloadPage": "https://github.com/narumiruna/pi-extensions/releases",
             "homepage": "https://github.com/narumiruna/pi-extensions/tree/main/packages/pi-usage",
@@ -735438,7 +735666,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/na/narumitw-pi-usage/package.nix",
                 "line": 48
             },
-            "name": "narumitw-pi-usage-0.70.4",
+            "name": "narumitw-pi-usage-0.70.5",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -735484,14 +735712,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "narumitw-pi-usage-0.70.4",
+        "name": "narumitw-pi-usage-0.70.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "narumitw-pi-usage",
         "system": "x86_64-linux",
-        "version": "0.70.4",
+        "version": "0.70.5",
         "_attr": "narumitw-pi-usage",
         "_repo": "prince213"
     },
@@ -735945,7 +736173,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/pi/pi-claude-code-ui/package.nix",
                 "line": 39
             },
-            "name": "pi-claude-code-ui-1.0.114",
+            "name": "pi-claude-code-ui-1.0.115",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -735991,14 +736219,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-claude-code-ui-1.0.114",
+        "name": "pi-claude-code-ui-1.0.115",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-claude-code-ui",
         "system": "x86_64-linux",
-        "version": "1.0.114",
+        "version": "1.0.115",
         "_attr": "pi-claude-code-ui",
         "_repo": "prince213"
     },
@@ -738906,7 +739134,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/CyrilPeng/Venera-Next/blob/v1.18.6/CHANGELOG.md",
+            "changelog": "https://github.com/CyrilPeng/Venera-Next/blob/v1.19.0/CHANGELOG.md",
             "description": "Comic reader",
             "downloadPage": "https://github.com/CyrilPeng/Venera-Next/releases",
             "homepage": "https://github.com/CyrilPeng/Venera-Next",
@@ -738968,9 +739196,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ve/venera-next/package.nix",
-                "line": 73
+                "line": 80
             },
-            "name": "venera-next-1.18.6",
+            "name": "venera-next-1.19.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -739014,12 +739242,12 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ve/venera-next/package.nix#L68",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ve/venera-next/package.nix#L75",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "venera-next-1.18.6",
+        "name": "venera-next-1.19.0",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -739028,7 +739256,7 @@
         },
         "pname": "venera-next",
         "system": "x86_64-linux",
-        "version": "1.18.6",
+        "version": "1.19.0",
         "_attr": "venera-next",
         "_repo": "prince213"
     },
