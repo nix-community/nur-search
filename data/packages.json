@@ -277421,7 +277421,7 @@
             },
             "mainProgram": "lceda-pro",
             "maintainers": [],
-            "name": "lceda-pro-4.1.105",
+            "name": "lceda-pro-4.1.117",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -277445,14 +277445,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "lceda-pro-4.1.105",
+        "name": "lceda-pro-4.1.117",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lceda-pro",
         "system": "x86_64-linux",
-        "version": "4.1.105",
+        "version": "4.1.117",
         "_attr": "lceda-pro",
         "_repo": "freegoxing"
     },
@@ -467876,7 +467876,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fs/fshistory/package.nix#L98",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fs/fshistory/package.nix#L107",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -474015,12 +474015,12 @@
         "_attr": "ladybird_patched",
         "_repo": "mio"
     },
-    "nur.repos.mio.lain-psx-decompiled": {
+    "nur.repos.mio.lain-psx": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "changelog": "https://github.com/Y0oshi/lain-psx-decompiled/releases/tag/v0.2.0",
-            "description": "Native client for the Serial Experiments Lain (PlayStation) decompilation",
+            "description": "Native client for Serial Experiments Lain with build-time disc import",
             "homepage": "https://github.com/Y0oshi/lain-psx-decompiled",
             "identifiers": {
                 "cpeParts": {
@@ -474028,7 +474028,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "lain-psx-decompiled",
+                    "product": "lain-psx",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -474042,7 +474042,93 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "lain-psx-decompiled",
+                        "product": "lain-psx",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "longDescription": "Native client built from the Serial Experiments Lain PlayStation decompilation.\nSet LAIN_DISC1 and LAIN_DISC2 to absolute paths to your own Redump raw BIN\nfiles and build with --impure. The build imports and verifies both discs\nthrough the upstream CLI. Disc data lives in this local Nix output; the\nlauncher seeds it into a writable user data directory on first run.\n",
+            "mainProgram": "lain-psx",
+            "maintainers": [],
+            "name": "lain-psx-0.2.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "x86_64-darwin",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/la/lain-psx-launcher/common.nix#L146",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "lain-psx-0.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "lain-psx",
+        "system": "x86_64-linux",
+        "version": "0.2.0",
+        "_attr": "lain-psx",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.lain-psx-launcher": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Y0oshi/lain-psx-decompiled/releases/tag/v0.2.0",
+            "description": "Native launcher for the Serial Experiments Lain decompilation",
+            "homepage": "https://github.com/Y0oshi/lain-psx-decompiled",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "lain-psx-launcher",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "lain-psx-launcher",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -474062,10 +474148,10 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "longDescription": "A decompilation of Serial Experiments Lain for the PlayStation, and a\nnative client built from it: the reconstructed C code runs on PsyCross, a\nreimplementation of the PlayStation SDK, instead of an emulator. No game\ndata is included. The client verifies and imports your own Redump dumps\nof disc 1 (SLPS-01603) and disc 2 (SLPS-01604) on first start and keeps\nthem, the memory card and settings in the platform's application data\ndirectory.\n",
+            "longDescription": "Native client built from the Serial Experiments Lain PlayStation decompilation.\nThe launcher imports your own Redump dumps of disc 1 (SLPS-01603) and disc 2\n(SLPS-01604) on first start and stores them with settings and saves in the\nplatform's application data directory. No game data is included.\n",
             "mainProgram": "lain",
             "maintainers": [],
-            "name": "lain-psx-decompiled-0.2.0",
+            "name": "lain-psx-launcher-0.2.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -474076,7 +474162,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/la/lain-psx-decompiled/package.nix#L72",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/la/lain-psx-launcher/common.nix#L146",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -474092,15 +474178,15 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lain-psx-decompiled-0.2.0",
+        "name": "lain-psx-launcher-0.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "lain-psx-decompiled",
+        "pname": "lain-psx-launcher",
         "system": "x86_64-linux",
         "version": "0.2.0",
-        "_attr": "lain-psx-decompiled",
+        "_attr": "lain-psx-launcher",
         "_repo": "mio"
     },
     "nur.repos.mio.lastbook": {
@@ -483781,6 +483867,83 @@
         "_attr": "pcl-me",
         "_repo": "mio"
     },
+    "nur.repos.mio.pcportastrobot": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Astro Bot native PC port launcher (launcher build only)",
+            "homepage": "https://github.com/imnotsharingmyname/pcportastrobot",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pcportastrobot-launcher",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pcportastrobot-launcher",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "mainProgram": "AstroHybrid",
+            "maintainers": [],
+            "name": "pcportastrobot-launcher-1.2.33.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pc/pcportastrobot/package.nix#L61",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pcportastrobot-launcher-1.2.33.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "pcportastrobot-launcher",
+        "system": "x86_64-linux",
+        "version": "1.2.33.0",
+        "_attr": "pcportastrobot",
+        "_repo": "mio"
+    },
     "nur.repos.mio.pdf2pptx": {
         "meta": {
             "available": true,
@@ -487497,9 +487660,10 @@
                 "out"
             ],
             "platforms": [
-                "x86_64-linux"
+                "x86_64-linux",
+                "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/re/recompia/package.nix#L81",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/re/recompia/package.nix#L96",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -489204,7 +489368,7 @@
             "longDescription": "A native recompilation of Skate 3 for Linux and Apple Silicon macOS. The\nsource ships no game data: the pinned disc image is used for code\ngeneration and first-run setup, and the title update is installed from\nthe pinned TU3 package.\n",
             "mainProgram": "skate3",
             "maintainers": [],
-            "name": "skate3recomp-2.0.2",
+            "name": "skate3recomp-2.1.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -489213,7 +489377,7 @@
                 "aarch64-darwin",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sk/skate3recomp/package.nix#L347",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sk/skate3recomp/package.nix#L321",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -489223,14 +489387,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "skate3recomp-2.0.2",
+        "name": "skate3recomp-2.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "skate3recomp",
         "system": "x86_64-linux",
-        "version": "2.0.2",
+        "version": "2.1.0",
         "_attr": "skate3recomp",
         "_repo": "mio"
     },
