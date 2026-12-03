@@ -468294,7 +468294,7 @@
             "longDescription": "Prebuilt Wine.app from Gcenx's macOS WineHQ packages\n(https://github.com/Gcenx/macOS_Wine_builds). Runs under Rosetta 2 on Apple\nSilicon. Packaging layout adapted from\nhttps://github.com/nobbmaestro/wine-stable-nix. Requires GStreamer.framework\nfor some media features (see upstream README).\n",
             "mainProgram": "wine",
             "maintainers": [],
-            "name": "gcenx-wine-staging-11.14",
+            "name": "gcenx-wine-staging-11.21",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -468318,14 +468318,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gcenx-wine-staging-11.14",
+        "name": "gcenx-wine-staging-11.21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gcenx-wine-staging",
         "system": "x86_64-linux",
-        "version": "11.14",
+        "version": "11.21",
         "_attr": "gcenx-wine-staging",
         "_repo": "mio"
     },
@@ -482468,6 +482468,86 @@
         "_attr": "openssh_hpn",
         "_repo": "mio"
     },
+    "nur.repos.mio.orbiter": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Open-source space flight simulator (MSVC-built under Wine)",
+            "homepage": "https://github.com/orbitersim/orbiter",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "orbiter",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "orbiter",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Builds Orbiter from source with Microsoft's Visual Studio tools under\nWine. The D3D9 graphics client is included using the June 2010 DirectX\nSDK.\n",
+            "mainProgram": "orbiter",
+            "maintainers": [],
+            "name": "orbiter-21.7.24",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "x86_64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/or/orbiter/package.nix#L34",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "orbiter-21.7.24",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "orbiter",
+        "system": "x86_64-linux",
+        "version": "21.7.24",
+        "_attr": "orbiter",
+        "_repo": "mio"
+    },
     "nur.repos.mio.orca-slicer-for-bambu": {
         "meta": {
             "available": true,
@@ -488610,7 +488690,7 @@
                 "aarch64-darwin",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sk/skate3recomp-plus/package.nix#L352",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sk/skate3recomp-plus/package.nix#L397",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1019861,7 +1019941,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/v1.14.0",
+            "changelog": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/v1.15.0",
             "description": "Chrome DevTools for coding agents",
             "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
             "identifiers": {
@@ -1019906,7 +1019986,7 @@
             },
             "mainProgram": "chrome-devtools-mcp",
             "maintainers": [],
-            "name": "chrome-devtools-mcp-1.14.0",
+            "name": "chrome-devtools-mcp-1.15.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1019947,14 +1020027,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "chrome-devtools-mcp-1.14.0",
+        "name": "chrome-devtools-mcp-1.15.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chrome-devtools-mcp",
         "system": "x86_64-linux",
-        "version": "1.14.0",
+        "version": "1.15.0",
         "_attr": "chrome-devtools-mcp",
         "_repo": "trev"
     },
@@ -1019962,7 +1020042,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.11",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.12",
             "description": "Proxy server providing OpenAI-compatible APIs for CLI models",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1020007,7 +1020087,7 @@
             },
             "mainProgram": "cli-proxy-api",
             "maintainers": [],
-            "name": "cliproxyapi-8.1.11",
+            "name": "cliproxyapi-8.1.12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1020069,14 +1020149,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.11",
+        "name": "cliproxyapi-8.1.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.11",
+        "version": "8.1.12",
         "_attr": "cliproxyapi",
         "_repo": "trev"
     },
@@ -1020677,7 +1020757,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://trev.zip/llc/flake-release/releases/tag/v0.51.0",
+            "changelog": "https://trev.zip/llc/flake-release/releases/tag/v0.51.1",
             "description": "Flake package releaser",
             "homepage": "https://trev.zip/llc/flake-release",
             "identifiers": {
@@ -1020722,7 +1020802,7 @@
             },
             "mainProgram": "flake-release",
             "maintainers": [],
-            "name": "flake-release-0.51.0",
+            "name": "flake-release-0.51.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1020784,14 +1020864,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "flake-release-0.51.0",
+        "name": "flake-release-0.51.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "flake-release",
         "system": "x86_64-linux",
-        "version": "0.51.0",
+        "version": "0.51.1",
         "_attr": "flake-release",
         "_repo": "trev"
     },
@@ -1026132,7 +1026212,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yt-dlp/yt-dlp/commits/971d8790d0001091ff10f65c575074073d837fa7",
+            "changelog": "https://github.com/yt-dlp/yt-dlp/commits/74783ff0fa868813bbecce7f9ba6e1c964e4ca8d",
             "description": "Feature-rich command-line audio/video downloader - master branch",
             "homepage": "https://github.com/yt-dlp/yt-dlp/",
             "identifiers": {
