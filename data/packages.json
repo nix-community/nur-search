@@ -47606,7 +47606,7 @@
             },
             "mainProgram": "chatgpt",
             "maintainers": [],
-            "name": "chatgpt-26.1120.50957",
+            "name": "chatgpt-26.1123.92249",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -47624,14 +47624,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1120.50957",
+        "name": "chatgpt-26.1123.92249",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1120.50957",
+        "version": "26.1123.92249",
         "_attr": "chatgpt",
         "_repo": "Sittymin"
     },
@@ -459731,6 +459731,106 @@
         "_attr": "cutefish-calendar",
         "_repo": "mio"
     },
+    "nur.repos.mio.cutefish-clock": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "World clock, alarms, stopwatch, and timers for Cutefish",
+            "homepage": "https://cutefish.org/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cutefish-clock",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cutefish-clock",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "cutefish-clock",
+            "maintainers": [],
+            "name": "cutefish-clock-1.0-unstable-2026-11-29",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-clock/package.nix#L23",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cutefish-clock-1.0-unstable-2026-11-29",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cutefish-clock",
+        "system": "x86_64-linux",
+        "version": "1.0-unstable-2026-11-29",
+        "_attr": "cutefish-clock",
+        "_repo": "mio"
+    },
     "nur.repos.mio.cutefish-compositor": {
         "meta": {
             "available": true,
@@ -459779,7 +459879,7 @@
             },
             "mainProgram": "cutefish-compositor",
             "maintainers": [],
-            "name": "cutefish-compositor-1.0-unstable-2026-11-30",
+            "name": "cutefish-compositor-1.0-unstable-2026-12-02",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -459810,7 +459910,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-compositor/package.nix#L83",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-compositor/package.nix#L85",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -459820,14 +459920,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cutefish-compositor-1.0-unstable-2026-11-30",
+        "name": "cutefish-compositor-1.0-unstable-2026-12-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cutefish-compositor",
         "system": "x86_64-linux",
-        "version": "1.0-unstable-2026-11-30",
+        "version": "1.0-unstable-2026-12-02",
         "_attr": "cutefish-compositor",
         "_repo": "mio"
     },
@@ -459910,7 +460010,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-core/package.nix#L82",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-core/package.nix#L85",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -459929,6 +460029,106 @@
         "system": "x86_64-linux",
         "version": "1.0-unstable-2026-11-30",
         "_attr": "cutefish-core",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.cutefish-disk-utility": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Manage volumes, partitions, and disk images on Cutefish",
+            "homepage": "https://cutefish.org/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cutefish-disk-utility",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cutefish-disk-utility",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "cutefish-disk-utility",
+            "maintainers": [],
+            "name": "cutefish-disk-utility-1.0-unstable-2026-11-29",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-disk-utility/package.nix#L9",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cutefish-disk-utility-1.0-unstable-2026-11-29",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cutefish-disk-utility",
+        "system": "x86_64-linux",
+        "version": "1.0-unstable-2026-11-29",
+        "_attr": "cutefish-disk-utility",
         "_repo": "mio"
     },
     "nur.repos.mio.cutefish-dm": {
@@ -460080,7 +460280,7 @@
             },
             "mainProgram": "cutefish-filemanager",
             "maintainers": [],
-            "name": "cutefish-filemanager-1.0-unstable-2026-11-29",
+            "name": "cutefish-filemanager-1.0-unstable-2026-12-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -460121,14 +460321,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cutefish-filemanager-1.0-unstable-2026-11-29",
+        "name": "cutefish-filemanager-1.0-unstable-2026-12-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cutefish-filemanager",
         "system": "x86_64-linux",
-        "version": "1.0-unstable-2026-11-29",
+        "version": "1.0-unstable-2026-12-01",
         "_attr": "cutefish-filemanager",
         "_repo": "mio"
     },
@@ -460748,6 +460948,90 @@
         "_attr": "cutefish-qt-plugins",
         "_repo": "mio"
     },
+    "nur.repos.mio.cutefish-reef": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Cutefish compatibility layer for running Mac applications",
+            "homepage": "https://cutefish.org/reef/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cutefish-reef",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cutefish-reef",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "reef",
+            "maintainers": [],
+            "name": "cutefish-reef-0.1-unstable-2026-11-28",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/cu/cutefish-reef/package.nix#L151",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cutefish-reef-0.1-unstable-2026-11-28",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cutefish-reef",
+        "system": "x86_64-linux",
+        "version": "0.1-unstable-2026-11-28",
+        "_attr": "cutefish-reef",
+        "_repo": "mio"
+    },
     "nur.repos.mio.cutefish-settings": {
         "meta": {
             "available": true,
@@ -461217,7 +461501,7 @@
                 "url": "https://spdx.org/licenses/BSD-3-Clause.html"
             },
             "maintainers": [],
-            "name": "cutefish-toolkit-1.0-unstable-2026-11-30",
+            "name": "cutefish-toolkit-1.0-unstable-2026-12-02",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -461258,14 +461542,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cutefish-toolkit-1.0-unstable-2026-11-30",
+        "name": "cutefish-toolkit-1.0-unstable-2026-12-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cutefish-toolkit",
         "system": "x86_64-linux",
-        "version": "1.0-unstable-2026-11-30",
+        "version": "1.0-unstable-2026-12-02",
         "_attr": "cutefish-toolkit",
         "_repo": "mio"
     },
@@ -462789,7 +463073,7 @@
                 "spdxId": "GPL-3.0-or-later",
                 "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
             },
-            "longDescription": "Recompiles Dead or Alive Xtreme Beach Volleyball during the Nix build.\nBy default it uses the verified USA game files from a pinned Internet\nArchive 7z; supply another ISO with the `isoFile` package argument if desired.\nSDL3 and Dear ImGui sources are also pinned for offline sandboxed builds.\nThe resulting derivation contains the compiled game runner and game files.\nThe launcher stores writable game data in the user's data directory and\nlinks the packaged files there without copying their contents.\n",
+            "longDescription": "Recompiles Dead or Alive Xtreme Beach Volleyball during the Nix build.\nBy default it uses the verified USA game files from a pinned Internet\nArchive 7z; supply another ISO with the `isoFile` package argument if desired.\nThe build uses nixpkgs SDL3 and pinned sources for the remaining dependencies.\nThe resulting derivation contains the compiled game runner and game files.\nThe launcher stores writable game data in the user's data directory and\nlinks the packaged files there without copying their contents.\n",
             "mainProgram": "doaxvb-re",
             "maintainers": [],
             "name": "doaxvb-re-0.8.1",
@@ -462803,7 +463087,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/do/doaxvb-re/package.nix#L203",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/do/doaxvb-re/package.nix#L198",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -502920,7 +503204,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.5.5/CHANGELOG.md",
+            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.5.7/CHANGELOG.md",
             "description": "Native Markdown editor with Arc-inspired design",
             "homepage": "https://arcmd.wl.do",
             "identifiers": {
@@ -502995,7 +503279,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ar/arcmd/package.nix",
                 "line": 186
             },
-            "name": "arcmd-0.5.5",
+            "name": "arcmd-0.5.7",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -503045,14 +503329,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "arcmd-0.5.5",
+        "name": "arcmd-0.5.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "arcmd",
         "system": "x86_64-linux",
-        "version": "0.5.5",
+        "version": "0.5.7",
         "_attr": "arcmd",
         "_repo": "moraxyc"
     },
@@ -504274,7 +504558,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.2.0-unstable-2026-12-01",
+            "name": "cpa-usage-keeper-2.2.0-unstable-2026-12-03",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -504329,14 +504613,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.2.0-unstable-2026-12-01",
+        "name": "cpa-usage-keeper-2.2.0-unstable-2026-12-03",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.2.0-unstable-2026-12-01",
+        "version": "2.2.0-unstable-2026-12-03",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -506796,7 +507080,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/lm/lm-detector/package.nix",
                 "line": 131
             },
-            "name": "lm-detector-0-unstable-2026-12-01",
+            "name": "lm-detector-0-unstable-2026-12-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -506842,14 +507126,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lm-detector-0-unstable-2026-12-01",
+        "name": "lm-detector-0-unstable-2026-12-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lm-detector",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-01",
+        "version": "0-unstable-2026-12-02",
         "_attr": "lm-detector",
         "_repo": "moraxyc"
     },
@@ -506912,7 +507196,7 @@
                 }
             ],
             "maintainers": [],
-            "name": "loyalsoldier-geoip-2026-11-26",
+            "name": "loyalsoldier-geoip-2026-12-03",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -506927,7 +507211,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "loyalsoldier-geoip-2026-11-26",
+        "name": "loyalsoldier-geoip-2026-12-03",
         "outputName": "out",
         "outputs": {
             "clash": null,
@@ -506943,7 +507227,7 @@
         },
         "pname": "loyalsoldier-geoip",
         "system": "x86_64-linux",
-        "version": "2026-11-26",
+        "version": "2026-12-03",
         "_attr": "loyalsoldier-geoip",
         "_repo": "moraxyc"
     },
@@ -507013,7 +507297,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.96",
+            "name": "magic-context-0.49.102",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -507059,14 +507343,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.96",
+        "name": "magic-context-0.49.102",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.96",
+        "version": "0.49.102",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -507649,7 +507933,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-01",
+            "name": "meta-rules-dat-2026-12-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -507672,7 +507956,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-01",
+        "name": "meta-rules-dat-2026-12-02",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -507684,7 +507968,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-01",
+        "version": "2026-12-02",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -509702,7 +509986,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-cc-tools/package.nix",
                 "line": 62
             },
-            "name": "pi-cc-tools-1.0.89-unstable-2026-11-18",
+            "name": "pi-cc-tools-1.0.89-unstable-2026-12-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -509748,14 +510032,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-cc-tools-1.0.89-unstable-2026-11-18",
+        "name": "pi-cc-tools-1.0.89-unstable-2026-12-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-cc-tools",
         "system": "x86_64-linux",
-        "version": "1.0.89-unstable-2026-11-18",
+        "version": "1.0.89-unstable-2026-12-02",
         "_attr": "pi-cc-tools",
         "_repo": "moraxyc"
     },
@@ -510045,7 +510329,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-copy-message/package.nix",
                 "line": 53
             },
-            "name": "pi-copy-message-4.0.16",
+            "name": "pi-copy-message-4.0.17",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -510091,14 +510375,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-copy-message-4.0.16",
+        "name": "pi-copy-message-4.0.17",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-copy-message",
         "system": "x86_64-linux",
-        "version": "4.0.16",
+        "version": "4.0.17",
         "_attr": "pi-copy-message",
         "_repo": "moraxyc"
     },
@@ -510758,7 +511042,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 142
             },
-            "name": "pi-magic-context-0.49.96",
+            "name": "pi-magic-context-0.49.102",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -510804,14 +511088,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.96",
+        "name": "pi-magic-context-0.49.102",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.96",
+        "version": "0.49.102",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -511380,7 +511664,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-processes/package.nix",
                 "line": 58
             },
-            "name": "pi-processes-0.13.9",
+            "name": "pi-processes-0.14.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -511403,14 +511687,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-processes-0.13.9",
+        "name": "pi-processes-0.14.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-processes",
         "system": "x86_64-linux",
-        "version": "0.13.9",
+        "version": "0.14.0",
         "_attr": "pi-processes",
         "_repo": "moraxyc"
     },
@@ -513880,7 +514164,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-11-30",
+            "name": "sing-rules-geo-2026-12-02",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -513895,7 +514179,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-11-30",
+        "name": "sing-rules-geo-2026-12-02",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -513905,7 +514189,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-11-30",
+        "version": "2026-12-02",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -514239,7 +514523,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-client/package.nix",
                 "line": 77
             },
-            "name": "sunrise-client-0-unstable-2026-12-01",
+            "name": "sunrise-client-0-unstable-2026-12-03",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -514267,14 +514551,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-client-0-unstable-2026-12-01",
+        "name": "sunrise-client-0-unstable-2026-12-03",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-client",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-01",
+        "version": "0-unstable-2026-12-03",
         "_attr": "sunrise-client",
         "_repo": "moraxyc"
     },
@@ -514352,7 +514636,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-prepare/package.nix",
                 "line": 62
             },
-            "name": "sunrise-prepare-0-unstable-2026-12-01",
+            "name": "sunrise-prepare-0-unstable-2026-12-03",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -514380,14 +514664,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-prepare-0-unstable-2026-12-01",
+        "name": "sunrise-prepare-0-unstable-2026-12-03",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-prepare",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-01",
+        "version": "0-unstable-2026-12-03",
         "_attr": "sunrise-prepare",
         "_repo": "moraxyc"
     },
@@ -514395,7 +514679,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.1",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.3",
             "description": "Open source unified LLM gateway",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
             "identifiers": {
@@ -514458,7 +514742,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 66
             },
-            "name": "tokenrouter-0.8.1",
+            "name": "tokenrouter-0.8.3",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -514513,14 +514797,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.8.1",
+        "name": "tokenrouter-0.8.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.8.1",
+        "version": "0.8.3",
         "_attr": "tokenrouter",
         "_repo": "moraxyc"
     },
@@ -514671,7 +514955,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-11-30",
+            "name": "v2ray-rules-dat-2026-12-02",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -514686,7 +514970,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-11-30",
+        "name": "v2ray-rules-dat-2026-12-02",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -514694,7 +514978,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-11-30",
+        "version": "2026-12-02",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
@@ -968469,7 +968753,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/nodecode-ai/nodecode/releases/tag/v0.1.19",
+            "changelog": "https://github.com/nodecode-ai/nodecode/releases/tag/v0.1.20",
             "description": "Self-evolving coding agent running in Common Lisp",
             "homepage": "https://github.com/nodecode-ai/nodecode",
             "identifiers": {
@@ -968514,7 +968798,7 @@
             },
             "mainProgram": "nodecode",
             "maintainers": [],
-            "name": "nodecode-bin-0.1.19",
+            "name": "nodecode-bin-0.1.20",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -968538,14 +968822,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nodecode-bin-0.1.19",
+        "name": "nodecode-bin-0.1.20",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nodecode-bin",
         "system": "x86_64-linux",
-        "version": "0.1.19",
+        "version": "0.1.20",
         "_attr": "nodecode-bin",
         "_repo": "silicalet"
     },
