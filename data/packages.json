@@ -212118,7 +212118,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5447",
+            "name": "magpie-0.1.5456",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -212144,14 +212144,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5447",
+        "name": "magpie-0.1.5456",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5447",
+        "version": "0.1.5456",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -462212,6 +462212,94 @@
         "_attr": "darling_patched",
         "_repo": "mio"
     },
+    "nur.repos.mio.darner": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Xbox Series X|S emulator for Windows",
+            "homepage": "https://codefloe.com/TrustNo1/Darner",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "darner",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "darner",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "darner.exe",
+            "maintainers": [],
+            "name": "darner-2026.12.02.02",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-windows"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/da/darner/package.nix#L55",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "darner-x86_64-w64-mingw32-2026.12.02.02",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "darner-x86_64-w64-mingw32",
+        "system": "x86_64-linux",
+        "version": "2026.12.02.02",
+        "_attr": "darner",
+        "_repo": "mio"
+    },
     "nur.repos.mio.datalog": {
         "meta": {
             "available": true,
@@ -467587,7 +467675,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fs/fshistory/package.nix#L97",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fs/fshistory/package.nix#L98",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -475299,6 +475387,94 @@
         "system": "x86_64-linux",
         "version": "1.0.2404",
         "_attr": "mac-apk_patched",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.mandy": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Direct3D 12 runtime for running Xbox games on Windows",
+            "homepage": "https://github.com/ProjectLeonida/mandy",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "mandy",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "mandy",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "leonida.exe",
+            "maintainers": [],
+            "name": "mandy-0.1.0-unstable-2026-12-03",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-windows"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ma/mandy/package.nix#L51",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "mandy-x86_64-w64-mingw32-0.1.0-unstable-2026-12-03",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "mandy-x86_64-w64-mingw32",
+        "system": "x86_64-linux",
+        "version": "0.1.0-unstable-2026-12-03",
+        "_attr": "mandy",
         "_repo": "mio"
     },
     "nur.repos.mio.materialgram_patched": {
@@ -770125,6 +770301,7 @@
                 "*://*.businessoffashion.com/*",
                 "*://*.businesspost.ie/*",
                 "*://*.businesstimes.com.sg/*",
+                "*://*.cairnspost.com.au/*",
                 "*://*.calgaryherald.com/*",
                 "*://*.canarias7.es/*",
                 "*://*.canberratimes.com.au/*",
@@ -770159,6 +770336,7 @@
                 "*://*.cnbc.com/*",
                 "*://*.cnn.com/*",
                 "*://*.cntraveler.com/*",
+                "*://*.codesports.com.au/*",
                 "*://*.columbian.com/*",
                 "*://*.commentary.org/*",
                 "*://*.commercialappeal.com/*",
@@ -770314,6 +770492,7 @@
                 "*://*.gazetadopovo.com.br/*",
                 "*://*.gazzetta.it/*",
                 "*://*.gbnews.com/*",
+                "*://*.geelongadvertiser.com.au/*",
                 "*://*.gelderlander.nl/*",
                 "*://*.genomeweb.com/*",
                 "*://*.gestion.pe/*",
@@ -770835,6 +771014,7 @@
                 "*://*.torontosun.com/*",
                 "*://*.towardsdatascience.com/*",
                 "*://*.townandcountrymag.com/*",
+                "*://*.townsvillebulletin.com.au/*",
                 "*://*.trailrunnermag.com/*",
                 "*://*.tri-cityherald.com/*",
                 "*://*.triathlete.com/*",
@@ -770965,7 +771145,7 @@
                 "*://gitflic.ru/*",
                 "*://*/*"
             ],
-            "name": "bypass-paywalls-clean-4.5.0.6",
+            "name": "bypass-paywalls-clean-4.5.0.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -771061,14 +771241,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "bypass-paywalls-clean-4.5.0.6",
+        "name": "bypass-paywalls-clean-4.5.0.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bypass-paywalls-clean",
         "system": "x86_64-linux",
-        "version": "4.5.0.6",
+        "version": "4.5.0.7",
         "_attr": "firefox-addons.bypass-paywalls-clean",
         "_repo": "rycee"
     },
@@ -780229,7 +780409,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "danish-language-pack-161.0.20261130.185826",
+            "name": "danish-language-pack-162.0.20261202.184225",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -780325,14 +780505,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "danish-language-pack-161.0.20261130.185826",
+        "name": "danish-language-pack-162.0.20261202.184225",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "danish-language-pack",
         "system": "x86_64-linux",
-        "version": "161.0.20261130.185826",
+        "version": "162.0.20261202.184225",
         "_attr": "firefox-addons.danish-language-pack",
         "_repo": "rycee"
     },
@@ -781970,7 +782150,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "deutsch-de-language-pack-161.0.20261130.185826",
+            "name": "deutsch-de-language-pack-162.0.20261202.184225",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -782066,14 +782246,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "deutsch-de-language-pack-161.0.20261130.185826",
+        "name": "deutsch-de-language-pack-162.0.20261202.184225",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "deutsch-de-language-pack",
         "system": "x86_64-linux",
-        "version": "161.0.20261130.185826",
+        "version": "162.0.20261202.184225",
         "_attr": "firefox-addons.deutsch-de-language-pack",
         "_repo": "rycee"
     },
@@ -785944,7 +786124,7 @@
                 "http://*/*",
                 "https://*/*"
             ],
-            "name": "elasticvue-2.0.0",
+            "name": "elasticvue-2.0.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -786040,14 +786220,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "elasticvue-2.0.0",
+        "name": "elasticvue-2.0.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "elasticvue",
         "system": "x86_64-linux",
-        "version": "2.0.0",
+        "version": "2.0.1",
         "_attr": "firefox-addons.elasticvue",
         "_repo": "rycee"
     },
@@ -791714,7 +791894,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "french-language-pack-161.0.20261130.185826",
+            "name": "french-language-pack-162.0.20261202.184225",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -791810,14 +791990,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "french-language-pack-161.0.20261130.185826",
+        "name": "french-language-pack-162.0.20261202.184225",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "french-language-pack",
         "system": "x86_64-linux",
-        "version": "161.0.20261130.185826",
+        "version": "162.0.20261202.184225",
         "_attr": "firefox-addons.french-language-pack",
         "_repo": "rycee"
     },
@@ -792179,7 +792359,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "gaidhlig-language-pack-161.0.20261130.185826",
+            "name": "gaidhlig-language-pack-162.0.20261202.184225",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -792275,14 +792455,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gaidhlig-language-pack-161.0.20261130.185826",
+        "name": "gaidhlig-language-pack-162.0.20261202.184225",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gaidhlig-language-pack",
         "system": "x86_64-linux",
-        "version": "161.0.20261130.185826",
+        "version": "162.0.20261202.184225",
         "_attr": "firefox-addons.gaidhlig-language-pack",
         "_repo": "rycee"
     },
@@ -793285,7 +793465,7 @@
                 "wss://*/*",
                 "*://www.youtube.com/*"
             ],
-            "name": "ghostery-10.6.15",
+            "name": "ghostery-10.6.16",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -793381,14 +793561,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ghostery-10.6.15",
+        "name": "ghostery-10.6.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ghostery",
         "system": "x86_64-linux",
-        "version": "10.6.15",
+        "version": "10.6.16",
         "_attr": "firefox-addons.ghostery",
         "_repo": "rycee"
     },
@@ -826829,7 +827009,7 @@
                 "https://account.protonvpn.com/*",
                 "https://account.proton.me/*"
             ],
-            "name": "proton-vpn-1.3.11",
+            "name": "proton-vpn-1.3.12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -826925,14 +827105,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "proton-vpn-1.3.11",
+        "name": "proton-vpn-1.3.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "proton-vpn",
         "system": "x86_64-linux",
-        "version": "1.3.11",
+        "version": "1.3.12",
         "_attr": "firefox-addons.proton-vpn",
         "_repo": "rycee"
     },
@@ -827433,7 +827613,7 @@
                 "activeTab",
                 "storage"
             ],
-            "name": "purpleadblock-2.8.0",
+            "name": "purpleadblock-2.8.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -827529,14 +827709,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "purpleadblock-2.8.0",
+        "name": "purpleadblock-2.8.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "purpleadblock",
         "system": "x86_64-linux",
-        "version": "2.8.0",
+        "version": "2.8.1",
         "_attr": "firefox-addons.purpleadblock",
         "_repo": "rycee"
     },
@@ -830553,7 +830733,7 @@
                 "https://pocket.ttstool.com/",
                 "https://nghitts.ttstool.com/*"
             ],
-            "name": "read-aloud-1.84.1",
+            "name": "read-aloud-1.85.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -830649,14 +830829,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "read-aloud-1.84.1",
+        "name": "read-aloud-1.85.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "read-aloud",
         "system": "x86_64-linux",
-        "version": "1.84.1",
+        "version": "1.85.0",
         "_attr": "firefox-addons.read-aloud",
         "_repo": "rycee"
     },
@@ -833344,7 +833524,7 @@
                 "*://www.youtube.com/*",
                 "*://m.youtube.com/*"
             ],
-            "name": "remove-youtube-s-suggestions-4.7.2",
+            "name": "remove-youtube-s-suggestions-4.7.3",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -833440,14 +833620,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "remove-youtube-s-suggestions-4.7.2",
+        "name": "remove-youtube-s-suggestions-4.7.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "remove-youtube-s-suggestions",
         "system": "x86_64-linux",
-        "version": "4.7.2",
+        "version": "4.7.3",
         "_attr": "firefox-addons.remove-youtube-s-suggestions",
         "_repo": "rycee"
     },
@@ -835260,7 +835440,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "scots-language-pack-161.0.20261130.185826",
+            "name": "scots-language-pack-162.0.20261202.184225",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -835356,14 +835536,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "scots-language-pack-161.0.20261130.185826",
+        "name": "scots-language-pack-162.0.20261202.184225",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "scots-language-pack",
         "system": "x86_64-linux",
-        "version": "161.0.20261130.185826",
+        "version": "162.0.20261202.184225",
         "_attr": "firefox-addons.scots-language-pack",
         "_repo": "rycee"
     },
@@ -838695,7 +838875,7 @@
                 "<all_urls>",
                 "contextualIdentities"
             ],
-            "name": "single-file-1.43.0",
+            "name": "single-file-1.44.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -838791,14 +838971,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "single-file-1.43.0",
+        "name": "single-file-1.44.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "single-file",
         "system": "x86_64-linux",
-        "version": "1.43.0",
+        "version": "1.44.0",
         "_attr": "firefox-addons.single-file",
         "_repo": "rycee"
     },
@@ -847550,7 +847730,7 @@
                 "http://*.ynab.com/*",
                 "storage"
             ],
-            "name": "toolkit-for-ynab-3.23.0",
+            "name": "toolkit-for-ynab-3.24.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -847646,14 +847826,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "toolkit-for-ynab-3.23.0",
+        "name": "toolkit-for-ynab-3.24.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "toolkit-for-ynab",
         "system": "x86_64-linux",
-        "version": "3.23.0",
+        "version": "3.24.0",
         "_attr": "firefox-addons.toolkit-for-ynab",
         "_repo": "rycee"
     },
@@ -868690,7 +868870,7 @@
             },
             "maintainers": [],
             "mozPermissions": [],
-            "name": "tb-langpack-de-162.0.20261201.23859",
+            "name": "tb-langpack-de-162.0.20261201.220641",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -868786,14 +868966,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tb-langpack-de-162.0.20261201.23859",
+        "name": "tb-langpack-de-162.0.20261201.220641",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tb-langpack-de",
         "system": "x86_64-linux",
-        "version": "162.0.20261201.23859",
+        "version": "162.0.20261201.220641",
         "_attr": "thunderbird-addons.tb-langpack-de",
         "_repo": "rycee"
     },
