@@ -212386,7 +212386,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5553",
+            "name": "magpie-0.1.5560",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -212412,14 +212412,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5553",
+        "name": "magpie-0.1.5560",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5553",
+        "version": "0.1.5560",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -969973,6 +969973,90 @@
         "_attr": "neomacs-bin",
         "_repo": "silicalet"
     },
+    "nur.repos.silicalet.netviz-bin": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Spillers-Technology/netviz/releases/tag/v1.2.0",
+            "description": "LAN scanner and network visualizer with a 3D topology map",
+            "homepage": "https://github.com/Spillers-Technology/netviz",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "netviz-bin",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "netviz-bin",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "netviz",
+            "maintainers": [],
+            "name": "netviz-bin-1.2.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/silicalet/pkgs/apps/netviz/binary.nix#L65",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "netviz-bin-1.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "netviz-bin",
+        "system": "x86_64-linux",
+        "version": "1.2.0",
+        "_attr": "netviz-bin",
+        "_repo": "silicalet"
+    },
     "nur.repos.silicalet.neu-cli": {
         "meta": {
             "available": true,
@@ -971056,6 +971140,141 @@
         "system": "x86_64-linux",
         "version": "7.0.0",
         "_attr": "rea-full",
+        "_repo": "silicalet"
+    },
+    "nur.repos.silicalet.seccart2": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/scottpeterman/securecartography2/releases/tag/v2.0.0",
+            "description": "SNMP/SSH network discovery and topology mapping GUI",
+            "homepage": "https://github.com/scottpeterman/securecartography2",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "seccart2",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "seccart2",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "seccart2",
+            "maintainers": [],
+            "name": "seccart2-2.0.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/silicalet/pkgs/apps/seccart2/default.nix#L109",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "seccart2-2.0.0",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "seccart2",
+        "system": "x86_64-linux",
+        "version": "2.0.0",
+        "_attr": "seccart2",
         "_repo": "silicalet"
     },
     "nur.repos.silicalet.seekey": {
