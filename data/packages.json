@@ -491110,6 +491110,89 @@
         "_attr": "sponsorblock-for-youtube-firefox",
         "_repo": "mio"
     },
+    "nur.repos.mio.spr-recomp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Build Splatoon Raiders Recomp from a user-provided game dump",
+            "homepage": "https://github.com/Elie-0066/SPR-Recomp-Project",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "spr-recomp",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "spr-recomp",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "spr-recomp",
+            "maintainers": [],
+            "name": "spr-recomp-0-unstable-2026-12-03",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sp/spr-recomp/package.nix#L44",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "spr-recomp-0-unstable-2026-12-03",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "spr-recomp",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-03",
+        "_attr": "spr-recomp",
+        "_repo": "mio"
+    },
     "nur.repos.mio.starship_patched": {
         "meta": {
             "available": true,
