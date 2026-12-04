@@ -12009,210 +12009,6 @@
         "_attr": "zen-browser-twilight",
         "_repo": "AusCyber"
     },
-    "nur.repos.Chiloute.jwt-tui": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "A TUI to decode, tamper with, and re-sign JSON Web Tokens (HMAC, RSA, ECDSA, Ed25519).",
-            "homepage": "https://github.com/Chiloute/jwt-tui",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "jwt-tui",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "jwt-tui",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "jwt-tui",
-            "maintainers": [],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Chiloute/pkgs/jwt-tui/default.nix",
-                "line": 26
-            },
-            "name": "jwt-tui-0.2.3",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Chiloute/pkgs/jwt-tui/default.nix#L22",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "jwt-tui-0.2.3",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "jwt-tui",
-        "system": "x86_64-linux",
-        "version": "0.2.3",
-        "_attr": "jwt-tui",
-        "_repo": "Chiloute"
-    },
-    "nur.repos.Chiloute.vpn-tui": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "VPN manager (OpenVPN/WireGuard) with kill switch: Go daemon vpn-tuid and TUI/CLI client",
-            "homepage": "https://github.com/Chiloute/vpn-tui",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "vpn-tui",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "vpn-tui",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "vpn-tui",
-            "maintainers": [],
-            "name": "vpn-tui-0.1.1",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Chiloute/pkgs/vpn-tui/default.nix#L31",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "vpn-tui-0.1.1",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "vpn-tui",
-        "system": "x86_64-linux",
-        "version": "0.1.1",
-        "_attr": "vpn-tui",
-        "_repo": "Chiloute"
-    },
     "nur.repos.DanNixon.aprsgateway": {
         "meta": {
             "available": true,
@@ -475571,7 +475367,7 @@
                 "spdxId": "GPL-3.0-or-later",
                 "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
             },
-            "longDescription": "Runs the Windows Longroad build through Wine's Direct3D 12 to Vulkan\ntranslation layer. AMD unified-memory support requires Longroad-side\nintegration with RADV's private xmem API and is not enabled by this\nlauncher yet.\n",
+            "longDescription": "Runs the Windows Longroad build through Wine's Direct3D 12 to Vulkan\ntranslation layer, so any Vulkan driver will do (AMD, NVIDIA, Intel).\nNone of the launch setup is AMD-specific: the Wine/vkd3d DLL overrides,\nWINEFSYNC, the rseq workaround and the shader cache paths are taken from\nSlaktarn700/SlaktarnVI and lobomfz/VIctory-xmem, which run a title of the\nsame kind under Wine; see the comments in this package for what comes\nfrom which. Their custom AMD driver and AMD unified-memory mode (\"xmem\")\nare not used, because mapping the title's memory straight into the card\nrequires Longroad-side integration with RADV's private xmem API.\n",
             "mainProgram": "longroad",
             "maintainers": [],
             "name": "longroad-0.1.0-unstable-2026-12-03",
@@ -475582,7 +475378,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/lo/longroad/package.nix#L111",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/lo/longroad/package.nix#L160",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
