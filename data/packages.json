@@ -188413,250 +188413,6 @@
         "_attr": "flake-linter",
         "_repo": "ccicnce113424"
     },
-    "nur.repos.ccicnce113424.fxz": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/tukaani-project/xz/releases/tag/v0-unstable-2022-01-09",
-            "description": "General-purpose data compression software, successor of LZMA",
-            "homepage": "https://tukaani.org/xz/",
-            "identifiers": {
-                "cpe": "cpe:2.3:a:tukaani:fxz:0-unstable-2022-01-09:*:*:*:*:*:*:*",
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "fxz",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*",
-                    "update": "*",
-                    "vendor": "tukaani",
-                    "version": "0-unstable-2022-01-09"
-                },
-                "possibleCPEs": [
-                    {
-                        "cpe": "cpe:2.3:a:tukaani:fxz:0-unstable-2022-01-09:*:*:*:*:*:*:*",
-                        "cpeParts": {
-                            "edition": "*",
-                            "language": "*",
-                            "other": "*",
-                            "part": "a",
-                            "product": "fxz",
-                            "sw_edition": "*",
-                            "target_hw": "*",
-                            "target_sw": "*",
-                            "update": "*",
-                            "vendor": "tukaani",
-                            "version": "0-unstable-2022-01-09"
-                        }
-                    }
-                ],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpe": "cpe:2.3:a:tukaani:fxz:0-unstable-2022-01-09:*:*:*:*:*:*:*",
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "fxz",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*",
-                        "update": "*",
-                        "vendor": "tukaani",
-                        "version": "0-unstable-2022-01-09"
-                    },
-                    "possibleCPEs": [
-                        {
-                            "cpe": "cpe:2.3:a:tukaani:fxz:0-unstable-2022-01-09:*:*:*:*:*:*:*",
-                            "cpeParts": {
-                                "edition": "*",
-                                "language": "*",
-                                "other": "*",
-                                "part": "a",
-                                "product": "fxz",
-                                "sw_edition": "*",
-                                "target_hw": "*",
-                                "target_sw": "*",
-                                "update": "*",
-                                "vendor": "tukaani",
-                                "version": "0-unstable-2022-01-09"
-                            }
-                        }
-                    ],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU General Public License v2.0 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "gpl2Plus",
-                    "spdxId": "GPL-2.0-or-later",
-                    "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Lesser General Public License v2.1 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "lgpl21Plus",
-                    "spdxId": "LGPL-2.1-or-later",
-                    "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
-                }
-            ],
-            "longDescription": "XZ Utils is free general-purpose data compression software with high\ncompression ratio.  XZ Utils were written for POSIX-like systems,\nbut also work on some not-so-POSIX systems.  XZ Utils are the\nsuccessor to LZMA Utils.\n\nThe core of the XZ Utils compression code is based on LZMA SDK, but\nit has been modified quite a lot to be suitable for XZ Utils.  The\nprimary compression algorithm is currently LZMA2, which is used\ninside the .xz container format.  With typical files, XZ Utils\ncreate 30 % smaller output than gzip and 15 % smaller output than\nbzip2.\n",
-            "maintainers": [
-                {
-                    "email": "nix@andrewzah.com",
-                    "github": "andrewzah",
-                    "githubId": 9789467,
-                    "keys": [
-                        {
-                            "fingerprint": "D87B D9DC F11B ACD6 CDB4 0CB2 1373 2FB1 3E61 E0BE"
-                        }
-                    ],
-                    "matrix": "@andrewzah:matrix.abare.party",
-                    "name": "Andrew Zah"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/nix/store/r88gxcdviidyc9y0fgq4gnpfigl7z6bg-source/pkgs/by-name/xz/xz/package.nix",
-                "line": 99
-            },
-            "name": "fxz-0-unstable-2022-01-09",
-            "nonTeamMaintainers": [
-                {
-                    "email": "nix@andrewzah.com",
-                    "github": "andrewzah",
-                    "githubId": 9789467,
-                    "keys": [
-                        {
-                            "fingerprint": "D87B D9DC F11B ACD6 CDB4 0CB2 1373 2FB1 3E61 E0BE"
-                        }
-                    ],
-                    "matrix": "@andrewzah:matrix.abare.party",
-                    "name": "Andrew Zah"
-                }
-            ],
-            "outputsToInstall": [
-                "bin",
-                "man"
-            ],
-            "pkgConfigModules": [
-                "libflzma"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/ccicnce113424/nix-packages/blob/HEAD/pkgs/by-name/xz/xz/package.nix#L84",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "fxz-0-unstable-2022-01-09",
-        "outputName": "bin",
-        "outputs": {
-            "bin": null,
-            "dev": null,
-            "doc": null,
-            "man": null,
-            "out": null
-        },
-        "pname": "fxz",
-        "system": "x86_64-linux",
-        "version": "0-unstable-2022-01-09",
-        "_attr": "fxz",
-        "_repo": "ccicnce113424"
-    },
     "nur.repos.ccicnce113424.gaze": {
         "meta": {
             "available": true,
@@ -191681,121 +191437,6 @@
         "system": "x86_64-linux",
         "version": "1.7-unstable-2026-12-04",
         "_attr": "pipewire-bluez5-lhdc-git",
-        "_repo": "ccicnce113424"
-    },
-    "nur.repos.ccicnce113424.pipewire-bluez5-lhdc-jd-git": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "PipeWire bluez5 SPA plugins with LHDC v5 codec support (fork with ABR, runtime quality and decoding)",
-            "homepage": "https://github.com/josephdove/pipewire-lhdc",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "pipewire-bluez5-lhdc-jd-git",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "pipewire-bluez5-lhdc-jd-git",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "maintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/pipewire-bluez5-lhdc-jd-git/default.nix",
-                "line": 146
-            },
-            "name": "pipewire-bluez5-lhdc-jd-git-1.7-unstable-2026-06-18",
-            "nonTeamMaintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/pipewire-bluez5-lhdc-jd-git/default.nix#L143",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "pipewire-bluez5-lhdc-jd-git-1.7-unstable-2026-06-18",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "pipewire-bluez5-lhdc-jd-git",
-        "system": "x86_64-linux",
-        "version": "1.7-unstable-2026-06-18",
-        "_attr": "pipewire-bluez5-lhdc-jd-git",
         "_repo": "ccicnce113424"
     },
     "nur.repos.ccicnce113424.pixes": {
@@ -381303,7 +380944,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/meain/pkgs/probe/default.nix",
-                "line": 52
+                "line": 54
             },
             "name": "probe-0.6.0-rc327",
             "nonTeamMaintainers": [
@@ -381358,7 +380999,7 @@
                 "x86_64-redox",
                 "wasm32-wasip1"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/meain/pkgs/probe/default.nix#L49",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/meain/pkgs/probe/default.nix#L51",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -470406,6 +470047,92 @@
         "_attr": "gt3-revisited-unwrapped",
         "_repo": "mio"
     },
+    "nur.repos.mio.gt4-revisited": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/matt-pulsipher/GT4-revisited/releases/tag/v0.1.4",
+            "description": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (needs your own disc)",
+            "homepage": "https://github.com/matt-pulsipher/GT4-revisited",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "gt4-revisited",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "gt4-revisited",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "GT4 Revisited reimplements Gran Turismo 4 for modern platforms on GT3\nRevisited's shared engine. It contains no game code, data or assets:\neverything is read at run time from a disc image made from your own copy\n(`gt4r /path/to/Gran-Turismo-4.iso`). The release also ships `gt4tool`,\na command-line tool for inspecting the disc's files.\n",
+            "mainProgram": "gt4r",
+            "maintainers": [],
+            "name": "gt4-revisited-0.1.4",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt4-revisited/package.nix#L116",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "gt4-revisited-0.1.4",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "gt4-revisited",
+        "system": "x86_64-linux",
+        "version": "0.1.4",
+        "_attr": "gt4-revisited",
+        "_repo": "mio"
+    },
     "nur.repos.mio.guitar-pro": {
         "meta": {
             "available": false,
@@ -475801,19 +475528,8 @@
     "nur.repos.mio.longroad": {
         "meta": {
             "available": true,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
-                    },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
-                }
-            ],
             "broken": false,
-            "description": "Direct3D 12 compatibility runtime for Xbox Series titles on Windows",
+            "description": "Direct3D 12 compatibility runtime for Xbox Series titles, run through Wine",
             "homepage": "https://github.com/Lesloo/longroad",
             "identifiers": {
                 "cpeParts": {
@@ -475855,8 +475571,8 @@
                 "spdxId": "GPL-3.0-or-later",
                 "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
             },
-            "longDescription": "This MinGW build uses the system Direct3D 12 runtime. Upstream's\nside-by-side Agility SDK loading requires its MSVC build.\n",
-            "mainProgram": "longroad.exe",
+            "longDescription": "Runs the Windows Longroad build through Wine's Direct3D 12 to Vulkan\ntranslation layer. AMD unified-memory support requires Longroad-side\nintegration with RADV's private xmem API and is not enabled by this\nlauncher yet.\n",
+            "mainProgram": "longroad",
             "maintainers": [],
             "name": "longroad-0.1.0-unstable-2026-12-03",
             "nonTeamMaintainers": [],
@@ -475864,9 +475580,9 @@
                 "out"
             ],
             "platforms": [
-                "x86_64-windows"
+                "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/lo/longroad/package.nix#L78",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/lo/longroad/package.nix#L111",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -475876,12 +475592,12 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "longroad-x86_64-w64-mingw32-0.1.0-unstable-2026-12-03",
+        "name": "longroad-0.1.0-unstable-2026-12-03",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "longroad-x86_64-w64-mingw32",
+        "pname": "longroad",
         "system": "x86_64-linux",
         "version": "0.1.0-unstable-2026-12-03",
         "_attr": "longroad",
@@ -491004,6 +490720,113 @@
         "_attr": "source-recomp",
         "_repo": "mio"
     },
+    "nur.repos.mio.sp2recomp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Splatoon 2 v5.5.2 source recompiler and Windows runtime build tools",
+            "homepage": "https://github.com/bangmcpe3321/sp2recomp",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "sp2recomp",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "sp2recomp",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Packages the source and build tools for the Windows x64 Splatoon 2\nrecompiler. Building the game executable requires the user's own USA\nv5.5.2 ExeFS and the LLVM-MinGW toolchain; the generated executable is\nWindows-only. Supply SP2_V552_EXEFS and SP2_V552_DATA before generation.\nBuild output is written to SP2_RECOMP_WORKDIR, or to the versioned\nsp2recomp directory under XDG_DATA_HOME by default.\n",
+            "mainProgram": "sp2recomp-build",
+            "maintainers": [],
+            "name": "sp2recomp-1.0.4",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/sp/sp2recomp/package.nix#L76",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "sp2recomp-1.0.4",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "sp2recomp",
+        "system": "x86_64-linux",
+        "version": "1.0.4",
+        "_attr": "sp2recomp",
+        "_repo": "mio"
+    },
     "nur.repos.mio.speedbreaker-carbon": {
         "meta": {
             "available": true,
@@ -495658,6 +495481,94 @@
         "system": "x86_64-linux",
         "version": "2026-11-06",
         "_attr": "vibedarling",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.victory-xmem": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Windows command-line tools for VIctory xmem",
+            "homepage": "https://github.com/lobomfz/VIctory-xmem",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "victory-xmem",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "victory-xmem",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "victory.exe",
+            "maintainers": [],
+            "name": "victory-xmem-0.1.0-unstable-2026-12-04",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-windows"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vi/victory-xmem/package.nix#L53",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "victory-xmem-x86_64-w64-mingw32-0.1.0-unstable-2026-12-04",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "victory-xmem-x86_64-w64-mingw32",
+        "system": "x86_64-linux",
+        "version": "0.1.0-unstable-2026-12-04",
+        "_attr": "victory-xmem",
         "_repo": "mio"
     },
     "nur.repos.mio.video-speed-controller-firefox": {
@@ -1148814,7 +1148725,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.5597",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.5613",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1148871,7 +1148782,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 145
             },
-            "name": "magpie-0.1.5597",
+            "name": "magpie-0.1.5613",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1148915,14 +1148826,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5597",
+        "name": "magpie-0.1.5613",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5597",
+        "version": "0.1.5613",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
