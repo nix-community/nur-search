@@ -488348,6 +488348,83 @@
         "_attr": "rigs-of-rods_patched",
         "_repo": "mio"
     },
+    "nur.repos.mio.ring-fit-recomp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Build kit for Ring Fit Recomp using your own game dump",
+            "homepage": "https://radicle.network/nodes/iris.radicle.network/rad%3Az4FRkA5XddnK9joFuV57c6Akua4po",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "ring-fit-recomp-build-kit",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "ring-fit-recomp-build-kit",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "ring-fit-recomp-build",
+            "maintainers": [],
+            "name": "ring-fit-recomp-build-kit-0.1.0-unstable-2026-12-04",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ri/ring-fit-recomp/package.nix#L127",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "ring-fit-recomp-build-kit-0.1.0-unstable-2026-12-04",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "ring-fit-recomp-build-kit",
+        "system": "x86_64-linux",
+        "version": "0.1.0-unstable-2026-12-04",
+        "_attr": "ring-fit-recomp",
+        "_repo": "mio"
+    },
     "nur.repos.mio.rocksmith-custom-song-toolkit": {
         "meta": {
             "available": true,
@@ -1030682,7 +1030759,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://gitlab.com/gitlab-org/gitlab-runner/blob/v19.6.1/CHANGELOG.md",
+            "changelog": "https://gitlab.com/gitlab-org/gitlab-runner/blob/v19.6.2/CHANGELOG.md",
             "description": "GitLab Runner, the continuous integration executor of GitLab (upstream prebuilt binary)",
             "homepage": "https://docs.gitlab.com/runner",
             "identifiers": {
@@ -1030727,7 +1030804,7 @@
             },
             "mainProgram": "gitlab-runner",
             "maintainers": [],
-            "name": "gitlab-runner-bin-19.6.1",
+            "name": "gitlab-runner-bin-19.6.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1030751,14 +1030828,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gitlab-runner-bin-19.6.1",
+        "name": "gitlab-runner-bin-19.6.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gitlab-runner-bin",
         "system": "x86_64-linux",
-        "version": "19.6.1",
+        "version": "19.6.2",
         "_attr": "gitlab-runner-bin",
         "_repo": "unstable-code"
     },
@@ -1030766,7 +1030843,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0",
+            "changelog": "https://gitlab.com/gitlab-org/cli/-/releases/v1.135.0",
             "description": "GitLab CLI tool bringing GitLab to your command line (upstream prebuilt binary)",
             "homepage": "https://gitlab.com/gitlab-org/cli",
             "identifiers": {
@@ -1030811,7 +1030888,7 @@
             },
             "mainProgram": "glab",
             "maintainers": [],
-            "name": "glab-bin-1.134.0",
+            "name": "glab-bin-1.135.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1030835,14 +1030912,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "glab-bin-1.134.0",
+        "name": "glab-bin-1.135.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "glab-bin",
         "system": "x86_64-linux",
-        "version": "1.134.0",
+        "version": "1.135.0",
         "_attr": "glab-bin",
         "_repo": "unstable-code"
     },
