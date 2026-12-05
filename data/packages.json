@@ -212045,7 +212045,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5662",
+            "name": "magpie-0.1.5689",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -212071,14 +212071,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5662",
+        "name": "magpie-0.1.5689",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5662",
+        "version": "0.1.5689",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -470751,6 +470751,129 @@
         "_attr": "hanga-signal",
         "_repo": "mio"
     },
+    "nur.repos.mio.harper": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/Automattic/harper/releases/tag/v3.3.0",
+            "description": "Grammar checker for developers",
+            "homepage": "https://github.com/Automattic/harper",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "harper",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "harper",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "longDescription": "Harper is an offline grammar and spelling checker. This package installs\nthe `harper-ls` language server, which editors and IDEs talk to, and the\n`harper-cli` command line linter.\n",
+            "mainProgram": "harper-ls",
+            "maintainers": [],
+            "name": "harper-3.3.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ha/harper/package.nix#L56",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "harper-3.3.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "harper",
+        "system": "x86_64-linux",
+        "version": "3.3.0",
+        "_attr": "harper",
+        "_repo": "mio"
+    },
     "nur.repos.mio.hcxtools": {
         "meta": {
             "available": true,
@@ -475190,6 +475313,30 @@
                 "out"
             ],
             "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
                 "aarch64-darwin"
             ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ll/llpe/package.nix#L165",
@@ -475271,6 +475418,30 @@
                 "out"
             ],
             "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
                 "aarch64-darwin"
             ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ll/llpe/package.nix#L165",
@@ -486100,7 +486271,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L589",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L594",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -486210,7 +486381,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L589",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/projectdodo-launcher/package.nix#L594",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
