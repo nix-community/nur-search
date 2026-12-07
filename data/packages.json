@@ -19531,7 +19531,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5864",
+            "name": "magpie-0.1.5876",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -19549,14 +19549,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5864",
+        "name": "magpie-0.1.5876",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5864",
+        "version": "0.1.5876",
         "_attr": "magpie",
         "_repo": "Emin017"
     },
@@ -67036,7 +67036,7 @@
             },
             "mainProgram": "ghost-downloader-3",
             "maintainers": [],
-            "name": "ghost-downloader-3-4.6.4",
+            "name": "ghost-downloader-3-4.6.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -67084,14 +67084,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ghost-downloader-3-4.6.4",
+        "name": "ghost-downloader-3-4.6.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ghost-downloader",
         "system": "x86_64-linux",
-        "version": "3-4.6.4",
+        "version": "3-4.6.5",
         "_attr": "ghost-downloader-3",
         "_repo": "XiaoXioe"
     },
@@ -212320,6 +212320,91 @@
         "version": "1.2.2",
         "_attr": "stable",
         "_repo": "dartotsu"
+    },
+    "nur.repos.davinci42.ardia-cli": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.7.0",
+            "description": "Command-line interface for driving Ardia browser",
+            "homepage": "https://ardia.dev/cli/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "ardia-cli",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "ardia-cli",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "ardia",
+            "maintainers": [],
+            "name": "ardia-cli-0.7.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia-cli/default.nix#L56",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "ardia-cli-0.7.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "ardia-cli",
+        "system": "x86_64-linux",
+        "version": "0.7.0",
+        "_attr": "ardia-cli",
+        "_repo": "davinci42"
     },
     "nur.repos.davinci42.basic-memory": {
         "meta": {
