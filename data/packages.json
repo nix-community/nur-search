@@ -303934,12 +303934,12 @@
             },
             "mainProgram": "truckersmp-cli",
             "maintainers": [],
-            "name": "truckersmp-cli-0.10.2.1",
+            "name": "truckersmp-cli-0.11.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/iuricarras/pkgs/truckersmp-cli/default.nix#L59",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/iuricarras/pkgs/truckersmp-cli/default.nix#L68",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -303949,14 +303949,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "truckersmp-cli-0.10.2.1",
+        "name": "truckersmp-cli-0.11.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "truckersmp-cli",
         "system": "x86_64-linux",
-        "version": "0.10.2.1",
+        "version": "0.11.0",
         "_attr": "truckersmp-cli",
         "_repo": "iuricarras"
     },
@@ -306374,7 +306374,7 @@
             },
             "mainProgram": "claude",
             "maintainers": [],
-            "name": "claude-code-bin-2.1.337",
+            "name": "claude-code-bin-2.1.339",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -306395,14 +306395,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "claude-code-bin-2.1.337",
+        "name": "claude-code-bin-2.1.339",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-code-bin",
         "system": "x86_64-linux",
-        "version": "2.1.337",
+        "version": "2.1.339",
         "_attr": "claude-code-bin",
         "_repo": "jeffguorg"
     },
@@ -307290,7 +307290,7 @@
             },
             "mainProgram": "kagent",
             "maintainers": [],
-            "name": "kagent-bin-v1.0.1",
+            "name": "kagent-bin-v1.1.0-alpha1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -307311,12 +307311,12 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kagent-bin-v1.0.1",
+        "name": "kagent-bin-v1.1.0-alpha1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "kagent-bin-v1.0.1",
+        "pname": "kagent-bin-v1.1.0-alpha1",
         "system": "x86_64-linux",
         "version": "",
         "_attr": "kagent-bin",
@@ -307579,7 +307579,7 @@
             },
             "mainProgram": "omp",
             "maintainers": [],
-            "name": "oh-my-pi-bin-19.4.8",
+            "name": "oh-my-pi-bin-19.4.9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -307600,14 +307600,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oh-my-pi-bin-19.4.8",
+        "name": "oh-my-pi-bin-19.4.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oh-my-pi-bin",
         "system": "x86_64-linux",
-        "version": "19.4.8",
+        "version": "19.4.9",
         "_attr": "oh-my-pi-bin",
         "_repo": "jeffguorg"
     },
@@ -468394,7 +468394,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/by-name/ds4.nix",
                 "line": 54
             },
-            "name": "ds4-0-unstable-2026-11-03",
+            "name": "ds4-0-unstable-2026-12-07",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -468442,14 +468442,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ds4-0-unstable-2026-11-03",
+        "name": "ds4-0-unstable-2026-12-07",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ds4",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-03",
+        "version": "0-unstable-2026-12-07",
         "_attr": "ds4",
         "_repo": "nagy"
     },
@@ -475689,6 +475689,157 @@
         "_attr": "osmos-demo",
         "_repo": "nagy"
     },
+    "nur.repos.nagy.oxidot": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/balx/oxidot/releases/tag/v0.1.0",
+            "description": "Fast, dependency-free Graphviz dot layout engine and SVG renderer",
+            "homepage": "https://github.com/balx/oxidot",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "oxidot",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "oxidot",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Reimplements the `dot` layout engine, the DOT parser and an SVG writer in\nRust with zero dependencies: network-simplex ranking, crossing\nminimization, spline routing, HTML-like labels and record shapes.\nOutput follows dot's SVG structure, so post-processing tools keep working.\nSupports `-Tsvg`, `-Tjson` and `-Tplain`, and builds for WebAssembly.\n",
+            "mainProgram": "oxidot",
+            "maintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/by-name/oxidot.nix",
+                "line": 36
+            },
+            "name": "oxidot-0.1.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/by-name/oxidot.nix#L25",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "oxidot-0.1.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "oxidot",
+        "system": "x86_64-linux",
+        "version": "0.1.0",
+        "_attr": "oxidot",
+        "_repo": "nagy"
+    },
     "nur.repos.nagy.paperify": {
         "meta": {
             "available": true,
@@ -476757,9 +476908,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/aiortc.nix",
-                "line": 60
+                "line": 58
             },
-            "name": "python3.14-aiortc-1.17.0",
+            "name": "python3.14-aiortc-1.17.2",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -476809,12 +476960,12 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/aiortc.nix#L57",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/aiortc.nix#L55",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-aiortc-1.17.0",
+        "name": "python3.14-aiortc-1.17.2",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -476822,7 +476973,7 @@
         },
         "pname": "python3.14-aiortc",
         "system": "x86_64-linux",
-        "version": "1.17.0",
+        "version": "1.17.2",
         "_attr": "python3Packages.aiortc",
         "_repo": "nagy"
     },
@@ -477002,6 +477153,151 @@
         "system": "x86_64-linux",
         "version": "2.2.0",
         "_attr": "python3Packages.blender-asset-tracer",
+        "_repo": "nagy"
+    },
+    "nur.repos.nagy.python3Packages.cactus-compute": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Local voice, vision, agents and quantized language-model inference",
+            "homepage": "https://pypi.org/project/cactus-compute/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cactus-compute",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cactus-compute",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "cactus",
+            "maintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/cactus-compute.nix",
+                "line": 144
+            },
+            "name": "python3.14-cactus-compute-4.3.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/cactus-compute.nix#L131",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                },
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "python3.14-cactus-compute-4.3.1",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "python3.14-cactus-compute",
+        "system": "x86_64-linux",
+        "version": "4.3.1",
+        "_attr": "python3Packages.cactus-compute",
         "_repo": "nagy"
     },
     "nur.repos.nagy.python3Packages.convcolors": {
@@ -477279,7 +477575,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/dbussy.nix",
                 "line": 35
             },
-            "name": "python3.14-dbussy-1.3-unstable-2024-08-30",
+            "name": "python3.14-dbussy-1.3-unstable-2026-10-29",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -477327,7 +477623,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-dbussy-1.3-unstable-2024-08-30",
+        "name": "python3.14-dbussy-1.3-unstable-2026-10-29",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -477335,7 +477631,7 @@
         },
         "pname": "python3.14-dbussy",
         "system": "x86_64-linux",
-        "version": "1.3-unstable-2024-08-30",
+        "version": "1.3-unstable-2026-10-29",
         "_attr": "python3Packages.dbussy",
         "_repo": "nagy"
     },
@@ -480574,7 +480870,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/pylibsrtp.nix",
                 "line": 52
             },
-            "name": "python3.14-pylibsrtp-1.0.0",
+            "name": "python3.14-pylibsrtp-1.1.0",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -480629,7 +480925,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pylibsrtp-1.0.0",
+        "name": "python3.14-pylibsrtp-1.1.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -480637,7 +480933,7 @@
         },
         "pname": "python3.14-pylibsrtp",
         "system": "x86_64-linux",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "_attr": "python3Packages.pylibsrtp",
         "_repo": "nagy"
     },
@@ -480903,7 +481199,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/pytest-embedded.nix",
                 "line": 40
             },
-            "name": "python3.14-pytest-embedded-2.9.3",
+            "name": "python3.14-pytest-embedded-2.12.0",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -480958,7 +481254,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pytest-embedded-2.9.3",
+        "name": "python3.14-pytest-embedded-2.12.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -480966,7 +481262,7 @@
         },
         "pname": "python3.14-pytest-embedded",
         "system": "x86_64-linux",
-        "version": "2.9.3",
+        "version": "2.12.0",
         "_attr": "python3Packages.pytest-embedded",
         "_repo": "nagy"
     },
@@ -481244,9 +481540,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/ta-lib.nix",
-                "line": 46
+                "line": 57
             },
-            "name": "python3.14-ta-lib-0.7.1",
+            "name": "python3.14-ta-lib-0.8.4",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -481296,12 +481592,12 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/ta-lib.nix#L43",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/ta-lib.nix#L54",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-ta-lib-0.7.1",
+        "name": "python3.14-ta-lib-0.8.4",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -481309,7 +481605,7 @@
         },
         "pname": "python3.14-ta-lib",
         "system": "x86_64-linux",
-        "version": "0.7.1",
+        "version": "0.8.4",
         "_attr": "python3Packages.ta-lib",
         "_repo": "nagy"
     },
@@ -483688,6 +483984,157 @@
         "system": "x86_64-linux",
         "version": "0.3.5",
         "_attr": "sqlite-zstd",
+        "_repo": "nagy"
+    },
+    "nur.repos.nagy.svgtrim": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/balx/svgtrim/releases/tag/v0.1.1",
+            "description": "Rust port of svgo: same output, much faster",
+            "homepage": "https://github.com/balx/svgtrim",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "svgtrim",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "svgtrim",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Runs svgo's preset-default plugin pipeline and produces byte-identical\noutput. The XML parser, CSS parser and minifier, selector engine, number\nformatting and argument parsing are hand-written ports, so the shipped\nbinary has no runtime dependencies.\n",
+            "mainProgram": "svgtrim",
+            "maintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/by-name/svgtrim.nix",
+                "line": 37
+            },
+            "name": "svgtrim-0.1.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "danielnagy@posteo.de",
+                    "github": "nagy",
+                    "githubId": 692274,
+                    "keys": [
+                        {
+                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
+                        }
+                    ],
+                    "name": "Daniel Nagy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/by-name/svgtrim.nix#L27",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "svgtrim-0.1.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "svgtrim",
+        "system": "x86_64-linux",
+        "version": "0.1.1",
+        "_attr": "svgtrim",
         "_repo": "nagy"
     },
     "nur.repos.nagy.terraform-graph-beautifier": {
@@ -814120,7 +814567,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sakuraba07/pkgs/omp/default.nix",
                 "line": 68
             },
-            "name": "omp-19.4.8",
+            "name": "omp-19.4.9",
             "nonTeamMaintainers": [
                 {
                     "github": "sakuraba07",
@@ -814148,14 +814595,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "omp-19.4.8",
+        "name": "omp-19.4.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "omp",
         "system": "x86_64-linux",
-        "version": "19.4.8",
+        "version": "19.4.9",
         "_attr": "omp",
         "_repo": "sakuraba07"
     },
