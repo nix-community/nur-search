@@ -6166,7 +6166,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "ai-robots-txt-2.2",
+            "name": "ai-robots-txt-2.3",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -6181,14 +6181,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ai-robots-txt-2.2",
+        "name": "ai-robots-txt-2.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ai-robots-txt",
         "system": "x86_64-linux",
-        "version": "2.2",
+        "version": "2.3",
         "_attr": "ai-robots-txt",
         "_repo": "AndrewKvalheim"
     },
@@ -7733,6 +7733,147 @@
         "_attr": "fediblockhole",
         "_repo": "AndrewKvalheim"
     },
+    "nur.repos.AndrewKvalheim.feedbin-tools": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Command line toolkit for working with the Feedbin HTTP API",
+            "homepage": "https://github.com/crossjam/feedbin-tools",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "feedbin-tools",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "feedbin-tools",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "feedbin-tools",
+            "maintainers": [],
+            "name": "feedbin-tools-0.1.0-unstable-2023-10-26",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/AndrewKvalheim/library/feedbin-tools.pkg.nix#L14",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "feedbin-tools-0.1.0-unstable-2023-10-26",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "feedbin-tools",
+        "system": "x86_64-linux",
+        "version": "0.1.0-unstable-2023-10-26",
+        "_attr": "feedbin-tools",
+        "_repo": "AndrewKvalheim"
+    },
     "nur.repos.AndrewKvalheim.git-diff-image": {
         "meta": {
             "available": true,
@@ -8309,7 +8450,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "josm-plugin-build-env-19700-36538",
+            "name": "josm-plugin-build-env-19700-36539",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -8319,14 +8460,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "josm-plugin-build-env-19700-36538",
+        "name": "josm-plugin-build-env-19700-36539",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "josm-plugin-build-env",
         "system": "x86_64-linux",
-        "version": "19700-36538",
+        "version": "19700-36539",
         "_attr": "josm-plugin-build-env",
         "_repo": "AndrewKvalheim"
     },
@@ -27992,7 +28133,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-13.1.14",
+            "name": "ps5upload-13.1.19",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -28017,14 +28158,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-13.1.14",
+        "name": "ps5upload-13.1.19",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "13.1.14",
+        "version": "13.1.19",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
