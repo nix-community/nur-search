@@ -264842,6 +264842,90 @@
         "_attr": "baidunetdisk",
         "_repo": "freegoxing"
     },
+    "nur.repos.freegoxing.codexplusplus": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v2.9.7",
+            "description": "Desktop enhancement and management tool for AI coding agents",
+            "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "codexplusplus",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "codexplusplus",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "codex-plus-plus",
+            "maintainers": [],
+            "name": "codexplusplus-2.9.7",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/freegoxing/pkgs/codexplusplus/default.nix#L77",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "codexplusplus-2.9.7",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "codexplusplus",
+        "system": "x86_64-linux",
+        "version": "2.9.7",
+        "_attr": "codexplusplus",
+        "_repo": "freegoxing"
+    },
     "nur.repos.freegoxing.equation-exporter": {
         "meta": {
             "available": true,
@@ -509156,7 +509240,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/kodama-community/kodama/releases/tag/v1.2.1",
+            "changelog": "https://github.com/kodama-community/kodama/releases/tag/v1.4.0",
             "description": "Typst-friendly static Zettelk\u00e4sten site generator",
             "downloadPage": "https://github.com/kodama-community/kodama/releases",
             "homepage": "https://github.com/kodama-community/kodama",
@@ -509219,7 +509303,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ko/kodama/package.nix",
                 "line": 33
             },
-            "name": "kodama-1.2.1",
+            "name": "kodama-1.4.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -509282,14 +509366,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kodama-1.2.1",
+        "name": "kodama-1.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "kodama",
         "system": "x86_64-linux",
-        "version": "1.2.1",
+        "version": "1.4.0",
         "_attr": "kodama",
         "_repo": "prince213"
     },
@@ -509388,7 +509472,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ks/ksh93/package.nix",
                 "line": 84
             },
-            "name": "ksh93-1.0.10-unstable-2026-12-07",
+            "name": "ksh93-1.0.10-unstable-2026-12-08",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -509458,14 +509542,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ksh93-1.0.10-unstable-2026-12-07",
+        "name": "ksh93-1.0.10-unstable-2026-12-08",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ksh93",
         "system": "x86_64-linux",
-        "version": "1.0.10-unstable-2026-12-07",
+        "version": "1.0.10-unstable-2026-12-08",
         "_attr": "ksh93",
         "_repo": "prince213"
     },
@@ -676737,7 +676821,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.54.0",
+            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.55.0",
             "description": "MCP server for controlling a real iPhone via macOS iPhone Mirroring",
             "downloadPage": "https://github.com/jfarcand/mirroir-mcp/releases",
             "homepage": "https://mirroir.dev/",
@@ -676799,9 +676883,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/mi/mirroir-mcp/package.nix",
-                "line": 52
+                "line": 45
             },
-            "name": "mirroir-mcp-0.54.0",
+            "name": "mirroir-mcp-0.55.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -676822,19 +676906,19 @@
             "platforms": [
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/mi/mirroir-mcp/package.nix#L47",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/mi/mirroir-mcp/package.nix#L40",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "mirroir-mcp-0.54.0",
+        "name": "mirroir-mcp-0.55.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mirroir-mcp",
         "system": "x86_64-linux",
-        "version": "0.54.0",
+        "version": "0.55.0",
         "_attr": "mirroir-mcp",
         "_repo": "prince213"
     },
@@ -680501,7 +680585,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.6",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.7",
             "description": "LLM gateway",
             "downloadPage": "https://github.com/TokenFlux/TokenRouter/releases",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
@@ -680577,7 +680661,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 122
             },
-            "name": "tokenrouter-0.8.6",
+            "name": "tokenrouter-0.8.7",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -680632,14 +680716,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.8.6",
+        "name": "tokenrouter-0.8.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.8.6",
+        "version": "0.8.7",
         "_attr": "tokenrouter",
         "_repo": "prince213"
     },
@@ -971090,6 +971174,100 @@
         "version": "2026-11-30",
         "_attr": "wshowlyrics-unstable",
         "_repo": "unstable-code"
+    },
+    "nur.repos.uriotv.cadcraft": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Computer-aided design and drafting application",
+            "homepage": "https://github.com/storytold/cadcraft",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cadcraft",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cadcraft",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "MIT License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "mit",
+                        "spdxId": "MIT",
+                        "url": "https://spdx.org/licenses/MIT.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "Apache License 2.0",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "asl20",
+                        "spdxId": "Apache-2.0",
+                        "url": "https://spdx.org/licenses/Apache-2.0.html"
+                    }
+                ],
+                "operator": "OR",
+                "redistributable": false
+            },
+            "mainProgram": "cadcraft",
+            "maintainers": [],
+            "name": "cadcraft-0.21.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/uriotv/lib/artcraft/default.nix#L44",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cadcraft-0.21.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cadcraft",
+        "system": "x86_64-linux",
+        "version": "0.21.0",
+        "_attr": "cadcraft",
+        "_repo": "uriotv"
     },
     "nur.repos.uriotv.cybergrub2077": {
         "meta": {
