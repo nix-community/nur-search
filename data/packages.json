@@ -211897,7 +211897,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.5916",
+            "name": "magpie-0.1.5933",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -211923,14 +211923,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.5916",
+        "name": "magpie-0.1.5933",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.5916",
+        "version": "0.1.5933",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -463249,7 +463249,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.25.12",
+            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.25.15",
             "description": "CNB CLI is the command line tool of CNB platform OpenAPI",
             "homepage": "https://docs.cnb.cool/zh/develops/cnb-cli.html",
             "identifiers": {
@@ -463303,7 +463303,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/cnb-cli/default.nix",
                 "line": 43
             },
-            "name": "cnb-cli-1.25.12",
+            "name": "cnb-cli-1.25.15",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -463322,14 +463322,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cnb-cli-1.25.12",
+        "name": "cnb-cli-1.25.15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cnb-cli",
         "system": "x86_64-linux",
-        "version": "1.25.12",
+        "version": "1.25.15",
         "_attr": "cnb-cli",
         "_repo": "mzwing"
     },
@@ -464796,7 +464796,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.125",
+            "changelog": "https://github.com/cortexkit/magic-context/releases/tag/v0.49.129",
             "description": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit",
             "homepage": "https://github.com/cortexkit/magic-context",
             "identifiers": {
@@ -464850,7 +464850,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/magic-context/default.nix",
                 "line": 48
             },
-            "name": "magic-context-0.49.125",
+            "name": "magic-context-0.49.129",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -464869,14 +464869,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.125",
+        "name": "magic-context-0.49.129",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.125",
+        "version": "0.49.129",
         "_attr": "magic-context",
         "_repo": "mzwing"
     },
@@ -465230,6 +465230,94 @@
         "system": "x86_64-linux",
         "version": "0.2.3",
         "_attr": "manboster-rc",
+        "_repo": "mzwing"
+    },
+    "nur.repos.mzwing.narra": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/lxsmnsyc/narra/releases/tag/v0.3.2",
+            "description": "Compiled language with TypeScript-style syntax, Rust-style semantics, and memory safety without a garbage collector",
+            "homepage": "https://github.com/lxsmnsyc/narra",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "narra",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "narra",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "narrac",
+            "maintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/narra/default.nix",
+                "line": 72
+            },
+            "name": "narra-0.3.2",
+            "nonTeamMaintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mzwing/pkgs/narra/default.nix#L67",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "narra-0.3.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "narra",
+        "system": "x86_64-linux",
+        "version": "0.3.2",
+        "_attr": "narra",
         "_repo": "mzwing"
     },
     "nur.repos.mzwing.obelisk": {
@@ -466247,6 +466335,84 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2026-03-11",
         "_attr": "typenix-vscode",
+        "_repo": "mzwing"
+    },
+    "nur.repos.mzwing.vscode-extensions.lxsmnsyc.narra": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Syntax highlighting and language configuration for Narra",
+            "homepage": "https://github.com/lxsmnsyc/narra",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "vscode-extension-lxsmnsyc-narra",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "vscode-extension-lxsmnsyc-narra",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [],
+            "name": "vscode-extension-lxsmnsyc-narra-0.3.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mzwing/pkgs/vscode-extensions/lxsmnsyc/narra/default.nix#L180",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "vscode-extension-lxsmnsyc-narra-0.3.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "vscode-extension-lxsmnsyc-narra",
+        "system": "x86_64-linux",
+        "version": "0.3.2",
+        "_attr": "vscode-extensions.lxsmnsyc.narra",
         "_repo": "mzwing"
     },
     "nur.repos.mzwing.vscode-extensions.ryanrasti.typenix": {
@@ -972597,7 +972763,7 @@
             "available": true,
             "broken": false,
             "description": "Go implementation of the Pi coding agent",
-            "homepage": "https://github.com/MichaelKinsy/PiG",
+            "homepage": "https://github.com/Pi-in-Go/PiG",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -972702,7 +972868,7 @@
             ],
             "mainProgram": "pig",
             "maintainers": [],
-            "name": "pig-0.9.5-unstable-2026-12-07",
+            "name": "pig-0.9.5-unstable-2026-12-08",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -972733,14 +972899,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pig-0.9.5-unstable-2026-12-07",
+        "name": "pig-0.9.5-unstable-2026-12-08",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pig",
         "system": "x86_64-linux",
-        "version": "0.9.5-unstable-2026-12-07",
+        "version": "0.9.5-unstable-2026-12-08",
         "_attr": "pig",
         "_repo": "uriotv"
     },
