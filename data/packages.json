@@ -104755,6 +104755,131 @@
         "_attr": "guitar",
         "_repo": "anas"
     },
+    "nur.repos.anas.hylo": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/hylo-lang/hylo-new/releases/tag/v0.0.10",
+            "description": "The Hylo programming language compiler",
+            "homepage": "https://hylo-lang.org/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "hylo",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "hylo",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "hc",
+            "maintainers": [
+                {
+                    "email": "anas.elgarhy.dev@gmail.com",
+                    "github": "0x61nas",
+                    "githubId": 44965145,
+                    "keys": [
+                        {
+                            "fingerprint": "E10B D192 9231 08C7 3C35 7EC3 83E0 3DC6 F383 4086"
+                        }
+                    ],
+                    "name": "Anas Elgarhy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/anas/pkgs/hylo/default.nix",
+                "line": 143
+            },
+            "name": "hylo-0.0.10",
+            "nonTeamMaintainers": [
+                {
+                    "email": "anas.elgarhy.dev@gmail.com",
+                    "github": "0x61nas",
+                    "githubId": 44965145,
+                    "keys": [
+                        {
+                            "fingerprint": "E10B D192 9231 08C7 3C35 7EC3 83E0 3DC6 F383 4086"
+                        }
+                    ],
+                    "name": "Anas Elgarhy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/anas/pkgs/hylo/default.nix#L138",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "hylo-0.0.10",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "hylo",
+        "system": "x86_64-linux",
+        "version": "0.0.10",
+        "_attr": "hylo",
+        "_repo": "anas"
+    },
     "nur.repos.anas.lpl": {
         "meta": {
             "available": true,
@@ -211360,7 +211485,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.7.0",
+            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.8.0",
             "description": "Command-line interface for driving Ardia browser",
             "homepage": "https://ardia.dev/cli/",
             "identifiers": {
@@ -211405,7 +211530,7 @@
             },
             "mainProgram": "ardia",
             "maintainers": [],
-            "name": "ardia-cli-0.7.0",
+            "name": "ardia-cli-0.8.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -211430,14 +211555,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ardia-cli-0.7.0",
+        "name": "ardia-cli-0.8.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ardia-cli",
         "system": "x86_64-linux",
-        "version": "0.7.0",
+        "version": "0.8.0",
         "_attr": "ardia-cli",
         "_repo": "davinci42"
     },
@@ -372017,7 +372142,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.14",
+            "changelog": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.15",
             "description": "Web interface for coding agents",
             "homepage": "https://github.com/pingdotgg/t3code",
             "identifiers": {
@@ -372074,7 +372199,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/t3code-bin/unwrapped.nix",
                 "line": 71
             },
-            "name": "t3code-bin-unwrapped-0.1.14",
+            "name": "t3code-bin-unwrapped-0.1.15",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -372100,14 +372225,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "t3code-bin-0.1.14",
+        "name": "t3code-bin-0.1.15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "t3code-bin",
         "system": "x86_64-linux",
-        "version": "0.1.14",
+        "version": "0.1.15",
         "_attr": "t3code-bin",
         "_repo": "merrkry"
     },
