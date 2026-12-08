@@ -67138,7 +67138,7 @@
             },
             "mainProgram": "ghost-downloader-3",
             "maintainers": [],
-            "name": "ghost-downloader-3-4.6.5",
+            "name": "ghost-downloader-3-4.6.6",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -67186,14 +67186,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ghost-downloader-3-4.6.5",
+        "name": "ghost-downloader-3-4.6.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ghost-downloader",
         "system": "x86_64-linux",
-        "version": "3-4.6.5",
+        "version": "3-4.6.6",
         "_attr": "ghost-downloader-3",
         "_repo": "XiaoXioe"
     },
@@ -67411,7 +67411,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "teldrive-2.0.16",
+            "name": "teldrive-2.0.17",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -67429,14 +67429,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "teldrive-2.0.16",
+        "name": "teldrive-2.0.17",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "teldrive",
         "system": "x86_64-linux",
-        "version": "2.0.16",
+        "version": "2.0.17",
         "_attr": "teldrive",
         "_repo": "XiaoXioe"
     },
@@ -309509,7 +309509,7 @@
             },
             "mainProgram": "botmux",
             "maintainers": [],
-            "name": "botmux-3.59.28",
+            "name": "botmux-3.64.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -309533,14 +309533,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "botmux-3.59.28",
+        "name": "botmux-3.64.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "botmux",
         "system": "x86_64-linux",
-        "version": "3.59.28",
+        "version": "3.64.0",
         "_attr": "botmux",
         "_repo": "jimmywang0417"
     },
@@ -309846,7 +309846,7 @@
             ],
             "mainProgram": "cage-desktop",
             "maintainers": [],
-            "name": "claude-cage-0.2.0",
+            "name": "claude-cage-0.2.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -309870,14 +309870,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "claude-cage-0.2.0",
+        "name": "claude-cage-0.2.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-cage",
         "system": "x86_64-linux",
-        "version": "0.2.0",
+        "version": "0.2.5",
         "_attr": "claude-cage",
         "_repo": "jimmywang0417"
     },
@@ -310532,7 +310532,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/grub-theme-dedsec/default.nix#L34",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/grub-theme-dedsec/default.nix#L50",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -310551,6 +310551,88 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2025-10-24",
         "_attr": "grub-theme-dedsec",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.hokit": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "changelog": "https://github.com/yabi-zzh/HoKit/releases/tag/v1.8.10",
+            "description": "HarmonyOS NEXT development toolkit for screen mirroring, profiling, and app signing",
+            "homepage": "https://github.com/yabi-zzh/HoKit",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "hokit",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "hokit",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "hokit",
+            "maintainers": [],
+            "name": "hokit-1.8.10",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/hokit/default.nix#L42",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "hokit-1.8.10",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "hokit",
+        "system": "x86_64-linux",
+        "version": "1.8.10",
+        "_attr": "hokit",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.qoder": {
@@ -310599,7 +310681,7 @@
             },
             "mainProgram": "qoder",
             "maintainers": [],
-            "name": "qoder-0.6.2",
+            "name": "qoder-0.6.6",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -310607,7 +310689,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/qoder/default.nix#L140",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/qoder/package.nix#L154",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -310623,14 +310705,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "qoder-0.6.2",
+        "name": "qoder-0.6.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qoder",
         "system": "x86_64-linux",
-        "version": "0.6.2",
+        "version": "0.6.6",
         "_attr": "qoder",
         "_repo": "jimmywang0417"
     },
@@ -310680,7 +310762,7 @@
             },
             "mainProgram": "qoder-cn",
             "maintainers": [],
-            "name": "qoder-cn-0.6.2",
+            "name": "qoder-cn-0.6.6",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -310688,7 +310770,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/qoder-cn/default.nix#L140",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/qoder/package.nix#L154",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -310704,14 +310786,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "qoder-cn-0.6.2",
+        "name": "qoder-cn-0.6.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qoder-cn",
         "system": "x86_64-linux",
-        "version": "0.6.2",
+        "version": "0.6.6",
         "_attr": "qoder-cn",
         "_repo": "jimmywang0417"
     },
@@ -310923,7 +311005,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/trae-cn/default.nix#L156",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/trae-cn/default.nix#L161",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -310996,7 +311078,7 @@
             },
             "mainProgram": "typora",
             "maintainers": [],
-            "name": "typora-0.11.18-plugin-1.19.16",
+            "name": "typora-0.11.18-plugin-1.19.18",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -311021,14 +311103,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "typora-0.11.18-plugin-1.19.16",
+        "name": "typora-0.11.18-plugin-1.19.18",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "typora",
         "system": "x86_64-linux",
-        "version": "0.11.18-plugin-1.19.16",
+        "version": "0.11.18-plugin-1.19.18",
         "_attr": "typora",
         "_repo": "jimmywang0417"
     },
@@ -311177,7 +311259,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/whitesur-kde/default.nix#L40",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/whitesur-kde/default.nix#L68",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -311277,6 +311359,90 @@
         "system": "x86_64-linux",
         "version": "4.6.1",
         "_attr": "xjtu-course-genius",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.xjtu-dzhz": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/xjtu-dzhz/dzhz/releases/tag/v6.2.2",
+            "description": "Daizong Box desktop toolkit for Xi'an Jiaotong University",
+            "homepage": "https://github.com/xjtu-dzhz/dzhz",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "xjtu-dzhz",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "xjtu-dzhz",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "xjtu-dzhz",
+            "maintainers": [],
+            "name": "xjtu-dzhz-6.2.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/xjtu-dzhz/default.nix#L80",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "xjtu-dzhz-6.2.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "xjtu-dzhz",
+        "system": "x86_64-linux",
+        "version": "6.2.2",
+        "_attr": "xjtu-dzhz",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.xjtutoolbox": {
@@ -966014,7 +966180,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.20.4",
+            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.20.5",
             "description": "Cross-platform dependency automation, with a patch for nix",
             "homepage": "https://github.com/renovatebot/renovate",
             "identifiers": {
@@ -966059,7 +966225,7 @@
             },
             "mainProgram": "renovate",
             "maintainers": [],
-            "name": "renovate-45.20.4",
+            "name": "renovate-45.20.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -966097,14 +966263,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "renovate-45.20.4",
+        "name": "renovate-45.20.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "renovate",
         "system": "x86_64-linux",
-        "version": "45.20.4",
+        "version": "45.20.5",
         "_attr": "renovate",
         "_repo": "trev"
     },
@@ -967361,7 +967527,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yt-dlp/yt-dlp/commits/9aefef95ee89b43ba9debe676f4d5ca6644ad1c0",
+            "changelog": "https://github.com/yt-dlp/yt-dlp/commits/65bef5dc8cfe1776c4d79da35e439dbdbb13a708",
             "description": "Feature-rich command-line audio/video downloader - master branch",
             "homepage": "https://github.com/yt-dlp/yt-dlp/",
             "identifiers": {
@@ -981029,7 +981195,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/x71c9/pkgs/augenblick/default.nix",
                 "line": 25
             },
-            "name": "augenblick-0.6.3",
+            "name": "augenblick-0.7.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -981066,14 +981232,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "augenblick-0.6.3",
+        "name": "augenblick-0.7.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "augenblick",
         "system": "x86_64-linux",
-        "version": "0.6.3",
+        "version": "0.7.0",
         "_attr": "augenblick",
         "_repo": "x71c9"
     },
