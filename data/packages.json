@@ -66249,6 +66249,108 @@
         "_attr": "ntsc-rs",
         "_repo": "VZstless"
     },
+    "nur.repos.VZstless.openuuyc-unstable": {
+        "meta": {
+            "available": false,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/undefined-moe/openuuyc-linux/commits/linux-port",
+            "description": "Third-party UU Remote client (Linux port, X11 and Wayland)",
+            "downloadPage": "https://github.com/undefined-moe/openuuyc-linux/releases",
+            "homepage": "https://github.com/undefined-moe/openuuyc-linux",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "openuuyc-unstable",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "openuuyc-unstable",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "OpenUUYC",
+            "maintainers": [
+                {
+                    "email": "i@vzstless.moe",
+                    "github": "VZstless",
+                    "githubId": 233668878,
+                    "name": "VZstless"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/VZstless/pkgs/by-name/op/openuuyc-unstable/package.nix",
+                "line": 146
+            },
+            "name": "openuuyc-unstable-1.0.2-beta.10-unstable-2026-12-01",
+            "nonTeamMaintainers": [
+                {
+                    "email": "i@vzstless.moe",
+                    "github": "VZstless",
+                    "githubId": 233668878,
+                    "name": "VZstless"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/VZstless/pkgs/by-name/op/openuuyc-unstable/package.nix#L141",
+            "problems": {},
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "openuuyc-unstable-1.0.2-beta.10-unstable-2026-12-01",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "openuuyc-unstable",
+        "system": "x86_64-linux",
+        "version": "1.0.2-beta.10-unstable-2026-12-01",
+        "_attr": "openuuyc-unstable",
+        "_repo": "VZstless"
+    },
     "nur.repos.VZstless.plangothic": {
         "meta": {
             "available": true,
@@ -366529,7 +366631,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mattrobenolt/pkgs/leaf/package.nix",
                 "line": 75
             },
-            "name": "leaf-0.20.5",
+            "name": "leaf-0.21.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -366556,14 +366658,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "leaf-0.20.5",
+        "name": "leaf-0.21.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "leaf",
         "system": "x86_64-linux",
-        "version": "0.20.5",
+        "version": "0.21.0",
         "_attr": "leaf",
         "_repo": "mattrobenolt"
     },
