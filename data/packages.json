@@ -372039,7 +372039,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+            "changelog": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
             "description": "Lightweight coding agent that runs in your terminal",
             "homepage": "https://github.com/openai/codex",
             "identifiers": {
@@ -372096,7 +372096,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/codex-bin/default.nix",
                 "line": 69
             },
-            "name": "codex-bin-0.174.0",
+            "name": "codex-bin-0.175.0",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -372122,14 +372122,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "codex-bin-0.174.0",
+        "name": "codex-bin-0.175.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "codex-bin",
         "system": "x86_64-linux",
-        "version": "0.174.0",
+        "version": "0.175.0",
         "_attr": "codex-bin",
         "_repo": "merrkry"
     },
@@ -372137,7 +372137,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://delta.dev/docs/whats-in-the-latest#0.31.2",
+            "changelog": "https://delta.dev/docs/whats-in-the-latest#0.31.3",
             "description": "Code forge built for agents",
             "homepage": "https://delta.dev",
             "identifiers": {
@@ -372192,7 +372192,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/delta-bin/default.nix",
                 "line": 48
             },
-            "name": "delta-bin-0.31.2",
+            "name": "delta-bin-0.31.3",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -372219,14 +372219,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "delta-bin-0.31.2",
+        "name": "delta-bin-0.31.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "delta-bin",
         "system": "x86_64-linux",
-        "version": "0.31.2",
+        "version": "0.31.3",
         "_attr": "delta-bin",
         "_repo": "merrkry"
     },
@@ -1090813,8 +1090813,8 @@
     },
     "nur.repos.xyenon.librime": {
         "meta": {
-            "available": true,
-            "broken": false,
+            "available": false,
+            "broken": true,
             "description": "Rime Input Method Engine, the core library",
             "homepage": "https://rime.im/",
             "identifiers": {
@@ -1090910,7 +1090910,12 @@
                 "aarch64-darwin"
             ],
             "position": "https://github.com/XYenon/nur-packages/blob/HEAD/pkgs/by-name/li/librime/package.nix#L64",
-            "problems": {},
+            "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                }
+            },
             "unfree": false,
             "unsupported": false
         },
@@ -1090927,8 +1090932,8 @@
     },
     "nur.repos.xyenon.librime-qjs": {
         "meta": {
-            "available": true,
-            "broken": false,
+            "available": false,
+            "broken": true,
             "description": "Bring a fresh JavaScript plugin ecosystem to the Rime Input Method Engine",
             "homepage": "https://github.com/HuangJian/librime-qjs",
             "identifiers": {
@@ -1090982,7 +1090987,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/librime-qjs/default.nix",
-                "line": 40
+                "line": 41
             },
             "name": "librime-qjs-1.3.0-unstable-2026-03-27",
             "nonTeamMaintainers": [
@@ -1090996,8 +1091001,13 @@
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xyenon/pkgs/librime-qjs/default.nix#L37",
-            "problems": {},
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xyenon/pkgs/librime-qjs/default.nix#L38",
+            "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                }
+            },
             "unfree": false,
             "unsupported": false
         },
