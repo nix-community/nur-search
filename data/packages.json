@@ -241881,7 +241881,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.4.6",
+            "name": "opencode-2.5.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -241899,14 +241899,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.4.6",
+        "name": "opencode-2.5.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.4.6",
+        "version": "2.5.0",
         "_attr": "opencode",
         "_repo": "falconprogrammer"
     },
@@ -241959,7 +241959,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.4.6",
+            "name": "opencode-2.5.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -241977,14 +241977,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.4.6",
+        "name": "opencode-2.5.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.4.6",
+        "version": "2.5.0",
         "_attr": "opencode-sst",
         "_repo": "falconprogrammer"
     },
@@ -348884,7 +348884,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/dmno-dev/varlock/releases/tag/varlock@1.25.0",
+            "changelog": "https://github.com/dmno-dev/varlock/releases/tag/varlock@1.26.0",
             "description": "AI-safe .env files with schemas, validation, and secret redaction",
             "homepage": "https://varlock.dev",
             "identifiers": {
@@ -348937,7 +348937,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lmdevv/pkgs/varlock/default.nix",
                 "line": 102
             },
-            "name": "varlock-1.25.0",
+            "name": "varlock-1.26.0",
             "nonTeamMaintainers": [
                 "lmdevv"
             ],
@@ -348961,14 +348961,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "varlock-1.25.0",
+        "name": "varlock-1.26.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "varlock",
         "system": "x86_64-linux",
-        "version": "1.25.0",
+        "version": "1.26.0",
         "_attr": "varlock",
         "_repo": "lmdevv"
     },
