@@ -367573,6 +367573,8 @@
         "meta": {
             "available": true,
             "broken": false,
+            "description": "Code-generating template engine for Go.",
+            "homepage": "http://github.com/mavolin/corgi",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -367603,6 +367605,18 @@
                 }
             },
             "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Corgi is an HTML template language for Go, inspired by pug (hence the name). Just like pug, corgi also uses code generation to generate its templates.",
+            "mainProgram": "hashets",
             "maintainers": [],
             "name": "corgi-1.0.3",
             "nonTeamMaintainers": [],
@@ -367641,8 +367655,13 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mavolin/pkgs/corgi1/default.nix#L9",
-            "problems": {},
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mavolin/pkgs/corgi1/default.nix#L23",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
             "unfree": false,
             "unsupported": false
         },
@@ -367661,6 +367680,8 @@
         "meta": {
             "available": true,
             "broken": false,
+            "description": "Cache busting for Go by using file hashes.",
+            "homepage": "http://github.com/mavolin/hashets",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -367691,6 +367712,18 @@
                 }
             },
             "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Hashets (a portmanteau of 'hash' and 'assets') is a utility for handling cache busting of static assets. It works by adding the hash of the file's contents to the file name.",
+            "mainProgram": "hashets",
             "maintainers": [],
             "name": "hashets-1.3.0",
             "nonTeamMaintainers": [],
@@ -367729,8 +367762,13 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mavolin/pkgs/hashets/default.nix#L9",
-            "problems": {},
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mavolin/pkgs/hashets/default.nix#L20",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
             "unfree": false,
             "unsupported": false
         },
