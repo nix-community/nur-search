@@ -257208,6 +257208,125 @@
         "_attr": "openmtp",
         "_repo": "forkprince"
     },
+    "nur.repos.forkprince.opensidian": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Privacy-first, open-source markdown knowledge management app",
+            "homepage": "https://github.com/jpzk/opensidian",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "opensidian",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "opensidian",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "opensidian",
+            "maintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/opensidian/default.nix",
+                "line": 17
+            },
+            "name": "opensidian-0.9.8",
+            "nonTeamMaintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/forkprince/pkgs/opensidian/default.nix#L14",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "opensidian-0.9.8",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "opensidian",
+        "system": "x86_64-linux",
+        "version": "0.9.8",
+        "_attr": "opensidian",
+        "_repo": "forkprince"
+    },
     "nur.repos.forkprince.opentubex": {
         "meta": {
             "available": true,
@@ -697705,7 +697824,7 @@
             ],
             "mainProgram": "revue",
             "maintainers": [],
-            "name": "revue-bin-0.48.0",
+            "name": "revue-bin-0.49.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -697730,14 +697849,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "revue-bin-0.48.0",
+        "name": "revue-bin-0.49.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "revue-bin",
         "system": "x86_64-linux",
-        "version": "0.48.0",
+        "version": "0.49.0",
         "_attr": "revue-bin",
         "_repo": "revue"
     },
@@ -972751,7 +972870,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0",
+            "changelog": "https://gitlab.com/gitlab-org/cli/-/releases/v1.138.0",
             "description": "GitLab CLI tool bringing GitLab to your command line (upstream prebuilt binary)",
             "homepage": "https://gitlab.com/gitlab-org/cli",
             "identifiers": {
@@ -972796,7 +972915,7 @@
             },
             "mainProgram": "glab",
             "maintainers": [],
-            "name": "glab-bin-1.137.0",
+            "name": "glab-bin-1.138.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -972820,14 +972939,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "glab-bin-1.137.0",
+        "name": "glab-bin-1.138.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "glab-bin",
         "system": "x86_64-linux",
-        "version": "1.137.0",
+        "version": "1.138.0",
         "_attr": "glab-bin",
         "_repo": "unstable-code"
     },
