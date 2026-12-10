@@ -348994,7 +348994,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lmdevv/pkgs/plannotator/default.nix",
                 "line": 86
             },
-            "name": "plannotator-0.29.26",
+            "name": "plannotator-0.29.27",
             "nonTeamMaintainers": [
                 "lmdevv"
             ],
@@ -349018,14 +349018,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "plannotator-0.29.26",
+        "name": "plannotator-0.29.27",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "plannotator",
         "system": "x86_64-linux",
-        "version": "0.29.26",
+        "version": "0.29.27",
         "_attr": "plannotator",
         "_repo": "lmdevv"
     },
@@ -441683,6 +441683,180 @@
         "_attr": "GLFfetch-glfos",
         "_repo": "minegameYTB"
     },
+    "nur.repos.minegameYTB.bizhawk": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Multi-system emulator front-end (EmuHawk), from the official Linux release",
+            "homepage": "https://github.com/TASEmulators/BizHawk",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "bizhawk",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "bizhawk",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "bizhawk",
+            "maintainers": [],
+            "name": "bizhawk-2.11.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/tools/bizhawk/default.nix#L187",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                },
+                {
+                    "isSource": false,
+                    "shortName": "binaryBytecode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bizhawk-2.11.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bizhawk",
+        "system": "x86_64-linux",
+        "version": "2.11.1",
+        "_attr": "bizhawk",
+        "_repo": "minegameYTB"
+    },
+    "nur.repos.minegameYTB.bizhawk-gtk2ng": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Multi-system emulator front-end (EmuHawk), from the official Linux release",
+            "homepage": "https://github.com/TASEmulators/BizHawk",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "bizhawk",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "bizhawk",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "bizhawk",
+            "maintainers": [],
+            "name": "bizhawk-2.11.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/tools/bizhawk/default.nix#L187",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                },
+                {
+                    "isSource": false,
+                    "shortName": "binaryBytecode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bizhawk-2.11.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bizhawk",
+        "system": "x86_64-linux",
+        "version": "2.11.1",
+        "_attr": "bizhawk-gtk2ng",
+        "_repo": "minegameYTB"
+    },
     "nur.repos.minegameYTB.gsettings-diff": {
         "meta": {
             "available": true,
@@ -441779,6 +441953,286 @@
         "_attr": "gsettings-diff",
         "_repo": "minegameYTB"
     },
+    "nur.repos.minegameYTB.gtk2": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://gitlab.gnome.org/GNOME/gtk/-/raw/2.24.33/NEWS",
+            "description": "Multi-platform toolkit for creating graphical user interfaces",
+            "homepage": "https://www.gtk.org/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "gtk+",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "gtk+",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Library General Public License v2 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "lgpl2Plus",
+                "spdxId": "LGPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/LGPL-2.0-or-later.html"
+            },
+            "longDescription": "GTK is a highly usable, feature rich toolkit for creating graphical user\ninterfaces which boasts cross platform compatibility and an easy to use\nAPI.  GTK it is written in C, but has bindings to many other popular\nprogramming languages such as C++, Python and C# among others.  GTK is\nlicensed under the GNU LGPL 2.1 allowing development of both free and\nproprietary software with GTK without any license fees or royalties.\n",
+            "maintainers": [
+                {
+                    "email": "7c6f434c@mail.ru",
+                    "github": "7c6f434c",
+                    "githubId": 1891350,
+                    "name": "Michael Raskin"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/minegameYTB/pkgs/buildSupport/gtk2/default.nix",
+                "line": 184
+            },
+            "name": "gtk+-2.24.33",
+            "nonTeamMaintainers": [
+                {
+                    "email": "7c6f434c@mail.ru",
+                    "github": "7c6f434c",
+                    "githubId": 1891350,
+                    "name": "Michael Raskin"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "pkgConfigModules": [
+                "gdk-2.0",
+                "gtk+-2.0",
+                "gdk-x11-2.0",
+                "gtk+-x11-2.0"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/buildSupport/gtk2/default.nix#L173",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "gtk+-2.24.33",
+        "outputName": "out",
+        "outputs": {
+            "dev": null,
+            "devdoc": null,
+            "out": null
+        },
+        "pname": "gtk+",
+        "system": "x86_64-linux",
+        "version": "2.24.33",
+        "_attr": "gtk2",
+        "_repo": "minegameYTB"
+    },
+    "nur.repos.minegameYTB.gtk2-ng": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Community fork of GTK+ 2.24 that keeps GTK2 alive on modern systems",
+            "homepage": "https://git.devuan.org/Daemonratte/gtk2-ng",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "gtk2-ng",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "gtk2-ng",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Library General Public License v2 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "lgpl2Plus",
+                "spdxId": "LGPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/LGPL-2.0-or-later.html"
+            },
+            "longDescription": "gtk2-ng is an unofficial, community-maintained fork of GTK+ 2.24\nfocused on modern compatibility while preserving stability, ABI\ncompatibility and original behavior. X11-first, no forced Wayland\nmigration. Backed by the devuanusers.com community and The Lateral\nTech Foundation. It drops-in for gtk2 (same SONAME and versioning)\nand keeps receiving fixes although upstream GTK2 is EOL.\n",
+            "maintainers": [],
+            "name": "gtk2-ng-2.24.33-unstable-2026-09-03",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/buildSupport/gtk2-ng/default.nix#L155",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "gtk2-ng-2.24.33-unstable-2026-09-03",
+        "outputName": "out",
+        "outputs": {
+            "dev": null,
+            "devdoc": null,
+            "out": null
+        },
+        "pname": "gtk2-ng",
+        "system": "x86_64-linux",
+        "version": "2.24.33-unstable-2026-09-03",
+        "_attr": "gtk2-ng",
+        "_repo": "minegameYTB"
+    },
     "nur.repos.minegameYTB.kvm-archive": {
         "meta": {
             "available": true,
@@ -441872,6 +442326,103 @@
         "system": "x86_64-linux",
         "version": "0.0.0",
         "_attr": "kvm-archive",
+        "_repo": "minegameYTB"
+    },
+    "nur.repos.minegameYTB.mcp-bizhawk": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "MCP server that drives BizHawk through a Lua socket bridge",
+            "homepage": "https://github.com/dmang-dev/mcp-bizhawk",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "mcp-bizhawk",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "mcp-bizhawk",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "mcp-bizhawk",
+            "maintainers": [],
+            "name": "mcp-bizhawk-0.2.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "sh4-linux",
+                "microblazeel-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/tools/mcp-bizhawk/default.nix#L43",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "mcp-bizhawk-0.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "mcp-bizhawk",
+        "system": "x86_64-linux",
+        "version": "0.2.0",
+        "_attr": "mcp-bizhawk",
         "_repo": "minegameYTB"
     },
     "nur.repos.minegameYTB.rea": {
@@ -446420,7 +446971,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-cli/package.nix",
                 "line": 35
             },
-            "name": "antigravity-cli-1.5.27",
+            "name": "antigravity-cli-1.5.28",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -446455,14 +447006,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-cli-1.5.27",
+        "name": "antigravity-cli-1.5.28",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-cli",
         "system": "x86_64-linux",
-        "version": "1.5.27",
+        "version": "1.5.28",
         "_attr": "antigravity-cli",
         "_repo": "moraxyc"
     },
@@ -446470,7 +447021,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.8.3/CHANGELOG.md",
+            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.8.4/CHANGELOG.md",
             "description": "Native Markdown editor with Arc-inspired design",
             "homepage": "https://arcmd.wl.do",
             "identifiers": {
@@ -446545,7 +447096,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ar/arcmd/package.nix",
                 "line": 186
             },
-            "name": "arcmd-0.8.3",
+            "name": "arcmd-0.8.4",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -446595,14 +447146,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "arcmd-0.8.3",
+        "name": "arcmd-0.8.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "arcmd",
         "system": "x86_64-linux",
-        "version": "0.8.3",
+        "version": "0.8.4",
         "_attr": "arcmd",
         "_repo": "moraxyc"
     },
@@ -447475,7 +448026,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.19",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -447552,7 +448103,7 @@
                 "file": "/nix/store/51gd0kkjywniq70vl29ngrxpprys89jw-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.19",
+            "name": "cliproxyapi-8.1.20",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -447621,14 +448172,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.19",
+        "name": "cliproxyapi-8.1.20",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.19",
+        "version": "8.1.20",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -447824,7 +448375,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-09",
+            "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-10",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -447879,14 +448430,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-09",
+        "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-10",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.2.1-unstable-2026-12-09",
+        "version": "2.2.1-unstable-2026-12-10",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -447894,7 +448445,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/4a4723e47e5fbe19d5cb33dd8356f1ac5aef740f",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/127ff788e5e34d84ba955847446b6214f86b5b7d",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -447957,7 +448508,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 304
             },
-            "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-09",
+            "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-11",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -448007,14 +448558,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-09",
+        "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.9-1-20261209-unstable-2026-12-09",
+        "version": "1.7.9-1-20261209-unstable-2026-12-11",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -448022,7 +448573,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.50",
+            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.51",
             "description": "Signaling server for the CrossDesk remote desktop",
             "homepage": "https://github.com/kunkundi/crossdesk-server",
             "identifiers": {
@@ -448085,7 +448636,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix",
                 "line": 145
             },
-            "name": "crossdesk-server-1.1.50",
+            "name": "crossdesk-server-1.1.51",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -448134,14 +448685,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-server-1.1.50",
+        "name": "crossdesk-server-1.1.51",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk-server",
         "system": "x86_64-linux",
-        "version": "1.1.50",
+        "version": "1.1.51",
         "_attr": "crossdesk-server",
         "_repo": "moraxyc"
     },
@@ -448457,7 +449008,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/de/dell-idrac-fan-controller/package.nix",
                 "line": 89
             },
-            "name": "dell-idrac-fan-controller-1.108",
+            "name": "dell-idrac-fan-controller-1.110",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -448506,14 +449057,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dell-idrac-fan-controller-1.108",
+        "name": "dell-idrac-fan-controller-1.110",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dell-idrac-fan-controller",
         "system": "x86_64-linux",
-        "version": "1.108",
+        "version": "1.110",
         "_attr": "dell-idrac-fan-controller",
         "_repo": "moraxyc"
     },
@@ -449316,7 +449867,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ha/happydeliver/package.nix",
                 "line": 54
             },
-            "name": "happydeliver-1.3.0",
+            "name": "happydeliver-1.3.1",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -449371,14 +449922,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "happydeliver-1.3.0",
+        "name": "happydeliver-1.3.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "happydeliver",
         "system": "x86_64-linux",
-        "version": "1.3.0",
+        "version": "1.3.1",
         "_attr": "happydeliver",
         "_repo": "moraxyc"
     },
@@ -449549,7 +450100,7 @@
                     "licenseType": "simple",
                     "redistributable": true,
                     "shortName": "AdditionRef-HMCL",
-                    "url": "https://github.com/HMCL-dev/HMCL/blob/v3.18.0.369/LICENSE"
+                    "url": "https://github.com/HMCL-dev/HMCL/blob/v3.18.0.370/LICENSE"
                 },
                 "license": {
                     "deprecated": false,
@@ -449603,7 +450154,7 @@
                 "file": "/nix/store/51gd0kkjywniq70vl29ngrxpprys89jw-source/pkgs/by-name/hm/hmcl/package.nix",
                 "line": 235
             },
-            "name": "hmcl-dev-3.18.0.369",
+            "name": "hmcl-dev-3.18.0.370",
             "nonTeamMaintainers": [
                 {
                     "email": "zadarumaka@proton.me",
@@ -449660,14 +450211,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hmcl-dev-3.18.0.369",
+        "name": "hmcl-dev-3.18.0.370",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hmcl-dev",
         "system": "x86_64-linux",
-        "version": "3.18.0.369",
+        "version": "3.18.0.370",
         "_attr": "hmcl-dev",
         "_repo": "moraxyc"
     },
@@ -449716,7 +450267,7 @@
                     "licenseType": "simple",
                     "redistributable": true,
                     "shortName": "AdditionRef-HMCL",
-                    "url": "https://github.com/HMCL-dev/HMCL/blob/v3.18.0.369/LICENSE"
+                    "url": "https://github.com/HMCL-dev/HMCL/blob/v3.18.0.370/LICENSE"
                 },
                 "license": {
                     "deprecated": false,
@@ -449770,7 +450321,7 @@
                 "file": "/nix/store/51gd0kkjywniq70vl29ngrxpprys89jw-source/pkgs/by-name/hm/hmcl/package.nix",
                 "line": 235
             },
-            "name": "hmcl-dev-3.18.0.369",
+            "name": "hmcl-dev-3.18.0.370",
             "nonTeamMaintainers": [
                 {
                     "email": "zadarumaka@proton.me",
@@ -449827,14 +450378,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hmcl-dev-windows-3.18.0.369",
+        "name": "hmcl-dev-windows-3.18.0.370",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hmcl-dev-windows",
         "system": "x86_64-linux",
-        "version": "3.18.0.369",
+        "version": "3.18.0.370",
         "_attr": "hmcl-dev-windows",
         "_repo": "moraxyc"
     },
@@ -450463,7 +451014,7 @@
                 }
             ],
             "maintainers": [],
-            "name": "loyalsoldier-geoip-2026-12-03",
+            "name": "loyalsoldier-geoip-2026-12-10",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -450478,7 +451029,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "loyalsoldier-geoip-2026-12-03",
+        "name": "loyalsoldier-geoip-2026-12-10",
         "outputName": "out",
         "outputs": {
             "clash": null,
@@ -450494,7 +451045,7 @@
         },
         "pname": "loyalsoldier-geoip",
         "system": "x86_64-linux",
-        "version": "2026-12-03",
+        "version": "2026-12-10",
         "_attr": "loyalsoldier-geoip",
         "_repo": "moraxyc"
     },
@@ -450564,7 +451115,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.131",
+            "name": "magic-context-0.49.132",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -450610,14 +451161,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.131",
+        "name": "magic-context-0.49.132",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.131",
+        "version": "0.49.132",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -450978,7 +451529,7 @@
                 "shortName": "unfree"
             },
             "maintainers": [],
-            "name": "maxmind-geolite2-2026.12.07",
+            "name": "maxmind-geolite2-2026.12.10",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -450993,14 +451544,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "maxmind-geolite2-2026.12.07",
+        "name": "maxmind-geolite2-2026.12.10",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "maxmind-geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.07",
+        "version": "2026.12.10",
         "_attr": "maxmind-geolite2",
         "_repo": "moraxyc"
     },
@@ -451200,7 +451751,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-09",
+            "name": "meta-rules-dat-2026-12-10",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -451223,7 +451774,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-09",
+        "name": "meta-rules-dat-2026-12-10",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -451235,7 +451786,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-09",
+        "version": "2026-12-10",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -451732,7 +452283,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ni/nipaplay-reload/package.nix",
                 "line": 27
             },
-            "name": "nipaplay-reload-1.11.12",
+            "name": "nipaplay-reload-1.11.13",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -451766,14 +452317,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nipaplay-reload-1.11.12",
+        "name": "nipaplay-reload-1.11.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nipaplay-reload",
         "system": "x86_64-linux",
-        "version": "1.11.12",
+        "version": "1.11.13",
         "_attr": "nipaplay-reload",
         "_repo": "moraxyc"
     },
@@ -452759,7 +453310,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-acp/package.nix",
                 "line": 25
             },
-            "name": "pi-acp-0.0.35",
+            "name": "pi-acp-0.0.36",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -452805,14 +453356,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-acp-0.0.35",
+        "name": "pi-acp-0.0.36",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-acp",
         "system": "x86_64-linux",
-        "version": "0.0.35",
+        "version": "0.0.36",
         "_attr": "pi-acp",
         "_repo": "moraxyc"
     },
@@ -453112,7 +453663,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-btw/package.nix",
                 "line": 52
             },
-            "name": "pi-btw-0.9.0",
+            "name": "pi-btw-0.9.1",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -453158,14 +453709,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-btw-0.9.0",
+        "name": "pi-btw-0.9.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-btw",
         "system": "x86_64-linux",
-        "version": "0.9.0",
+        "version": "0.9.1",
         "_attr": "pi-btw",
         "_repo": "moraxyc"
     },
@@ -453234,7 +453785,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-cc-extensions/package.nix",
                 "line": 77
             },
-            "name": "pi-cc-extensions-1.0.25",
+            "name": "pi-cc-extensions-1.0.26",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -453280,14 +453831,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-cc-extensions-1.0.25",
+        "name": "pi-cc-extensions-1.0.26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-cc-extensions",
         "system": "x86_64-linux",
-        "version": "1.0.25",
+        "version": "1.0.26",
         "_attr": "pi-cc-extensions",
         "_repo": "moraxyc"
     },
@@ -454412,7 +454963,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.131",
+            "name": "pi-magic-context-0.49.132",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -454458,14 +455009,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.131",
+        "name": "pi-magic-context-0.49.132",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.131",
+        "version": "0.49.132",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -455585,7 +456136,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-token-speed/package.nix",
                 "line": 35
             },
-            "name": "pi-token-speed-0.13.1",
+            "name": "pi-token-speed-0.14.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -455608,14 +456159,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-token-speed-0.13.1",
+        "name": "pi-token-speed-0.14.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-token-speed",
         "system": "x86_64-linux",
-        "version": "0.13.1",
+        "version": "0.14.0",
         "_attr": "pi-token-speed",
         "_repo": "moraxyc"
     },
@@ -457534,7 +458085,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-12-08",
+            "name": "sing-rules-geo-2026-12-09",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -457549,7 +458100,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-12-08",
+        "name": "sing-rules-geo-2026-12-09",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -457559,7 +458110,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-12-08",
+        "version": "2026-12-09",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -458326,7 +458877,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-12-08",
+            "name": "v2ray-rules-dat-2026-12-09",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -458341,7 +458892,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-12-08",
+        "name": "v2ray-rules-dat-2026-12-09",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -458349,7 +458900,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-08",
+        "version": "2026-12-09",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
@@ -913494,7 +914045,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/nodecode-ai/nodecode/releases/tag/v0.1.22",
+            "changelog": "https://github.com/nodecode-ai/nodecode/releases/tag/v0.1.23",
             "description": "Self-evolving coding agent running in Common Lisp",
             "homepage": "https://github.com/nodecode-ai/nodecode",
             "identifiers": {
@@ -913539,7 +914090,7 @@
             },
             "mainProgram": "nodecode",
             "maintainers": [],
-            "name": "nodecode-bin-0.1.22",
+            "name": "nodecode-bin-0.1.23",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -913563,14 +914114,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nodecode-bin-0.1.22",
+        "name": "nodecode-bin-0.1.23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nodecode-bin",
         "system": "x86_64-linux",
-        "version": "0.1.22",
+        "version": "0.1.23",
         "_attr": "nodecode-bin",
         "_repo": "silicalet"
     },
@@ -913844,7 +914395,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/storytold/photocraft/releases/tag/v0.24.4",
+            "changelog": "https://github.com/storytold/photocraft/releases/tag/v0.24.5",
             "description": "Native layered image editor",
             "homepage": "https://github.com/storytold/photocraft",
             "identifiers": {
@@ -913901,7 +914452,7 @@
             ],
             "mainProgram": "photocraft",
             "maintainers": [],
-            "name": "photocraft-bin-0.24.4",
+            "name": "photocraft-bin-0.24.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -913926,14 +914477,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "photocraft-bin-0.24.4",
+        "name": "photocraft-bin-0.24.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "photocraft-bin",
         "system": "x86_64-linux",
-        "version": "0.24.4",
+        "version": "0.24.5",
         "_attr": "photocraft-bin",
         "_repo": "silicalet"
     },
@@ -914303,7 +914854,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0",
+            "changelog": "https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0",
             "description": "Reverse engineering CLI and MCP server for agents",
             "homepage": "https://github.com/morluto/rea",
             "identifiers": {
@@ -914348,7 +914899,7 @@
             },
             "mainProgram": "rea",
             "maintainers": [],
-            "name": "rea-7.0.0",
+            "name": "rea-7.1.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -914367,14 +914918,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rea-7.0.0",
+        "name": "rea-7.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rea",
         "system": "x86_64-linux",
-        "version": "7.0.0",
+        "version": "7.1.0",
         "_attr": "rea",
         "_repo": "silicalet"
     },
@@ -914424,7 +914975,7 @@
             },
             "mainProgram": "rea",
             "maintainers": [],
-            "name": "rea-full-7.0.0",
+            "name": "rea-full-7.1.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -914443,14 +914994,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rea-full-7.0.0",
+        "name": "rea-full-7.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rea-full",
         "system": "x86_64-linux",
-        "version": "7.0.0",
+        "version": "7.1.0",
         "_attr": "rea-full",
         "_repo": "silicalet"
     },
