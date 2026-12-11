@@ -188068,6 +188068,147 @@
         "_attr": "dav2d",
         "_repo": "ccicnce113424"
     },
+    "nur.repos.ccicnce113424.discratcher": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Optical disc automatic calibration and pattern design tool",
+            "homepage": "https://github.com/POPCORNBOOM/discratcher",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "discratcher",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "discratcher",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "discratcher",
+            "maintainers": [
+                {
+                    "email": "ccicnce113424@gmail.com",
+                    "github": "ccicnce113424",
+                    "githubId": 30774232,
+                    "matrix": "@ccicnce113424:matrix.org",
+                    "name": "ccicnce113424"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/discratcher/package.nix",
+                "line": 61
+            },
+            "name": "discratcher-0.3.8",
+            "nonTeamMaintainers": [
+                {
+                    "email": "ccicnce113424@gmail.com",
+                    "github": "ccicnce113424",
+                    "githubId": 30774232,
+                    "matrix": "@ccicnce113424:matrix.org",
+                    "name": "ccicnce113424"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/discratcher/package.nix#L58",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "discratcher-0.3.8",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "discratcher",
+        "system": "x86_64-linux",
+        "version": "0.3.8",
+        "_attr": "discratcher",
+        "_repo": "ccicnce113424"
+    },
     "nur.repos.ccicnce113424.doona-lite": {
         "meta": {
             "available": true,
@@ -190985,28 +191126,32 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "MIT License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "mit",
-                    "spdxId": "MIT",
-                    "url": "https://spdx.org/licenses/MIT.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Lesser General Public License v2.1 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "lgpl21Plus",
-                    "spdxId": "LGPL-2.1-or-later",
-                    "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "MIT License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "mit",
+                        "spdxId": "MIT",
+                        "url": "https://spdx.org/licenses/MIT.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU Lesser General Public License v2.1 or later",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "lgpl21Plus",
+                        "spdxId": "LGPL-2.1-or-later",
+                        "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "i_iwara",
             "maintainers": [
                 {
@@ -191020,7 +191165,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/loveiwara/default.nix",
-                "line": 134
+                "line": 136
             },
             "name": "loveiwara-0.9.0",
             "nonTeamMaintainers": [
@@ -192513,28 +192658,32 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "MIT License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "mit",
-                    "spdxId": "MIT",
-                    "url": "https://spdx.org/licenses/MIT.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU General Public License v2.0 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "gpl2Plus",
-                    "spdxId": "GPL-2.0-or-later",
-                    "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "MIT License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "mit",
+                        "spdxId": "MIT",
+                        "url": "https://spdx.org/licenses/MIT.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU General Public License v2.0 or later",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "gpl2Plus",
+                        "spdxId": "GPL-2.0-or-later",
+                        "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "rayburst",
             "maintainers": [
                 {
@@ -192548,7 +192697,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/rayburst/package.nix",
-                "line": 144
+                "line": 146
             },
             "name": "rayburst-4.1.3",
             "nonTeamMaintainers": [
@@ -192659,28 +192808,32 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "MIT License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "mit",
-                    "spdxId": "MIT",
-                    "url": "https://spdx.org/licenses/MIT.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU General Public License v2.0 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "gpl2Plus",
-                    "spdxId": "GPL-2.0-or-later",
-                    "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "MIT License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "mit",
+                        "spdxId": "MIT",
+                        "url": "https://spdx.org/licenses/MIT.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU General Public License v2.0 or later",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "gpl2Plus",
+                        "spdxId": "GPL-2.0-or-later",
+                        "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "rayburst",
             "maintainers": [
                 {
@@ -192694,7 +192847,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/rayburst/package.nix",
-                "line": 144
+                "line": 146
             },
             "name": "rayburst-beta-4.1.4-beta.2",
             "nonTeamMaintainers": [
@@ -193138,38 +193291,42 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Affero General Public License v3.0 only",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "agpl3Only",
-                    "spdxId": "AGPL-3.0-only",
-                    "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU General Public License v3.0 only",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "gpl3Only",
-                    "spdxId": "GPL-3.0-only",
-                    "url": "https://spdx.org/licenses/GPL-3.0-only.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Lesser General Public License v2.1 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "lgpl21Plus",
-                    "spdxId": "LGPL-2.1-or-later",
-                    "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU Affero General Public License v3.0 only",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "agpl3Only",
+                        "spdxId": "AGPL-3.0-only",
+                        "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU General Public License v3.0 only",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "gpl3Only",
+                        "spdxId": "GPL-3.0-only",
+                        "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU Lesser General Public License v2.1 or later",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "lgpl21Plus",
+                        "spdxId": "LGPL-2.1-or-later",
+                        "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "SPlayer-Next",
             "maintainers": [
                 {
@@ -193183,7 +193340,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/splayer-next-dev/package.nix",
-                "line": 205
+                "line": 207
             },
             "name": "splayer-next-1.2.1",
             "nonTeamMaintainers": [
@@ -193287,38 +193444,42 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Affero General Public License v3.0 only",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "agpl3Only",
-                    "spdxId": "AGPL-3.0-only",
-                    "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU General Public License v3.0 only",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "gpl3Only",
-                    "spdxId": "GPL-3.0-only",
-                    "url": "https://spdx.org/licenses/GPL-3.0-only.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "GNU Lesser General Public License v2.1 or later",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "lgpl21Plus",
-                    "spdxId": "LGPL-2.1-or-later",
-                    "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU Affero General Public License v3.0 only",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "agpl3Only",
+                        "spdxId": "AGPL-3.0-only",
+                        "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU General Public License v3.0 only",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "gpl3Only",
+                        "spdxId": "GPL-3.0-only",
+                        "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "GNU Lesser General Public License v2.1 or later",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "lgpl21Plus",
+                        "spdxId": "LGPL-2.1-or-later",
+                        "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "SPlayer-Next",
             "maintainers": [
                 {
@@ -193332,7 +193493,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/splayer-next-dev/package.nix",
-                "line": 205
+                "line": 207
             },
             "name": "splayer-next-dev-1.2.1-unstable-2026-12-09",
             "nonTeamMaintainers": [
@@ -193435,27 +193596,31 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "Alliance for Open Media Patent License 1.0",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "aom",
-                    "url": "https://aomedia.org/license/patent-license/"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "bsd3",
-                    "spdxId": "BSD-3-Clause",
-                    "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "Alliance for Open Media Patent License 1.0",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "aom",
+                        "url": "https://aomedia.org/license/patent-license/"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "bsd3",
+                        "spdxId": "BSD-3-Clause",
+                        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "SvtAv1EncApp",
             "maintainers": [
                 {
@@ -193469,7 +193634,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/svt-av1-shared/default.nix",
-                "line": 67
+                "line": 69
             },
             "name": "svt-av1-essential-4.3.1-fgs_hotfix-Essential",
             "nonTeamMaintainers": [
@@ -193583,27 +193748,31 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "Alliance for Open Media Patent License 1.0",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "aom",
-                    "url": "https://aomedia.org/license/patent-license/"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "bsd3",
-                    "spdxId": "BSD-3-Clause",
-                    "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-                }
-            ],
+            "license": {
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "Alliance for Open Media Patent License 1.0",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "aom",
+                        "url": "https://aomedia.org/license/patent-license/"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "bsd3",
+                        "spdxId": "BSD-3-Clause",
+                        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+                    }
+                ],
+                "operator": "AND"
+            },
             "mainProgram": "SvtAv1EncApp",
             "maintainers": [
                 {
@@ -193617,7 +193786,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/svt-av1-shared/default.nix",
-                "line": 67
+                "line": 69
             },
             "name": "svt-av1-hdr-4.3.1",
             "nonTeamMaintainers": [
@@ -212926,7 +213095,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6208",
+            "name": "magpie-0.1.6232",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -212952,14 +213121,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6208",
+        "name": "magpie-0.1.6232",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6208",
+        "version": "0.1.6232",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -956462,7 +956631,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-26.4-58",
+            "name": "papermc-26.4-61",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -956492,14 +956661,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-26.4-58",
+        "name": "papermc-26.4-61",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "26.4-58",
+        "version": "26.4-61",
         "_attr": "papermc",
         "_repo": "toyvo"
     },
