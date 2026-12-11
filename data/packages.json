@@ -203922,6 +203922,100 @@
         "_attr": "mdatp",
         "_repo": "codgician"
     },
+    "nur.repos.codgician.microsoft-identity-broker": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Microsoft Authentication Broker for Linux",
+            "homepage": "https://www.microsoft.com/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "microsoft-identity-broker",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "microsoft-identity-broker",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "maintainers": [
+                {
+                    "email": "codgician@outlook.com",
+                    "github": "codgician",
+                    "githubId": 15964984,
+                    "name": "codgician"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/microsoft-identity-broker/default.nix",
+                "line": 97
+            },
+            "name": "microsoft-identity-broker-3.0.4-resolute",
+            "nonTeamMaintainers": [
+                {
+                    "email": "codgician@outlook.com",
+                    "github": "codgician",
+                    "githubId": 15964984,
+                    "name": "codgician"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/microsoft-identity-broker/default.nix#L92",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "microsoft-identity-broker-3.0.4-resolute",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "microsoft-identity-broker",
+        "system": "x86_64-linux",
+        "version": "3.0.4-resolute",
+        "_attr": "microsoft-identity-broker",
+        "_repo": "codgician"
+    },
     "nur.repos.codgician.mkcreds": {
         "meta": {
             "available": true,
@@ -265989,6 +266083,87 @@
         "_attr": "lceda-pro",
         "_repo": "freegoxing"
     },
+    "nur.repos.freegoxing.nutstore": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Nutstore cloud storage client",
+            "homepage": "https://www.jianguoyun.com",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nutstore",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nutstore",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "nutstore",
+            "maintainers": [],
+            "name": "nutstore-6.4.3",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/freegoxing/pkgs/nutstore/default.nix#L123",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "nutstore-6.4.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nutstore",
+        "system": "x86_64-linux",
+        "version": "6.4.3",
+        "_attr": "nutstore",
+        "_repo": "freegoxing"
+    },
     "nur.repos.friedow.rofi-lpass": {
         "meta": {
             "available": true,
@@ -317164,6 +317339,89 @@
         "system": "x86_64-linux",
         "version": "0.2.0",
         "_attr": "mkdocs-roamlinks-plugin",
+        "_repo": "jkorinth"
+    },
+    "nur.repos.jkorinth.snapmaker-orca": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Snapmaker's OrcaSlicer fork, the slicer for the Snapmaker U1",
+            "homepage": "https://github.com/Snapmaker/OrcaSlicer",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "snapmaker-orca",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "snapmaker-orca",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "snapmaker-orca",
+            "maintainers": [],
+            "name": "snapmaker-orca-2.4.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jkorinth/pkgs/snapmaker-orca/default.nix#L39",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "snapmaker-orca-2.4.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "snapmaker-orca",
+        "system": "x86_64-linux",
+        "version": "2.4.2",
+        "_attr": "snapmaker-orca",
         "_repo": "jkorinth"
     },
     "nur.repos.jleightcap.cpuid2cpuflags": {
@@ -1098243,7 +1098501,7 @@
             },
             "mainProgram": "vutron",
             "maintainers": [],
-            "name": "vutronmusic-3.2.0",
+            "name": "vutronmusic-4.2.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1098251,7 +1098509,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/yakkhini/pkgs/vutronmusic/default.nix#L66",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/yakkhini/pkgs/vutronmusic/default.nix#L82",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1098267,14 +1098525,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vutronmusic-3.2.0",
+        "name": "vutronmusic-4.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vutronmusic",
         "system": "x86_64-linux",
-        "version": "3.2.0",
+        "version": "4.2.0",
         "_attr": "vutronmusic",
         "_repo": "yakkhini"
     },
