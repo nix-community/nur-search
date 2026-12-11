@@ -30692,6 +30692,178 @@
         "_attr": "orca",
         "_repo": "MCSeekeri"
     },
+    "nur.repos.MCSeekeri.pcsx2-parallel-gs": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/PCSX2/pcsx2/releases/tag/v2.8.2",
+            "description": "PlayStation 2 emulator with paraLLEl-GS and analog TV emulation",
+            "downloadPage": "https://github.com/PCSX2/pcsx2",
+            "homepage": "https://pcsx2.net",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pcsx2-parallel-gs",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pcsx2-parallel-gs",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU General Public License v3.0 or later",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "gpl3Plus",
+                    "spdxId": "GPL-3.0-or-later",
+                    "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU Lesser General Public License v3.0 or later",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "lgpl3Plus",
+                    "spdxId": "LGPL-3.0-or-later",
+                    "url": "https://spdx.org/licenses/LGPL-3.0-or-later.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Apache License 2.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "asl20",
+                    "spdxId": "Apache-2.0",
+                    "url": "https://spdx.org/licenses/Apache-2.0.html"
+                }
+            ],
+            "longDescription": "PCSX2 patched with the experimental paraLLEl-GS renderer and its analog\nsignal emulation. Selecting the paraLLEl-GS renderer exposes Composite,\nS-Video and Component cable simulation, NTSC/PAL decoding, aperture\ngrille, phosphor bloom, scanline breathing and 480i scanout.\n",
+            "mainProgram": "pcsx2-qt",
+            "maintainers": [
+                {
+                    "email": "davidmrpr@proton.me",
+                    "github": "0david0mp",
+                    "githubId": 54892055,
+                    "name": "David mp"
+                },
+                {
+                    "email": "gauvain@govanify.com",
+                    "github": "GovanifY",
+                    "githubId": 6375438,
+                    "keys": [
+                        {
+                            "fingerprint": "5214 2D39 A7CE F8FA 872B  CA7F DE62 E1E2 A614 5556"
+                        }
+                    ],
+                    "name": "Gauvain 'GovanifY' Roussel-Tarbouriech"
+                },
+                {
+                    "email": "m@matteopacini.me",
+                    "github": "matteo-pacini",
+                    "githubId": 3139724,
+                    "name": "Matteo Pacini"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/zrrajm037rvzwb40ng2dkaiwpz58z4sx-source/pkgs/by-name/pc/pcsx2/package.nix",
+                "line": 167
+            },
+            "name": "pcsx2-parallel-gs-2.8.2",
+            "nonTeamMaintainers": [
+                {
+                    "email": "davidmrpr@proton.me",
+                    "github": "0david0mp",
+                    "githubId": 54892055,
+                    "name": "David mp"
+                },
+                {
+                    "email": "gauvain@govanify.com",
+                    "github": "GovanifY",
+                    "githubId": 6375438,
+                    "keys": [
+                        {
+                            "fingerprint": "5214 2D39 A7CE F8FA 872B  CA7F DE62 E1E2 A614 5556"
+                        }
+                    ],
+                    "name": "Gauvain 'GovanifY' Roussel-Tarbouriech"
+                },
+                {
+                    "email": "m@matteopacini.me",
+                    "github": "matteo-pacini",
+                    "githubId": 3139724,
+                    "name": "Matteo Pacini"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                {
+                    "cpu": {
+                        "bits": 64,
+                        "family": "x86"
+                    },
+                    "kernel": {
+                        "execFormat": {
+                            "name": "elf"
+                        },
+                        "families": {},
+                        "name": "linux"
+                    }
+                }
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/pcsx2-parallel-gs/default.nix#L75",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pcsx2-parallel-gs-2.8.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "pcsx2-parallel-gs",
+        "system": "x86_64-linux",
+        "version": "2.8.2",
+        "_attr": "pcsx2-parallel-gs",
+        "_repo": "MCSeekeri"
+    },
     "nur.repos.MCSeekeri.pg0": {
         "meta": {
             "available": true,
@@ -87183,7 +87355,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/af-nur/pkgs/astrobox/default.nix",
-                "line": 112
+                "line": 115
             },
             "name": "astrobox-2.2.6",
             "nonTeamMaintainers": [],
@@ -87193,7 +87365,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/astrobox/default.nix#L105",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/astrobox/default.nix#L108",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -222489,7 +222661,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/dslt/pkgs/astrobox/default.nix",
-                "line": 112
+                "line": 115
             },
             "name": "astrobox-2.2.6",
             "nonTeamMaintainers": [],
@@ -222499,7 +222671,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/astrobox/default.nix#L105",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/astrobox/default.nix#L108",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -231164,7 +231336,7 @@
                 "url": "https://spdx.org/licenses/BSD-3-Clause.html"
             },
             "maintainers": [],
-            "name": "proton-wineland-11.0-20261202",
+            "name": "proton-wineland-11.0-20261211",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -231188,7 +231360,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "proton-wineland-11.0-20261202",
+        "name": "proton-wineland-11.0-20261211",
         "outputName": "out",
         "outputs": {
             "out": null,
@@ -231196,7 +231368,7 @@
         },
         "pname": "proton-wineland",
         "system": "x86_64-linux",
-        "version": "11.0-20261202",
+        "version": "11.0-20261211",
         "_attr": "proton-wineland",
         "_repo": "duncannah"
     },
