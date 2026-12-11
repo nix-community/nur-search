@@ -374193,7 +374193,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://delta.dev/docs/whats-in-the-latest#0.32.2",
+            "changelog": "https://delta.dev/docs/whats-in-the-latest#0.32.3",
             "description": "Code forge built for agents",
             "homepage": "https://delta.dev",
             "identifiers": {
@@ -374248,7 +374248,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/delta-bin/default.nix",
                 "line": 48
             },
-            "name": "delta-bin-0.32.2",
+            "name": "delta-bin-0.32.3",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -374275,14 +374275,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "delta-bin-0.32.2",
+        "name": "delta-bin-0.32.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "delta-bin",
         "system": "x86_64-linux",
-        "version": "0.32.2",
+        "version": "0.32.3",
         "_attr": "delta-bin",
         "_repo": "merrkry"
     },
@@ -471534,7 +471534,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/by-name/ds4.nix",
                 "line": 54
             },
-            "name": "ds4-0-unstable-2026-12-07",
+            "name": "ds4-0-unstable-2026-12-09",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -471582,14 +471582,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ds4-0-unstable-2026-12-07",
+        "name": "ds4-0-unstable-2026-12-09",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ds4",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-07",
+        "version": "0-unstable-2026-12-09",
         "_attr": "ds4",
         "_repo": "nagy"
     },
@@ -479254,7 +479254,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/by-name/pi-acp.nix",
                 "line": 24
             },
-            "name": "pi-acp-0.0.35",
+            "name": "pi-acp-0.0.36",
             "nonTeamMaintainers": [
                 {
                     "email": "danielnagy@posteo.de",
@@ -479299,14 +479299,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-acp-0.0.35",
+        "name": "pi-acp-0.0.36",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-acp",
         "system": "x86_64-linux",
-        "version": "0.0.35",
+        "version": "0.0.36",
         "_attr": "pi-acp",
         "_repo": "nagy"
     },
@@ -484480,186 +484480,6 @@
         "system": "x86_64-linux",
         "version": "2.12.0",
         "_attr": "python3Packages.pytest-embedded",
-        "_repo": "nagy"
-    },
-    "nur.repos.nagy.python3Packages.ssort": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Tool for sorting top level statements in python files",
-            "homepage": "https://github.com/bwhmather/ssort",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "ssort",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "ssort",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "isBuildPythonPackage": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "ssort",
-            "maintainers": [
-                {
-                    "email": "danielnagy@posteo.de",
-                    "github": "nagy",
-                    "githubId": 692274,
-                    "keys": [
-                        {
-                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
-                        }
-                    ],
-                    "name": "Daniel Nagy"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/nagy/pkgs/python3-packages/ssort.nix",
-                "line": 41
-            },
-            "name": "ssort-0.19.0",
-            "nonTeamMaintainers": [
-                {
-                    "email": "danielnagy@posteo.de",
-                    "github": "nagy",
-                    "githubId": 692274,
-                    "keys": [
-                        {
-                            "fingerprint": "F6AE 2C60 9196 A1BC ECD8  7108 1B8E 8DCB 576F B671"
-                        }
-                    ],
-                    "name": "Daniel Nagy"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nagy/pkgs/python3-packages/ssort.nix#L37",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "ssort-0.19.0",
-        "outputName": "out",
-        "outputs": {
-            "dist": null,
-            "out": null
-        },
-        "pname": "ssort",
-        "system": "x86_64-linux",
-        "version": "0.19.0",
-        "_attr": "python3Packages.ssort",
         "_repo": "nagy"
     },
     "nur.repos.nagy.python3Packages.ta-lib": {
@@ -1096476,7 +1096296,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6209",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6258",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1096533,7 +1096353,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 145
             },
-            "name": "magpie-0.1.6209",
+            "name": "magpie-0.1.6258",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1096577,14 +1096397,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6209",
+        "name": "magpie-0.1.6258",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6209",
+        "version": "0.1.6258",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
@@ -1098342,7 +1098162,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/rime-moegirl/default.nix",
                 "line": 25
             },
-            "name": "rime-moegirl-20261024",
+            "name": "rime-moegirl-20261211",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1098359,14 +1098179,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rime-moegirl-20261024",
+        "name": "rime-moegirl-20261211",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rime-moegirl",
         "system": "x86_64-linux",
-        "version": "20261024",
+        "version": "20261211",
         "_attr": "rime-moegirl",
         "_repo": "xyenon"
     },
