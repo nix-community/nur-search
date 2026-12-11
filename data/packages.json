@@ -187435,106 +187435,6 @@
         "_attr": "browseros",
         "_repo": "cawilliamson"
     },
-    "nur.repos.ccicnce113424.algermusicplayer": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Third-party music player for Netease Cloud Music",
-            "homepage": "https://github.com/algerkong/AlgerMusicPlayer",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "algermusicplayer",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "algermusicplayer",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Apache License 2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "asl20",
-                "spdxId": "Apache-2.0",
-                "url": "https://spdx.org/licenses/Apache-2.0.html"
-            },
-            "mainProgram": "algermusicplayer",
-            "maintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/algermusicplayer/default.nix",
-                "line": 37
-            },
-            "name": "algermusicplayer-5.1.0",
-            "nonTeamMaintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "aarch64-linux",
-                "x86_64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/algermusicplayer/default.nix#L33",
-            "problems": {},
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "algermusicplayer-5.1.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "algermusicplayer",
-        "system": "x86_64-linux",
-        "version": "5.1.0",
-        "_attr": "algermusicplayer",
-        "_repo": "ccicnce113424"
-    },
     "nur.repos.ccicnce113424.avm": {
         "meta": {
             "available": true,
@@ -191085,16 +190985,28 @@
                 }
             },
             "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU Lesser General Public License v2.1 or later",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "lgpl21Plus",
+                    "spdxId": "LGPL-2.1-or-later",
+                    "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
+                }
+            ],
             "mainProgram": "i_iwara",
             "maintainers": [
                 {
@@ -191108,9 +191020,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/loveiwara/default.nix",
-                "line": 79
+                "line": 134
             },
-            "name": "loveiwara-0.6.1",
+            "name": "loveiwara-0.9.0",
             "nonTeamMaintainers": [
                 {
                     "email": "ccicnce113424@gmail.com",
@@ -191149,21 +191061,25 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/loveiwara/default.nix#L75",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/loveiwara/default.nix#L127",
             "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
             "unfree": false,
             "unsupported": false
         },
-        "name": "loveiwara-0.6.1",
+        "name": "loveiwara-0.9.0",
         "outputName": "out",
         "outputs": {
-            "debug": null,
-            "out": null,
-            "pubcache": null
+            "out": null
         },
         "pname": "loveiwara",
         "system": "x86_64-linux",
-        "version": "0.6.1",
+        "version": "0.9.0",
         "_attr": "loveiwara",
         "_repo": "ccicnce113424"
     },
@@ -192339,242 +192255,6 @@
         "system": "x86_64-linux",
         "version": "1.7-unstable-2026-12-11",
         "_attr": "pipewire-bluez5-lhdc-git",
-        "_repo": "ccicnce113424"
-    },
-    "nur.repos.ccicnce113424.pixes": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Unofficial pixiv app",
-            "homepage": "https://github.com/pixes-app/pixes",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "pixes",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "pixes",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "pixes",
-            "maintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/pixes/default.nix",
-                "line": 54
-            },
-            "name": "pixes-1.2.3",
-            "nonTeamMaintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/pixes/default.nix#L50",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "pixes-1.2.3",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "out": null,
-            "pubcache": null
-        },
-        "pname": "pixes",
-        "system": "x86_64-linux",
-        "version": "1.2.3",
-        "_attr": "pixes",
-        "_repo": "ccicnce113424"
-    },
-    "nur.repos.ccicnce113424.pixes-git": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Unofficial pixiv app",
-            "homepage": "https://github.com/pixes-app/pixes",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "pixes-git",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "pixes-git",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "pixes",
-            "maintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/pixes/default.nix",
-                "line": 54
-            },
-            "name": "pixes-git-1.2.3-unstable-2026-07-12",
-            "nonTeamMaintainers": [
-                {
-                    "email": "ccicnce113424@gmail.com",
-                    "github": "ccicnce113424",
-                    "githubId": 30774232,
-                    "matrix": "@ccicnce113424:matrix.org",
-                    "name": "ccicnce113424"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/pixes/default.nix#L50",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "pixes-git-1.2.3-unstable-2026-07-12",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "out": null,
-            "pubcache": null
-        },
-        "pname": "pixes-git",
-        "system": "x86_64-linux",
-        "version": "1.2.3-unstable-2026-07-12",
-        "_attr": "pixes-git",
         "_repo": "ccicnce113424"
     },
     "nur.repos.ccicnce113424.pwasio": {
@@ -374501,7 +374181,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/DeterminateSystems/nix-src/releases/tag/v3.24.5",
+            "changelog": "https://github.com/DeterminateSystems/nix-src/releases/tag/v3.25.0",
             "description": "Nix package manager for teams of any size",
             "homepage": "https://github.com/DeterminateSystems/nix-src",
             "identifiers": {
@@ -374556,10 +374236,10 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/nix/store/xrnrq82w69dihxvyaf9xkqjaj11gxivp-source/packaging/everything.nix",
+                "file": "/nix/store/dpn213bjdkdp1b7a8n5y0bn00wjx6s51-source/packaging/everything.nix",
                 "line": 235
             },
-            "name": "determinate-nix-3.24.5",
+            "name": "determinate-nix-3.25.0",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -374596,7 +374276,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "determinate-nix-3.24.5",
+        "name": "determinate-nix-3.25.0",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -374607,7 +374287,7 @@
         },
         "pname": "determinate-nix",
         "system": "x86_64-linux",
-        "version": "3.24.5",
+        "version": "3.25.0",
         "_attr": "determinate-nix",
         "_repo": "merrkry"
     },
@@ -922926,7 +922606,7 @@
             },
             "mainProgram": "agy",
             "maintainers": [],
-            "name": "antigravity-cli-1.5.28",
+            "name": "antigravity-cli-1.5.29",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -922951,14 +922631,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-cli-1.5.28",
+        "name": "antigravity-cli-1.5.29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-cli",
         "system": "x86_64-linux",
-        "version": "1.5.28",
+        "version": "1.5.29",
         "_attr": "antigravity-cli",
         "_repo": "so1ve"
     },
@@ -924793,7 +924473,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6113",
+            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6216",
             "description": "One local gateway for the model every coding agent uses",
             "homepage": "https://usemagpie.ai",
             "identifiers": {
@@ -924838,7 +924518,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6113",
+            "name": "magpie-0.1.6216",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -924857,14 +924537,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6113",
+        "name": "magpie-0.1.6216",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6113",
+        "version": "0.1.6216",
         "_attr": "magpie",
         "_repo": "so1ve"
     },
