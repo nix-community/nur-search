@@ -110592,6 +110592,90 @@
         "_attr": "limusic",
         "_repo": "arch-fan"
     },
+    "nur.repos.arch-fan.projections-bin": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/githubnext/projections/releases/tag/v0.4.0",
+            "description": "See the systems in your codebase, and how a change reshapes them, without reading code",
+            "homepage": "https://githubnext.com/projects/projections/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "projections",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "projections",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "projections",
+            "maintainers": [],
+            "name": "projections-0.4.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/arch-fan/pkgs/projections-bin/package.nix#L48",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "projections-0.4.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "projections",
+        "system": "x86_64-linux",
+        "version": "0.4.0",
+        "_attr": "projections-bin",
+        "_repo": "arch-fan"
+    },
     "nur.repos.arch-fan.rpcs3-bin": {
         "meta": {
             "available": true,
@@ -265800,7 +265884,7 @@
             },
             "mainProgram": "baidunetdisk",
             "maintainers": [],
-            "name": "baidunetdisk-8.9.7",
+            "name": "baidunetdisk-8.11.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -265824,14 +265908,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "baidunetdisk-8.9.7",
+        "name": "baidunetdisk-8.11.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "baidunetdisk",
         "system": "x86_64-linux",
-        "version": "8.9.7",
+        "version": "8.11.2",
         "_attr": "baidunetdisk",
         "_repo": "freegoxing"
     },
@@ -350892,7 +350976,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/fabric/default.nix",
                 "line": 77
             },
-            "name": "python3.14-fabric-0-unstable-20261210-e8162e4ea",
+            "name": "python3.14-fabric-0-unstable-20261211-e8162e4ea",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -350935,7 +351019,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-fabric-0-unstable-20261210-e8162e4ea",
+        "name": "python3.14-fabric-0-unstable-20261211-e8162e4ea",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -350943,7 +351027,7 @@
         },
         "pname": "python3.14-fabric",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261210-e8162e4ea",
+        "version": "0-unstable-20261211-e8162e4ea",
         "_attr": "fabric",
         "_repo": "lonerOrz"
     },
@@ -351465,7 +351549,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/fluxer/default.nix",
                 "line": 117
             },
-            "name": "fluxer-2026.1210.50110",
+            "name": "fluxer-2026.1211.21202",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -351492,14 +351576,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "fluxer-2026.1210.50110",
+        "name": "fluxer-2026.1211.21202",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "fluxer",
         "system": "x86_64-linux",
-        "version": "2026.1210.50110",
+        "version": "2026.1211.21202",
         "_attr": "fluxer",
         "_repo": "lonerOrz"
     },
@@ -352137,7 +352221,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/imputnet/helium-linux/releases/tag/0.22.7.1",
+            "changelog": "https://github.com/imputnet/helium-linux/releases/tag/0.23.1.1",
             "description": "Private, fast, and honest web browser based on Chromium",
             "homepage": "https://github.com/imputnet/helium-chromium",
             "identifiers": {
@@ -352194,7 +352278,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/helium/default.nix",
                 "line": 94
             },
-            "name": "helium-0.22.7.1",
+            "name": "helium-0.23.1.1",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -352221,14 +352305,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "helium-0.22.7.1",
+        "name": "helium-0.23.1.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "helium",
         "system": "x86_64-linux",
-        "version": "0.22.7.1",
+        "version": "0.23.1.1",
         "_attr": "helium",
         "_repo": "lonerOrz"
     },
@@ -352756,7 +352840,7 @@
             },
             "mainProgram": "linux-wallpaperengine",
             "maintainers": [],
-            "name": "linux-wallpaperengine-0-unstable-2026-12-10",
+            "name": "linux-wallpaperengine-0-unstable-2026-12-11",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -352797,14 +352881,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linux-wallpaperengine-0-unstable-2026-12-10",
+        "name": "linux-wallpaperengine-0-unstable-2026-12-11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linux-wallpaperengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-11",
         "_attr": "linux-wallpaperengine",
         "_repo": "lonerOrz"
     },
@@ -352927,7 +353011,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6087",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6193",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -352984,7 +353068,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/magpie/default.nix",
                 "line": 149
             },
-            "name": "magpie-0.1.6087",
+            "name": "magpie-0.1.6193",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -353028,14 +353112,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6087",
+        "name": "magpie-0.1.6193",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6087",
+        "version": "0.1.6193",
         "_attr": "magpie",
         "_repo": "lonerOrz"
     },
@@ -353708,7 +353792,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/noctalia-qs/default.nix",
                 "line": 133
             },
-            "name": "noctalia-qs-0-unstable-20261210-606adedbf",
+            "name": "noctalia-qs-0-unstable-20261211-606adedbf",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -353751,7 +353835,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "noctalia-qs-0-unstable-20261210-606adedbf",
+        "name": "noctalia-qs-0-unstable-20261211-606adedbf",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -353759,7 +353843,7 @@
         },
         "pname": "noctalia-qs",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261210-606adedbf",
+        "version": "0-unstable-20261211-606adedbf",
         "_attr": "noctalia-qs",
         "_repo": "lonerOrz"
     },
@@ -354601,7 +354685,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/postman-gpui/default.nix",
                 "line": 63
             },
-            "name": "postman-gpui-0.1.4-unstable-2026-12-10",
+            "name": "postman-gpui-0.1.4-unstable-2026-12-11",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -354658,14 +354742,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "postman-gpui-0.1.4-unstable-2026-12-10",
+        "name": "postman-gpui-0.1.4-unstable-2026-12-11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "postman-gpui",
         "system": "x86_64-linux",
-        "version": "0.1.4-unstable-2026-12-10",
+        "version": "0.1.4-unstable-2026-12-11",
         "_attr": "postman-gpui",
         "_repo": "lonerOrz"
     },
@@ -354942,7 +355026,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/qwen-code-bin/default.nix",
                 "line": 46
             },
-            "name": "qwen-code-0.29.8",
+            "name": "qwen-code-0.29.9",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -355040,14 +355124,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "qwen-code-0.29.8",
+        "name": "qwen-code-0.29.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qwen-code",
         "system": "x86_64-linux",
-        "version": "0.29.8",
+        "version": "0.29.9",
         "_attr": "qwen-code-bin",
         "_repo": "lonerOrz"
     },
