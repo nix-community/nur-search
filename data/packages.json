@@ -48571,7 +48571,7 @@
             },
             "mainProgram": "chatgpt",
             "maintainers": [],
-            "name": "chatgpt-26.1209.32027",
+            "name": "chatgpt-26.1209.41427",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -48589,14 +48589,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1209.32027",
+        "name": "chatgpt-26.1209.41427",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1209.32027",
+        "version": "26.1209.41427",
         "_attr": "chatgpt",
         "_repo": "Sittymin"
     },
@@ -171336,6 +171336,158 @@
         "system": "x86_64-linux",
         "version": "3.8.2",
         "_attr": "_bartPackages.out-of-your-element",
+        "_repo": "bartoostveen"
+    },
+    "nur.repos.bartoostveen._bartPackages.python-environment-tools": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/microsoft/python-environment-tools/releases/tag/release/2026.14",
+            "description": "Performant Python environment tooling and support, such as locating all global Python installs and virtual environments",
+            "homepage": "https://github.com/microsoft/python-environment-tools",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "python-environment-tools",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "python-environment-tools",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "pet",
+            "maintainers": [
+                {
+                    "email": "bart@bartoostveen.nl",
+                    "github": "bartoostveen",
+                    "githubId": 50515369,
+                    "keys": [
+                        {
+                            "fingerprint": "81FF AB19 BAA5 6FFD 6571  890B 992D 94B5 7AC4 3430"
+                        }
+                    ],
+                    "matrix": "@bart:bartoostveen.nl",
+                    "name": "Bart Oostveen"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bartoostveen/pkgs/python-environment-tools/package.nix",
+                "line": 31
+            },
+            "name": "python-environment-tools-2026.14",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bart@bartoostveen.nl",
+                    "github": "bartoostveen",
+                    "githubId": 50515369,
+                    "keys": [
+                        {
+                            "fingerprint": "81FF AB19 BAA5 6FFD 6571  890B 992D 94B5 7AC4 3430"
+                        }
+                    ],
+                    "matrix": "@bart:bartoostveen.nl",
+                    "name": "Bart Oostveen"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bartoostveen/pkgs/python-environment-tools/package.nix#L27",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "python-environment-tools-2026.14",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "python-environment-tools",
+        "system": "x86_64-linux",
+        "version": "2026.14",
+        "_attr": "_bartPackages.python-environment-tools",
         "_repo": "bartoostveen"
     },
     "nur.repos.bartoostveen._bartPackages.roundcube-oidc": {
@@ -391676,7 +391828,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/steipete/CodexBar/releases/tag/v0.86.0",
+            "changelog": "https://github.com/steipete/CodexBar/releases/tag/v0.87.0",
             "description": "CLI for AI coding-provider usage and spending",
             "homepage": "https://github.com/steipete/CodexBar",
             "identifiers": {
@@ -391728,7 +391880,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lmdevv/pkgs/codexbar-cli/default.nix",
                 "line": 49
             },
-            "name": "codexbar-cli-0.86.0",
+            "name": "codexbar-cli-0.87.0",
             "nonTeamMaintainers": [
                 "lmdevv"
             ],
@@ -391750,14 +391902,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "codexbar-cli-0.86.0",
+        "name": "codexbar-cli-0.87.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "codexbar-cli",
         "system": "x86_64-linux",
-        "version": "0.86.0",
+        "version": "0.87.0",
         "_attr": "codexbar-cli",
         "_repo": "lmdevv"
     },
@@ -545839,7 +545991,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/johanohly/AirTrail/releases/tag/v3.14.0",
+            "changelog": "https://github.com/johanohly/AirTrail/releases/tag/v3.15.0",
             "description": "Self-hosted personal flight tracker",
             "homepage": "https://github.com/johanohly/AirTrail",
             "identifiers": {
@@ -545902,7 +546054,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ai/airtrail/package.nix",
                 "line": 80
             },
-            "name": "airtrail-3.14.0",
+            "name": "airtrail-3.15.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -545948,14 +546100,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "airtrail-3.14.0",
+        "name": "airtrail-3.15.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "airtrail",
         "system": "x86_64-linux",
-        "version": "3.14.0",
+        "version": "3.15.0",
         "_attr": "airtrail",
         "_repo": "moraxyc"
     },
@@ -546048,7 +546200,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/al/aliasmode-unwrapped/package.nix",
                 "line": 121
             },
-            "name": "aliasmode-unwrapped-0.1.0-beta.77",
+            "name": "aliasmode-unwrapped-0.1.0-beta.79",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -546084,14 +546236,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "aliasmode-0.1.0-beta.77",
+        "name": "aliasmode-0.1.0-beta.79",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "aliasmode",
         "system": "x86_64-linux",
-        "version": "0.1.0-beta.77",
+        "version": "0.1.0-beta.79",
         "_attr": "aliasmode",
         "_repo": "moraxyc"
     },
@@ -546412,7 +546564,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/al/aliasmode-unwrapped/package.nix",
                 "line": 121
             },
-            "name": "aliasmode-unwrapped-0.1.0-beta.77",
+            "name": "aliasmode-unwrapped-0.1.0-beta.79",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -546448,14 +546600,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "aliasmode-unwrapped-0.1.0-beta.77",
+        "name": "aliasmode-unwrapped-0.1.0-beta.79",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "aliasmode-unwrapped",
         "system": "x86_64-linux",
-        "version": "0.1.0-beta.77",
+        "version": "0.1.0-beta.79",
         "_attr": "aliasmode-unwrapped",
         "_repo": "moraxyc"
     },
@@ -546818,7 +546970,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-cli/package.nix",
                 "line": 35
             },
-            "name": "antigravity-cli-1.5.28",
+            "name": "antigravity-cli-1.5.31",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -546853,14 +547005,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-cli-1.5.28",
+        "name": "antigravity-cli-1.5.31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-cli",
         "system": "x86_64-linux",
-        "version": "1.5.28",
+        "version": "1.5.31",
         "_attr": "antigravity-cli",
         "_repo": "moraxyc"
     },
@@ -547804,7 +547956,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cl/cliproxy-antigravity/package.nix",
                 "line": 59
             },
-            "name": "cliproxy-antigravity-0.12.0",
+            "name": "cliproxy-antigravity-0.13.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -547859,14 +548011,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxy-antigravity-0.12.0",
+        "name": "cliproxy-antigravity-0.13.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxy-antigravity",
         "system": "x86_64-linux",
-        "version": "0.12.0",
+        "version": "0.13.0",
         "_attr": "cliproxy-antigravity",
         "_repo": "moraxyc"
     },
@@ -547874,7 +548026,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.20",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.24",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -547951,7 +548103,7 @@
                 "file": "/nix/store/zrrajm037rvzwb40ng2dkaiwpz58z4sx-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.20",
+            "name": "cliproxyapi-8.1.24",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -548020,14 +548172,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.20",
+        "name": "cliproxyapi-8.1.24",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.20",
+        "version": "8.1.24",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -548223,7 +548375,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-10",
+            "name": "cpa-usage-keeper-2.2.2-unstable-2026-12-11",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -548278,14 +548430,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.2.1-unstable-2026-12-10",
+        "name": "cpa-usage-keeper-2.2.2-unstable-2026-12-11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.2.1-unstable-2026-12-10",
+        "version": "2.2.2-unstable-2026-12-11",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -548293,7 +548445,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/127ff788e5e34d84ba955847446b6214f86b5b7d",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/9edffbcde24019fe927bce7a434e8fe228f8c48d",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -548356,7 +548508,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 304
             },
-            "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-11",
+            "name": "crossdesk-1.7.10-20261211-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -548406,14 +548558,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.9-1-20261209-unstable-2026-12-11",
+        "name": "crossdesk-1.7.10-20261211-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.9-1-20261209-unstable-2026-12-11",
+        "version": "1.7.10-20261211-unstable-2026-12-14",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -548421,7 +548573,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.51",
+            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.52",
             "description": "Signaling server for the CrossDesk remote desktop",
             "homepage": "https://github.com/kunkundi/crossdesk-server",
             "identifiers": {
@@ -548484,7 +548636,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix",
                 "line": 145
             },
-            "name": "crossdesk-server-1.1.51",
+            "name": "crossdesk-server-1.1.52",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -548533,14 +548685,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-server-1.1.51",
+        "name": "crossdesk-server-1.1.52",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk-server",
         "system": "x86_64-linux",
-        "version": "1.1.51",
+        "version": "1.1.52",
         "_attr": "crossdesk-server",
         "_repo": "moraxyc"
     },
@@ -548856,7 +549008,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/de/dell-idrac-fan-controller/package.nix",
                 "line": 89
             },
-            "name": "dell-idrac-fan-controller-1.110",
+            "name": "dell-idrac-fan-controller-1.112",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -548905,14 +549057,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dell-idrac-fan-controller-1.110",
+        "name": "dell-idrac-fan-controller-1.112",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dell-idrac-fan-controller",
         "system": "x86_64-linux",
-        "version": "1.110",
+        "version": "1.112",
         "_attr": "dell-idrac-fan-controller",
         "_repo": "moraxyc"
     },
@@ -548994,7 +549146,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/el/elio/package.nix",
                 "line": 55
             },
-            "name": "elio-1.15.0",
+            "name": "elio-1.16.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -549053,14 +549205,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "elio-1.15.0",
+        "name": "elio-1.16.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "elio",
         "system": "x86_64-linux",
-        "version": "1.15.0",
+        "version": "1.16.0",
         "_attr": "elio",
         "_repo": "moraxyc"
     },
@@ -550471,7 +550623,7 @@
             },
             "mainProgram": "jiufenxuezhang-ielts",
             "maintainers": [],
-            "name": "jiufenxuezhang-ielts-0.9.23-rc.2",
+            "name": "jiufenxuezhang-ielts-0.9.24-rc.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -550496,14 +550648,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "jiufenxuezhang-ielts-0.9.23-rc.2",
+        "name": "jiufenxuezhang-ielts-0.9.24-rc.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "jiufenxuezhang-ielts",
         "system": "x86_64-linux",
-        "version": "0.9.23-rc.2",
+        "version": "0.9.24-rc.2",
         "_attr": "jiufenxuezhang-ielts",
         "_repo": "moraxyc"
     },
@@ -550748,7 +550900,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/lm/lm-detector/package.nix",
                 "line": 131
             },
-            "name": "lm-detector-0-unstable-2026-12-09",
+            "name": "lm-detector-0-unstable-2026-12-12",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -550794,14 +550946,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lm-detector-0-unstable-2026-12-09",
+        "name": "lm-detector-0-unstable-2026-12-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lm-detector",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-09",
+        "version": "0-unstable-2026-12-12",
         "_attr": "lm-detector",
         "_repo": "moraxyc"
     },
@@ -550864,7 +551016,7 @@
                 }
             ],
             "maintainers": [],
-            "name": "loyalsoldier-geoip-2026-12-10",
+            "name": "loyalsoldier-geoip-2026-12-11",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -550879,7 +551031,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "loyalsoldier-geoip-2026-12-10",
+        "name": "loyalsoldier-geoip-2026-12-11",
         "outputName": "out",
         "outputs": {
             "clash": null,
@@ -550895,7 +551047,7 @@
         },
         "pname": "loyalsoldier-geoip",
         "system": "x86_64-linux",
-        "version": "2026-12-10",
+        "version": "2026-12-11",
         "_attr": "loyalsoldier-geoip",
         "_repo": "moraxyc"
     },
@@ -550965,7 +551117,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.132",
+            "name": "magic-context-0.49.138",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -551011,14 +551163,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.132",
+        "name": "magic-context-0.49.138",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.132",
+        "version": "0.49.138",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -551380,7 +551532,7 @@
                 "shortName": "unfree"
             },
             "maintainers": [],
-            "name": "maxmind-geolite2-2026.12.10",
+            "name": "maxmind-geolite2-2026.12.13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -551395,14 +551547,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "maxmind-geolite2-2026.12.10",
+        "name": "maxmind-geolite2-2026.12.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "maxmind-geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.10",
+        "version": "2026.12.13",
         "_attr": "maxmind-geolite2",
         "_repo": "moraxyc"
     },
@@ -551602,7 +551754,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-10",
+            "name": "meta-rules-dat-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -551625,7 +551777,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-10",
+        "name": "meta-rules-dat-2026-12-13",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -551637,7 +551789,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-10",
+        "version": "2026-12-13",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -552244,7 +552396,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/no/noctalia-plugin-w-engine/package.nix",
                 "line": 49
             },
-            "name": "noctalia-plugin-w-engine-1.4.2-unstable-2026-12-09",
+            "name": "noctalia-plugin-w-engine-1.4.2-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -552271,14 +552423,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "noctalia-plugin-w-engine-1.4.2-unstable-2026-12-09",
+        "name": "noctalia-plugin-w-engine-1.4.2-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "noctalia-plugin-w-engine",
         "system": "x86_64-linux",
-        "version": "1.4.2-unstable-2026-12-09",
+        "version": "1.4.2-unstable-2026-12-13",
         "_attr": "noctalia-plugin-w-engine",
         "_repo": "moraxyc"
     },
@@ -553514,7 +553666,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-btw/package.nix",
                 "line": 52
             },
-            "name": "pi-btw-0.9.1",
+            "name": "pi-btw-0.10.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -553560,14 +553712,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-btw-0.9.1",
+        "name": "pi-btw-0.10.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-btw",
         "system": "x86_64-linux",
-        "version": "0.9.1",
+        "version": "0.10.0",
         "_attr": "pi-btw",
         "_repo": "moraxyc"
     },
@@ -554002,7 +554154,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-context-view/package.nix",
                 "line": 35
             },
-            "name": "pi-context-view-0.9.1",
+            "name": "pi-context-view-0.10.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -554025,14 +554177,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-context-view-0.9.1",
+        "name": "pi-context-view-0.10.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-context-view",
         "system": "x86_64-linux",
-        "version": "0.9.1",
+        "version": "0.10.0",
         "_attr": "pi-context-view",
         "_repo": "moraxyc"
     },
@@ -554345,7 +554497,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-fast-resume/package.nix",
                 "line": 36
             },
-            "name": "pi-fast-resume-1.4.19",
+            "name": "pi-fast-resume-1.4.21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -554368,14 +554520,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-fast-resume-1.4.19",
+        "name": "pi-fast-resume-1.4.21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-fast-resume",
         "system": "x86_64-linux",
-        "version": "1.4.19",
+        "version": "1.4.21",
         "_attr": "pi-fast-resume",
         "_repo": "moraxyc"
     },
@@ -554814,7 +554966,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.132",
+            "name": "pi-magic-context-0.49.138",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -554860,14 +555012,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.132",
+        "name": "pi-magic-context-0.49.138",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.132",
+        "version": "0.49.138",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -555866,7 +556018,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-subagents/package.nix",
                 "line": 69
             },
-            "name": "pi-subagents-0.26.3",
+            "name": "pi-subagents-0.27.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -555912,14 +556064,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-subagents-0.26.3",
+        "name": "pi-subagents-0.27.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-subagents",
         "system": "x86_64-linux",
-        "version": "0.26.3",
+        "version": "0.27.0",
         "_attr": "pi-subagents",
         "_repo": "moraxyc"
     },
@@ -556210,7 +556362,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-working-activity/package.nix",
                 "line": 71
             },
-            "name": "pi-working-activity-0-unstable-2026-12-08",
+            "name": "pi-working-activity-0-unstable-2026-12-12",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -556256,14 +556408,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-working-activity-0-unstable-2026-12-08",
+        "name": "pi-working-activity-0-unstable-2026-12-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-working-activity",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-08",
+        "version": "0-unstable-2026-12-12",
         "_attr": "pi-working-activity",
         "_repo": "moraxyc"
     },
@@ -557777,7 +557929,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/sh/shlink/package.nix",
                 "line": 96
             },
-            "name": "shlink-5.1.9",
+            "name": "shlink-5.2.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -557882,14 +558034,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "shlink-5.1.9",
+        "name": "shlink-5.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "shlink",
         "system": "x86_64-linux",
-        "version": "5.1.9",
+        "version": "5.2.0",
         "_attr": "shlink",
         "_repo": "moraxyc"
     },
@@ -557940,7 +558092,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-12-09",
+            "name": "sing-rules-geo-2026-12-12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -557955,7 +558107,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-12-09",
+        "name": "sing-rules-geo-2026-12-12",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -557965,7 +558117,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-12-09",
+        "version": "2026-12-12",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -558456,7 +558608,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.8.8",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.9.0",
             "description": "Open source unified LLM gateway",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
             "identifiers": {
@@ -558519,7 +558671,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 66
             },
-            "name": "tokenrouter-0.8.8",
+            "name": "tokenrouter-0.9.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -558574,14 +558726,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.8.8",
+        "name": "tokenrouter-0.9.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.8.8",
+        "version": "0.9.0",
         "_attr": "tokenrouter",
         "_repo": "moraxyc"
     },
@@ -558732,7 +558884,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-12-09",
+            "name": "v2ray-rules-dat-2026-12-12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -558747,7 +558899,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-12-09",
+        "name": "v2ray-rules-dat-2026-12-12",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -558755,7 +558907,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-09",
+        "version": "2026-12-12",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
@@ -1192397,7 +1192549,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix",
-                "line": 160
+                "line": 163
             },
             "name": "zhyiheihei-4.1.128",
             "nonTeamMaintainers": [
@@ -1192412,7 +1192564,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix#L156",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix#L159",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -1197158,7 +1197310,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix",
-                "line": 160
+                "line": 163
             },
             "name": "zhyiheihei-4.1.128",
             "nonTeamMaintainers": [
@@ -1197173,7 +1197325,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix#L156",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zhyiheihei/pkgs/uncategorized/lceda-pro-bin/default.nix#L159",
             "problems": {},
             "sourceProvenance": [
                 {
