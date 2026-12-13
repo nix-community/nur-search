@@ -268729,7 +268729,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/gepbird/pkgs/sunbird/default.nix",
                 "line": 69
             },
-            "name": "sunbird-2.0.100825",
+            "name": "sunbird-2.0.101321",
             "nonTeamMaintainers": [
                 {
                     "email": "gutyina.gergo.2@gmail.com",
@@ -268776,14 +268776,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunbird-2.0.100825",
+        "name": "sunbird-2.0.101321",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunbird",
         "system": "x86_64-linux",
-        "version": "2.0.100825",
+        "version": "2.0.101321",
         "_attr": "sunbird",
         "_repo": "gepbird"
     },
@@ -463534,7 +463534,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L269",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L283",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -464925,7 +464925,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Tools to build Kirby and the Forgotten Land (Switch 2) natively on PC",
+            "description": "Native recompilation of Kirby and the Forgotten Land (Switch 2)",
             "homepage": "https://github.com/mario-ttide/Inhale",
             "identifiers": {
                 "cpeParts": {
@@ -464933,7 +464933,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "inhale",
+                    "product": "inhale-launcher",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -464947,7 +464947,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "inhale",
+                        "product": "inhale-launcher",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -464969,38 +464969,20 @@
             },
             "mainProgram": "inhale",
             "maintainers": [],
-            "name": "inhale-0.8.2",
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/zrrajm037rvzwb40ng2dkaiwpz58z4sx-source/pkgs/stdenv/generic/check-meta.nix",
+                "line": 527
+            },
+            "name": "inhale-launcher-0.8.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
             "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
+                "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/in/inhale/package.nix#L56",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/in/inhale/package.nix#L64",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -465019,6 +465001,83 @@
         "system": "x86_64-linux",
         "version": "0.8.2",
         "_attr": "inhale",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.inhale-launcher": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Build and launch Inhale from a user-selected Kirby and the Forgotten Land dump",
+            "homepage": "https://github.com/mario-ttide/Inhale",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "inhale-launcher",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "inhale-launcher",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "inhale-launcher",
+            "maintainers": [],
+            "name": "inhale-launcher-0.8.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/in/inhale-launcher/package.nix#L109",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "inhale-launcher-0.8.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "inhale-launcher",
+        "system": "x86_64-linux",
+        "version": "0.8.2",
+        "_attr": "inhale-launcher",
         "_repo": "mio"
     },
     "nur.repos.mio.insta360-studio": {
