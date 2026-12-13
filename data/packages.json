@@ -86135,11 +86135,10 @@
     },
     "nur.repos.af-nur.magpie": {
         "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6343",
-            "description": "Local gateway and desktop app that puts every AI coding agent's model in one place",
-            "homepage": "https://github.com/yetone/magpie",
+            "available": false,
+            "broken": true,
+            "description": "Removed: use the official flake github:yetone/magpie-releases",
+            "homepage": "https://github.com/yetone/magpie-releases",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -86180,9 +86179,8 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6343",
+            "name": "magpie-removed",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -86213,8 +86211,12 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/magpie/default.nix#L99",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/magpie/default.nix#L18",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
@@ -86223,24 +86225,23 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6343",
+        "name": "magpie-removed",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "magpie",
+        "pname": "magpie-removed",
         "system": "x86_64-linux",
-        "version": "0.1.6343",
+        "version": "",
         "_attr": "magpie",
         "_repo": "af-nur"
     },
     "nur.repos.af-nur.magpie-bin": {
         "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6343",
-            "description": "Local gateway and desktop app that puts every AI coding agent's model in one place, prebuilt binary release",
-            "homepage": "https://github.com/yetone/magpie",
+            "available": false,
+            "broken": true,
+            "description": "Removed: use the official flake github:yetone/magpie-releases",
+            "homepage": "https://github.com/yetone/magpie-releases",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -86281,41 +86282,60 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-bin-0.1.6343",
+            "name": "magpie-bin-removed",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
             "platforms": [
                 "x86_64-linux",
-                "aarch64-linux"
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/magpie-bin/default.nix#L104",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/magpie-bin/default.nix#L18",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
                 }
             },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-bin-0.1.6343",
+        "name": "magpie-bin-removed",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "magpie-bin",
+        "pname": "magpie-bin-removed",
         "system": "x86_64-linux",
-        "version": "0.1.6343",
+        "version": "",
         "_attr": "magpie-bin",
         "_repo": "af-nur"
     },
@@ -86835,7 +86855,7 @@
                 "redistributable": false,
                 "shortName": "unfree"
             },
-            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
+            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay. An extra interposer keeps QQ's\nview of the default audio device stable when BlueZ switches a Bluetooth\nheadset between A2DP and HFP, which otherwise crashes QQ during screen\nsharing.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
             "mainProgram": "qq",
             "maintainers": [
                 {
@@ -86914,7 +86934,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/qq-wayland-fix/default.nix#L124",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/qq-wayland-fix/default.nix#L133",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -87144,7 +87164,7 @@
                 "redistributable": false,
                 "shortName": "unfree"
             },
-            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
+            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay. An extra interposer keeps QQ's\nview of the default audio device stable when BlueZ switches a Bluetooth\nheadset between A2DP and HFP, which otherwise crashes QQ during screen\nsharing.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
             "mainProgram": "qq",
             "maintainers": [
                 {
@@ -87223,7 +87243,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/qq-wayland-fix/default.nix#L124",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/qq-wayland-fix/default.nix#L133",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -87418,6 +87438,112 @@
         "system": "x86_64-linux",
         "version": "2.0.0-preview-v6",
         "_attr": "rikkahub-desktop-bin",
+        "_repo": "af-nur"
+    },
+    "nur.repos.af-nur.wl-longshot": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Scrolling screenshot tool for Wayland compositors",
+            "homepage": "https://github.com/SHORiN-KiWATA/wl-longshot",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "wl-longshot",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "wl-longshot",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "wl-longshot",
+            "maintainers": [],
+            "name": "wl-longshot-0-unstable-2026-10-23",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/af-nur/pkgs/wl-longshot/default.nix#L58",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "wl-longshot-0-unstable-2026-10-23",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "wl-longshot",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-10-23",
+        "_attr": "wl-longshot",
         "_repo": "af-nur"
     },
     "nur.repos.af-nur.xwaylandvideobridge": {
@@ -221441,11 +221567,10 @@
     },
     "nur.repos.dslt.magpie": {
         "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6343",
-            "description": "Local gateway and desktop app that puts every AI coding agent's model in one place",
-            "homepage": "https://github.com/yetone/magpie",
+            "available": false,
+            "broken": true,
+            "description": "Removed: use the official flake github:yetone/magpie-releases",
+            "homepage": "https://github.com/yetone/magpie-releases",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -221486,9 +221611,8 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6343",
+            "name": "magpie-removed",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -221519,8 +221643,12 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/magpie/default.nix#L99",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/magpie/default.nix#L18",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
@@ -221529,24 +221657,23 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6343",
+        "name": "magpie-removed",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "magpie",
+        "pname": "magpie-removed",
         "system": "x86_64-linux",
-        "version": "0.1.6343",
+        "version": "",
         "_attr": "magpie",
         "_repo": "dslt"
     },
     "nur.repos.dslt.magpie-bin": {
         "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6343",
-            "description": "Local gateway and desktop app that puts every AI coding agent's model in one place, prebuilt binary release",
-            "homepage": "https://github.com/yetone/magpie",
+            "available": false,
+            "broken": true,
+            "description": "Removed: use the official flake github:yetone/magpie-releases",
+            "homepage": "https://github.com/yetone/magpie-releases",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -221587,41 +221714,60 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-bin-0.1.6343",
+            "name": "magpie-bin-removed",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
             "platforms": [
                 "x86_64-linux",
-                "aarch64-linux"
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/magpie-bin/default.nix#L104",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/magpie-bin/default.nix#L18",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
                 }
             },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-bin-0.1.6343",
+        "name": "magpie-bin-removed",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "magpie-bin",
+        "pname": "magpie-bin-removed",
         "system": "x86_64-linux",
-        "version": "0.1.6343",
+        "version": "",
         "_attr": "magpie-bin",
         "_repo": "dslt"
     },
@@ -222141,7 +222287,7 @@
                 "redistributable": false,
                 "shortName": "unfree"
             },
-            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
+            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay. An extra interposer keeps QQ's\nview of the default audio device stable when BlueZ switches a Bluetooth\nheadset between A2DP and HFP, which otherwise crashes QQ during screen\nsharing.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
             "mainProgram": "qq",
             "maintainers": [
                 {
@@ -222220,7 +222366,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/qq-wayland-fix/default.nix#L124",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/qq-wayland-fix/default.nix#L133",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -222450,7 +222596,7 @@
                 "redistributable": false,
                 "shortName": "unfree"
             },
-            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
+            "longDescription": "Retains the nixpkgs QQ packaging and launcher. Installer URLs are resolved\nfrom Tencent's official pcConfig.json and fetched through a self-hosted\nsigning proxy (https://qqdl.aflare.top) that 302s to a freshly signed\nofficial URL, because Tencent requires a time-limited signature that\nfetchurl cannot produce; the download is still pinned by a fixed hash, so\nthe proxy cannot change the content. Building therefore depends on that\nthird-party endpoint.\n\nThe linuxqq-wayland-fix LD_PRELOAD shims keep QQ's UI on X11 while they\nlet QQ's broadcast-core use its built-in xdg-desktop-portal ScreenCast +\nPipeWire capture path, bridge the X11 and Wayland clipboards over the\ndata-control protocol, emulate X11 root-window screenshots through\nwlr-screencopy, and hide the full-screen share border window while\nfull-screening the screenshot overlay. An extra interposer keeps QQ's\nview of the default audio device stable when BlueZ switches a Bluetooth\nheadset between A2DP and HFP, which otherwise crashes QQ during screen\nsharing.\n\nRuntime requirements: a Wayland session with XWayland (DISPLAY must be set),\nPipeWire, and a working ScreenCast portal backend such as\nxdg-desktop-portal-gnome, xdg-desktop-portal-kde or xdg-desktop-portal-wlr.\nThe clipboard bridge needs a compositor with the data-control protocol;\nscreenshots need wlr-screencopy, otherwise they come out black but no\nlonger crash. The injected libraries and their MIT license are provided by\n`passthru.waylandFix`.\n\n`qq-wayland-fix` installs the same `qq` command and menu entry as the `qq`\npackage; install only one of the two. The shims hook QQ's internal\nimplementation (upstream validated them against QQ 3.2.34-53644), so a\nfuture QQ update may require them to be re-validated.\n\nCompletely quit any running QQ instance, including its tray icon, before\nstarting this variant. Start sharing in QQ and confirm its source dialog;\nthen choose the actual screen or window in the desktop portal dialog.\nShould received shares render with stripes, override the package with\n`commandLineArgs = \"--use-angle=vulkan\"` (or `\"swiftshader\"` without Vulkan).\n",
             "mainProgram": "qq",
             "maintainers": [
                 {
@@ -222529,7 +222675,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/qq-wayland-fix/default.nix#L124",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/qq-wayland-fix/default.nix#L133",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -222724,6 +222870,112 @@
         "system": "x86_64-linux",
         "version": "2.0.0-preview-v6",
         "_attr": "rikkahub-desktop-bin",
+        "_repo": "dslt"
+    },
+    "nur.repos.dslt.wl-longshot": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Scrolling screenshot tool for Wayland compositors",
+            "homepage": "https://github.com/SHORiN-KiWATA/wl-longshot",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "wl-longshot",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "wl-longshot",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "wl-longshot",
+            "maintainers": [],
+            "name": "wl-longshot-0-unstable-2026-10-23",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/dslt/pkgs/wl-longshot/default.nix#L58",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "wl-longshot-0-unstable-2026-10-23",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "wl-longshot",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-10-23",
+        "_attr": "wl-longshot",
         "_repo": "dslt"
     },
     "nur.repos.dslt.xwaylandvideobridge": {
@@ -455379,6 +455631,60 @@
         "_attr": "discordchatexporter-desktop_patched",
         "_repo": "mio"
     },
+    "nur.repos.mio.distant-mem": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "bittorrent-a2fe04d398b8760f8a4cb21ffe9abb0ee22bf1af",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/build-support/trivial-builders/default.nix#L87",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bittorrent-a2fe04d398b8760f8a4cb21ffe9abb0ee22bf1af",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bittorrent-a2fe04d398b8760f8a4cb21ffe9abb0ee22bf1af",
+        "system": "x86_64-linux",
+        "version": "",
+        "_attr": "distant-mem",
+        "_repo": "mio"
+    },
     "nur.repos.mio.doaxvb-re": {
         "meta": {
             "available": true,
@@ -457142,6 +457448,60 @@
         "system": "x86_64-linux",
         "version": "48.4",
         "_attr": "evince_patched",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.expr-amrilato": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "bittorrent-AA518B7DECFC22001DBB58617F287282F47AB89B",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/build-support/trivial-builders/default.nix#L87",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bittorrent-AA518B7DECFC22001DBB58617F287282F47AB89B",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bittorrent-AA518B7DECFC22001DBB58617F287282F47AB89B",
+        "system": "x86_64-linux",
+        "version": "",
+        "_attr": "expr-amrilato",
         "_repo": "mio"
     },
     "nur.repos.mio.facebook-container": {
@@ -979538,7 +979898,7 @@
     },
     "nur.repos.tnmt.sozoro-bridge": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "description": "Bridge server connecting Claude Agent SDK and Codex CLI to mobile devices",
             "homepage": "https://github.com/K9i-0/sozoro",
@@ -979572,19 +979932,29 @@
                 }
             },
             "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": false,
+                    "fullName": "Unfree",
+                    "licenseType": "simple",
+                    "redistributable": false,
+                    "shortName": "unfree"
+                }
+            ],
             "mainProgram": "sozoro-bridge",
             "maintainers": [],
-            "name": "sozoro-bridge-1.139.1",
+            "name": "sozoro-bridge-1.145.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -979615,24 +979985,24 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/tnmt/pkgs/sozoro-bridge/default.nix#L87",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/tnmt/pkgs/sozoro-bridge/default.nix#L95",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
                 }
             },
-            "unfree": false,
+            "unfree": true,
             "unsupported": false
         },
-        "name": "sozoro-bridge-1.139.1",
+        "name": "sozoro-bridge-1.145.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sozoro-bridge",
         "system": "x86_64-linux",
-        "version": "1.139.1",
+        "version": "1.145.0",
         "_attr": "sozoro-bridge",
         "_repo": "tnmt"
     },
