@@ -460110,90 +460110,6 @@
         "_attr": "frame",
         "_repo": "mio"
     },
-    "nur.repos.mio.freebuff": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Free AI coding agent CLI (Freebuff)",
-            "homepage": "https://freebuff.com",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "freebuff",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "freebuff",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Apache License 2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "asl20",
-                "spdxId": "Apache-2.0",
-                "url": "https://spdx.org/licenses/Apache-2.0.html"
-            },
-            "mainProgram": "freebuff",
-            "maintainers": [],
-            "name": "freebuff-0.2.39",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fr/freebuff/package.nix#L180",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "sourceProvenance": [
-                {
-                    "isSource": true,
-                    "shortName": "fromSource"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "freebuff-0.2.39",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "freebuff",
-        "system": "x86_64-linux",
-        "version": "0.2.39",
-        "_attr": "freebuff",
-        "_repo": "mio"
-    },
     "nur.repos.mio.freecad_patched": {
         "meta": {
             "available": true,
@@ -463676,7 +463592,7 @@
                 "x86_64-linux",
                 "x86_64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L254",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L258",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -529206,7 +529122,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "vimplugin-claudecode-nvim-unstable-2026-12-11",
+            "name": "vimplugin-claudecode-nvim-unstable-2026-12-12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -529303,14 +529219,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vimplugin-claudecode-nvim-unstable-2026-12-11",
+        "name": "vimplugin-claudecode-nvim-unstable-2026-12-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vimplugin-claudecode-nvim-unstable",
         "system": "x86_64-linux",
-        "version": "2026-12-11",
+        "version": "2026-12-12",
         "_attr": "vimPlugins.claudecode-nvim",
         "_repo": "natsukium"
     },
@@ -1026798,7 +1026714,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://github.com/msojocs/bilibili-linux/releases/tag/1.21.0-2",
+            "changelog": "https://github.com/msojocs/bilibili-linux/releases/tag/1.21.1-1",
             "description": "Desktop client for Bilibili",
             "homepage": "https://app.bilibili.com/",
             "identifiers": {
@@ -1026861,7 +1026777,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/bilibili/default.nix",
                 "line": 54
             },
-            "name": "bilibili-1.21.0-2",
+            "name": "bilibili-1.21.1-1",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1026886,14 +1026802,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "bilibili-1.21.0-2",
+        "name": "bilibili-1.21.1-1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bilibili",
         "system": "x86_64-linux",
-        "version": "1.21.0-2",
+        "version": "1.21.1-1",
         "_attr": "bilibili",
         "_repo": "xddxdd"
     },
@@ -1035674,7 +1035590,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-08-30",
+            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-13",
             "description": "BGP flowspec executor",
             "homepage": "https://github.com/hack3ric/flow",
             "identifiers": {
@@ -1035739,7 +1035655,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/hack3ric-flow/default.nix",
                 "line": 36
             },
-            "name": "hack3ric-flow-0.2.0-unstable-2026-08-30",
+            "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1035804,14 +1035720,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hack3ric-flow-0.2.0-unstable-2026-08-30",
+        "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hack3ric-flow",
         "system": "x86_64-linux",
-        "version": "0.2.0-unstable-2026-08-30",
+        "version": "0.2.0-unstable-2026-12-13",
         "_attr": "hack3ric-flow",
         "_repo": "xddxdd"
     },
@@ -1036687,7 +1036603,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1036759,14 +1036675,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1036838,7 +1036754,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1036910,14 +1036826,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1036989,7 +1036905,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1037061,14 +1036977,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1037143,7 +1037059,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1037215,14 +1037131,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1089418,7 +1089334,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.13",
+            "name": "project-maya-1.2.14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1089469,14 +1089385,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.13",
+        "name": "project-maya-1.2.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.13",
+        "version": "1.2.14",
         "_attr": "project-maya",
         "_repo": "xddxdd"
     },
@@ -1096734,7 +1096650,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/qsp-lib/default.nix",
                 "line": 39
             },
-            "name": "qsp-lib-5.9.6-unstable-2026-12-11",
+            "name": "qsp-lib-5.9.6-unstable-2026-12-12",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1096759,14 +1096675,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "qsp-lib-5.9.6-unstable-2026-12-11",
+        "name": "qsp-lib-5.9.6-unstable-2026-12-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qsp-lib",
         "system": "x86_64-linux",
-        "version": "5.9.6-unstable-2026-12-11",
+        "version": "5.9.6-unstable-2026-12-12",
         "_attr": "qsp-lib",
         "_repo": "xddxdd"
     },
@@ -1100086,7 +1100002,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.29",
+            "name": "strata-0.2.30",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1100137,14 +1100053,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.29",
+        "name": "strata-runtime-0.2.30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.29",
+        "version": "0.2.30",
         "_attr": "strata",
         "_repo": "xddxdd"
     },
@@ -1103512,7 +1103428,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://github.com/msojocs/bilibili-linux/releases/tag/1.21.0-2",
+            "changelog": "https://github.com/msojocs/bilibili-linux/releases/tag/1.21.1-1",
             "description": "Desktop client for Bilibili",
             "homepage": "https://app.bilibili.com/",
             "identifiers": {
@@ -1103575,7 +1103491,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/bilibili/default.nix",
                 "line": 54
             },
-            "name": "bilibili-1.21.0-2",
+            "name": "bilibili-1.21.1-1",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1103600,14 +1103516,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "bilibili-1.21.0-2",
+        "name": "bilibili-1.21.1-1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bilibili",
         "system": "x86_64-linux",
-        "version": "1.21.0-2",
+        "version": "1.21.1-1",
         "_attr": "uncategorized.bilibili",
         "_repo": "xddxdd"
     },
@@ -1109920,7 +1109836,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-08-30",
+            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-13",
             "description": "BGP flowspec executor",
             "homepage": "https://github.com/hack3ric/flow",
             "identifiers": {
@@ -1109985,7 +1109901,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/hack3ric-flow/default.nix",
                 "line": 36
             },
-            "name": "hack3ric-flow-0.2.0-unstable-2026-08-30",
+            "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1110050,14 +1109966,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hack3ric-flow-0.2.0-unstable-2026-08-30",
+        "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hack3ric-flow",
         "system": "x86_64-linux",
-        "version": "0.2.0-unstable-2026-08-30",
+        "version": "0.2.0-unstable-2026-12-13",
         "_attr": "uncategorized.hack3ric-flow",
         "_repo": "xddxdd"
     },
@@ -1110827,7 +1110743,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1110899,14 +1110815,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "uncategorized.ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1110978,7 +1110894,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1111050,14 +1110966,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "uncategorized.ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1111129,7 +1111045,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1111201,14 +1111117,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "uncategorized.ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1111283,7 +1111199,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-12",
+            "name": "ik-llama-cpp-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1111355,14 +1111271,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-12",
+        "name": "ik-llama-cpp-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-12",
+        "version": "0-unstable-2026-12-13",
         "_attr": "uncategorized.ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1118202,7 +1118118,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.13",
+            "name": "project-maya-1.2.14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1118253,14 +1118169,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.13",
+        "name": "project-maya-1.2.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.13",
+        "version": "1.2.14",
         "_attr": "uncategorized.project-maya",
         "_repo": "xddxdd"
     },
@@ -1119125,7 +1119041,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/qsp-lib/default.nix",
                 "line": 39
             },
-            "name": "qsp-lib-5.9.6-unstable-2026-12-11",
+            "name": "qsp-lib-5.9.6-unstable-2026-12-12",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1119150,14 +1119066,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "qsp-lib-5.9.6-unstable-2026-12-11",
+        "name": "qsp-lib-5.9.6-unstable-2026-12-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qsp-lib",
         "system": "x86_64-linux",
-        "version": "5.9.6-unstable-2026-12-11",
+        "version": "5.9.6-unstable-2026-12-12",
         "_attr": "uncategorized.qsp-lib",
         "_repo": "xddxdd"
     },
@@ -1121348,7 +1121264,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.29",
+            "name": "strata-0.2.30",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1121399,14 +1121315,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.29",
+        "name": "strata-runtime-0.2.30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.29",
+        "version": "0.2.30",
         "_attr": "uncategorized.strata",
         "_repo": "xddxdd"
     },
@@ -1124806,7 +1124722,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/witch-weapon/default.nix",
                 "line": 111
             },
-            "name": "witch-weapon-1.4.2-unstable-2026-08-13",
+            "name": "witch-weapon-1.4.2-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1124834,14 +1124750,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "witch-weapon-1.4.2-unstable-2026-08-13",
+        "name": "witch-weapon-1.4.2-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "witch-weapon",
         "system": "x86_64-linux",
-        "version": "1.4.2-unstable-2026-08-13",
+        "version": "1.4.2-unstable-2026-12-13",
         "_attr": "uncategorized.witch-weapon",
         "_repo": "xddxdd"
     },
@@ -1127008,7 +1126924,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/witch-weapon/default.nix",
                 "line": 111
             },
-            "name": "witch-weapon-1.4.2-unstable-2026-08-13",
+            "name": "witch-weapon-1.4.2-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1127036,14 +1126952,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "witch-weapon-1.4.2-unstable-2026-08-13",
+        "name": "witch-weapon-1.4.2-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "witch-weapon",
         "system": "x86_64-linux",
-        "version": "1.4.2-unstable-2026-08-13",
+        "version": "1.4.2-unstable-2026-12-13",
         "_attr": "witch-weapon",
         "_repo": "xddxdd"
     },
