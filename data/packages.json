@@ -255226,7 +255226,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/basic-memory/default.nix#L127",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/basic-memory/default.nix#L123",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -500413,7 +500413,7 @@
     },
     "nur.repos.mio.driveclub": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "identifiers": {
                 "cpeParts": {
@@ -500443,16 +500443,24 @@
                 }
             },
             "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
             "maintainers": [],
             "name": "8610972C62535D602107B91EBA066A68E04F1F99",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/re/requireFileT/package.nix#L31",
             "problems": {},
-            "unfree": false,
-            "unsupported": false,
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio"
+            "unfree": true,
+            "unsupported": false
         },
         "name": "8610972C62535D602107B91EBA066A68E04F1F99",
         "outputName": "out",
