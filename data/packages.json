@@ -79957,112 +79957,6 @@
         "_attr": "cargo-bp",
         "_repo": "adam0"
     },
-    "nur.repos.adam0.codexbar-cli": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "CLI tool to track AI provider usage limits",
-            "homepage": "https://github.com/steipete/CodexBar",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "codexbar-cli",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "codexbar-cli",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "codexbar",
-            "maintainers": [],
-            "name": "codexbar-cli-0.86.0",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/adam0/pkgs/codexbar-cli/default.nix#L79",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "codexbar-cli-0.86.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "codexbar-cli",
-        "system": "x86_64-linux",
-        "version": "0.86.0",
-        "_attr": "codexbar-cli",
-        "_repo": "adam0"
-    },
     "nur.repos.adam0.cpond": {
         "meta": {
             "available": true,
@@ -82019,7 +81913,7 @@
             },
             "mainProgram": "tg",
             "maintainers": [],
-            "name": "tg-0.11.0-unstable-2026-12-12",
+            "name": "tg-0.11.0-unstable-2026-12-13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -82081,14 +81975,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tg-0.11.0-unstable-2026-12-12",
+        "name": "tg-0.11.0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tg",
         "system": "x86_64-linux",
-        "version": "0.11.0-unstable-2026-12-12",
+        "version": "0.11.0-unstable-2026-12-13",
         "_attr": "tg",
         "_repo": "adam0"
     },
@@ -83810,7 +83704,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "ucp.yazi-0-unstable-2026-11-18",
+            "name": "ucp.yazi-0-unstable-2026-12-13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -83907,14 +83801,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ucp.yazi-0-unstable-2026-11-18",
+        "name": "ucp.yazi-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ucp.yazi",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-18",
+        "version": "0-unstable-2026-12-13",
         "_attr": "yaziPlugins.ucp",
         "_repo": "adam0"
     },
@@ -387025,6 +386919,120 @@
         "_attr": "nvfetcher-changes-commit",
         "_repo": "linyinfeng"
     },
+    "nur.repos.linyinfeng.oidc-pam": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "OpenID Connect (OIDC) authentication solution for Linux systems using PAM",
+            "homepage": "https://github.com/scttfrdmn/oidc-pam",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "oidc-pam",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "oidc-pam",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "oidc-auth-broker",
+            "maintainers": [
+                {
+                    "email": "lin.yinfeng@outlook.com",
+                    "github": "linyinfeng",
+                    "githubId": 11229748,
+                    "name": "Lin Yinfeng"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/linyinfeng/pkgs/oidc-pam/default.nix",
+                "line": 78
+            },
+            "name": "oidc-pam-0.5.3",
+            "nonTeamMaintainers": [
+                {
+                    "email": "lin.yinfeng@outlook.com",
+                    "github": "linyinfeng",
+                    "githubId": 11229748,
+                    "name": "Lin Yinfeng"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/linyinfeng/pkgs/oidc-pam/default.nix#L75",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "oidc-pam-0.5.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "oidc-pam",
+        "system": "x86_64-linux",
+        "version": "0.5.3",
+        "_attr": "oidc-pam",
+        "_repo": "linyinfeng"
+    },
     "nur.repos.linyinfeng.otf2psf": {
         "meta": {
             "available": true,
@@ -495468,7 +495476,7 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/co2stats/package.nix#L74",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/co2stats/package.nix#L79",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -507755,6 +507763,60 @@
         "_attr": "gt6",
         "_repo": "mio"
     },
+    "nur.repos.mio.gt6bces01893": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "GAMES.rar",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/build-support/fetchurl/default.nix#L294",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "GAMES.rar",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "GAMES.rar",
+        "system": "x86_64-linux",
+        "version": "",
+        "_attr": "gt6bces01893",
+        "_repo": "mio"
+    },
     "nur.repos.mio.guitar-pro": {
         "meta": {
             "available": false,
@@ -518477,7 +518539,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/mi/mithka/package.nix#L627",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/mi/mithka/package.nix#L654",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
