@@ -29671,7 +29671,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/artmatic/default.nix",
-                "line": 121
+                "line": 133
             },
             "name": "artmatic-beta-unstable-2026-12-08",
             "nonTeamMaintainers": [
@@ -29720,7 +29720,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/artmatic/default.nix#L107",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/artmatic/default.nix#L119",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -29949,7 +29949,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/edrawmax/default.nix",
-                "line": 155
+                "line": 153
             },
             "name": "edrawmax-15.0.6",
             "nonTeamMaintainers": [
@@ -29974,7 +29974,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/edrawmax/default.nix#L149",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/edrawmax/default.nix#L147",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -30417,7 +30417,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/luker/default.nix",
-                "line": 56
+                "line": 60
             },
             "name": "luker-2.10.0",
             "nonTeamMaintainers": [
@@ -30441,11 +30441,7 @@
             ],
             "platforms": [
                 "x86_64-linux",
-                "aarch64-darwin",
                 "aarch64-linux",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
                 "arc-linux",
                 "armv5tel-linux",
                 "armv6l-linux",
@@ -30453,16 +30449,24 @@
                 "armv7l-linux",
                 "i686-linux",
                 "loongarch64-linux",
+                "m68k-linux",
                 "sh4-linux",
+                "microblaze-linux",
                 "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
                 "mips64el-linux",
                 "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
                 "powerpc64le-linux",
                 "riscv32-linux",
                 "riscv64-linux",
-                "s390x-linux"
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/luker/default.nix#L49",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/luker/default.nix#L52",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -30691,7 +30695,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/mindmaster/default.nix",
-                "line": 180
+                "line": 178
             },
             "name": "mindmaster-11.0.3",
             "nonTeamMaintainers": [
@@ -30716,7 +30720,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/mindmaster/default.nix#L174",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/mindmaster/default.nix#L172",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -30897,9 +30901,44 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "mainProgram": "orca-ide",
-            "maintainers": [],
+            "maintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/orca/default.nix",
+                "line": 287
+            },
             "name": "orca-1.4.308",
-            "nonTeamMaintainers": [],
+            "nonTeamMaintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
             "outputsToInstall": [
                 "out"
             ],
@@ -30907,13 +30946,8 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/orca/default.nix#L276",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/orca/default.nix#L277",
+            "problems": {},
             "sourceProvenance": [
                 {
                     "isSource": false,
@@ -31182,7 +31216,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/pg0/default.nix",
-                "line": 111
+                "line": 110
             },
             "name": "pg0-0.18.1",
             "nonTeamMaintainers": [
@@ -31238,7 +31272,7 @@
                 "riscv64-netbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/pg0/default.nix#L107",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/pg0/default.nix#L106",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -31679,7 +31713,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/sabaki/default.nix",
-                "line": 79
+                "line": 82
             },
             "name": "sabaki-0.60.3",
             "nonTeamMaintainers": [
@@ -31727,7 +31761,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/sabaki/default.nix#L72",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/sabaki/default.nix#L75",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -31786,6 +31820,40 @@
                 }
             },
             "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
             "license": {
                 "deprecated": false,
                 "free": true,
@@ -31816,7 +31884,7 @@
             "maintainersPosition": {
                 "column": 7,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/savedesktop/default.nix",
-                "line": 97
+                "line": 94
             },
             "name": "savedesktop-4.2",
             "nonTeamMaintainers": [
@@ -31864,7 +31932,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/savedesktop/default.nix#L90",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/savedesktop/default.nix#L87",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -32069,7 +32137,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/super-productivity/default.nix",
-                "line": 120
+                "line": 118
             },
             "name": "super-productivity-20.3.2",
             "nonTeamMaintainers": [
@@ -32094,7 +32162,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/super-productivity/default.nix#L113",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/super-productivity/default.nix#L111",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -32380,12 +32448,12 @@
             "license": {
                 "deprecated": false,
                 "free": true,
-                "fullName": "MIT License",
+                "fullName": "GNU General Public License v3.0 only",
                 "licenseType": "simple",
                 "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "mainProgram": "wiliwili",
             "maintainers": [
@@ -32407,7 +32475,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/wiliwili/default.nix",
-                "line": 152
+                "line": 161
             },
             "name": "wiliwili-1.6.0",
             "nonTeamMaintainers": [
@@ -32455,7 +32523,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/wiliwili/default.nix#L146",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/wiliwili/default.nix#L155",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -32653,7 +32721,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/workbuddy-macos/default.nix",
-                "line": 155
+                "line": 163
             },
             "name": "workbuddy-macos-5.12.3.45538627-ecf7b820",
             "nonTeamMaintainers": [
@@ -32678,7 +32746,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/workbuddy-macos/default.nix#L149",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/workbuddy-macos/default.nix#L157",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -87096,7 +87164,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.34",
+            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.35",
             "description": "LinuxQQ Wayland fix launcher and LD_PRELOAD shims, from the upstream prebuilt release",
             "homepage": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix",
             "identifiers": {
@@ -87142,7 +87210,7 @@
             "longDescription": "The upstream prebuilt release of linuxqq-wayland-fix: launcher, the four\ncompiled LD_PRELOAD shims, the desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") and the\ndocs, extracted from the release Debian package and patched to run from\nthe Nix store. It is the prebuilt counterpart of `qq-wayland-fix-launcher`,\nwhich compiles the same launcher and shims from the tracked git revision;\nupstream publishes no release containing a patched QQ, so this package\nships no `qq` wrapper either.\n\nQQ itself is not part of the release and must be installed separately:\nQQ_WAYLAND_FIX_QQ is seeded with the packaged `qq` wrapper and can still\nbe overridden, otherwise the launcher falls back to a `linuxqq` command in\nPATH and /opt/QQ/qq. The launcher carries the same NixOS adaptations as the\nsource package: the interactive bash, the PATH of helper tools, the\npipewire/libva/opengl-driver library paths, the EGL/Vulkan hints and the\nstore-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT overrides the installed QQ\nroot used by diagnostics; newer launchers still prefer a running QQ's\nexecutable and resources. Upstream publishes no aarch64 asset, so this\npackage is x86_64-linux only.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-bin-0.2.34",
+            "name": "linuxqq-wayland-fix-bin-0.2.35",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -87166,14 +87234,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-bin-0.2.34",
+        "name": "linuxqq-wayland-fix-bin-0.2.35",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-bin",
         "system": "x86_64-linux",
-        "version": "0.2.34",
+        "version": "0.2.35",
         "_attr": "qq-wayland-fix-bin",
         "_repo": "af-nur"
     },
@@ -266556,7 +266624,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.34",
+            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.35",
             "description": "LinuxQQ Wayland fix launcher and LD_PRELOAD shims, from the upstream prebuilt release",
             "homepage": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix",
             "identifiers": {
@@ -266602,7 +266670,7 @@
             "longDescription": "The upstream prebuilt release of linuxqq-wayland-fix: launcher, the four\ncompiled LD_PRELOAD shims, the desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") and the\ndocs, extracted from the release Debian package and patched to run from\nthe Nix store. It is the prebuilt counterpart of `qq-wayland-fix-launcher`,\nwhich compiles the same launcher and shims from the tracked git revision;\nupstream publishes no release containing a patched QQ, so this package\nships no `qq` wrapper either.\n\nQQ itself is not part of the release and must be installed separately:\nQQ_WAYLAND_FIX_QQ is seeded with the packaged `qq` wrapper and can still\nbe overridden, otherwise the launcher falls back to a `linuxqq` command in\nPATH and /opt/QQ/qq. The launcher carries the same NixOS adaptations as the\nsource package: the interactive bash, the PATH of helper tools, the\npipewire/libva/opengl-driver library paths, the EGL/Vulkan hints and the\nstore-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT overrides the installed QQ\nroot used by diagnostics; newer launchers still prefer a running QQ's\nexecutable and resources. Upstream publishes no aarch64 asset, so this\npackage is x86_64-linux only.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-bin-0.2.34",
+            "name": "linuxqq-wayland-fix-bin-0.2.35",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -266626,14 +266694,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-bin-0.2.34",
+        "name": "linuxqq-wayland-fix-bin-0.2.35",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-bin",
         "system": "x86_64-linux",
-        "version": "0.2.34",
+        "version": "0.2.35",
         "_attr": "qq-wayland-fix-bin",
         "_repo": "dslt"
     },
@@ -1061839,7 +1061907,7 @@
             },
             "mainProgram": "StoryForge",
             "maintainers": [],
-            "name": "storyforge-2.0.15",
+            "name": "storyforge-2.0.16",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1061875,14 +1061943,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "storyforge-2.0.15",
+        "name": "storyforge-2.0.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "storyforge",
         "system": "x86_64-linux",
-        "version": "2.0.15",
+        "version": "2.0.16",
         "_attr": "storyforge",
         "_repo": "uriotv"
     },
