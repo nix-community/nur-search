@@ -417212,7 +417212,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/vinput-universe/vinput/releases/tag/v3.0.0",
+            "changelog": "https://github.com/vinput-universe/vinput/releases/tag/v3.0.1",
             "description": "Voice input for Fcitx5 with cloud ASR and LLM rewriting",
             "homepage": "https://github.com/vinput-universe/vinput",
             "identifiers": {
@@ -417269,7 +417269,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/fcitx5-vinput-lite/default.nix",
                 "line": 96
             },
-            "name": "fcitx5-vinput-lite-3.0.0",
+            "name": "fcitx5-vinput-lite-3.0.1",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -417290,14 +417290,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "fcitx5-vinput-lite-3.0.0",
+        "name": "fcitx5-vinput-lite-3.0.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "fcitx5-vinput-lite",
         "system": "x86_64-linux",
-        "version": "3.0.0",
+        "version": "3.0.1",
         "_attr": "fcitx5-vinput-lite",
         "_repo": "merrkry"
     },
@@ -500473,6 +500473,83 @@
         "_attr": "driveclub",
         "_repo": "mio"
     },
+    "nur.repos.mio.driveclub-recomp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Static recompilation of DriveClub (PS4, 1.28) for Linux, with the user's own game dumps unpacked and prepared",
+            "homepage": "https://github.com/OverkillLabs3/driveclub-recomp",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "driveclub-recomp",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "driveclub-recomp",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "mainProgram": "driveclub-recomp",
+            "maintainers": [],
+            "name": "driveclub-recomp-0.5.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/dr/driveclub-recomp/package.nix#L282",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "driveclub-recomp-0.5.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "driveclub-recomp",
+        "system": "x86_64-linux",
+        "version": "0.5.0",
+        "_attr": "driveclub-recomp",
+        "_repo": "mio"
+    },
     "nur.repos.mio.droidloom": {
         "meta": {
             "available": true,
@@ -518528,7 +518605,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/iebb/mithka/releases/tag/v1.14.4",
+            "changelog": "https://github.com/iebb/mithka/releases/tag/v1.15.9",
             "description": "Independent Telegram desktop client built with Flutter and TDLib",
             "homepage": "https://github.com/iebb/mithka",
             "identifiers": {
@@ -518573,7 +518650,7 @@
             },
             "mainProgram": "mithka",
             "maintainers": [],
-            "name": "mithka-1.14.4",
+            "name": "mithka-1.15.9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -518605,7 +518682,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/mi/mithka/package.nix#L654",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/mi/mithka/package.nix#L643",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -518625,7 +518702,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mithka-1.14.4",
+        "name": "mithka-1.15.9",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -518634,7 +518711,7 @@
         },
         "pname": "mithka",
         "system": "x86_64-linux",
-        "version": "1.14.4",
+        "version": "1.15.9",
         "_attr": "mithka",
         "_repo": "mio"
     },
@@ -1006547,7 +1006624,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Chevey339/kelivo/releases/tag/v1.3.9",
+            "changelog": "https://github.com/Chevey339/kelivo/releases/tag/v1.3.10",
             "description": "A Flutter LLM chat client",
             "homepage": "https://github.com/Chevey339/kelivo",
             "identifiers": {
@@ -1006592,7 +1006669,7 @@
             },
             "mainProgram": "kelivo",
             "maintainers": [],
-            "name": "kelivo-1.3.9",
+            "name": "kelivo-1.3.10",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1006616,14 +1006693,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kelivo-1.3.9",
+        "name": "kelivo-1.3.10",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "kelivo",
         "system": "x86_64-linux",
-        "version": "1.3.9",
+        "version": "1.3.10",
         "_attr": "kelivo",
         "_repo": "so1ve"
     },
@@ -1006717,7 +1006794,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6366",
+            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6462",
             "description": "One local gateway for the model every coding agent uses",
             "homepage": "https://usemagpie.ai",
             "identifiers": {
@@ -1006762,7 +1006839,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6366",
+            "name": "magpie-0.1.6462",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1006781,14 +1006858,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6366",
+        "name": "magpie-0.1.6462",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6366",
+        "version": "0.1.6462",
         "_attr": "magpie",
         "_repo": "so1ve"
     },
@@ -1007816,7 +1007893,7 @@
                 "url": "https://spdx.org/licenses/CC-BY-4.0.html"
             },
             "maintainers": [],
-            "name": "rime-lmdg-20261208210910",
+            "name": "rime-lmdg-20261213225531",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1007919,14 +1007996,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rime-lmdg-20261208210910",
+        "name": "rime-lmdg-20261213225531",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rime-lmdg",
         "system": "x86_64-linux",
-        "version": "20261208210910",
+        "version": "20261213225531",
         "_attr": "rime-lmdg",
         "_repo": "so1ve"
     },
