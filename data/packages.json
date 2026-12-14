@@ -252565,7 +252565,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/crtified/pkgs/kalico/default.nix",
                 "line": 160
             },
-            "name": "kalico-2026.11.00",
+            "name": "kalico-2026.12.00",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -252606,7 +252606,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kalico-2026.11.00",
+        "name": "kalico-2026.12.00",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -252614,7 +252614,7 @@
         },
         "pname": "kalico",
         "system": "x86_64-linux",
-        "version": "2026.11.00",
+        "version": "2026.12.00",
         "_attr": "kalico",
         "_repo": "crtified"
     },
@@ -530881,7 +530881,7 @@
                 "x86_64-darwin",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ry/rygt/package.nix#L192",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ry/rygt/package.nix#L198",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -530900,6 +530900,162 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2026-12-09",
         "_attr": "rygt",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.rygt-windows-runtime": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "RyGT converter and guest runtime cross-compiled for Windows x86-64",
+            "homepage": "https://github.com/RyGT-Team/RyGT",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "rygt-windows-runtime",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "rygt-windows-runtime",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "mainProgram": "ryty.exe",
+            "maintainers": [],
+            "name": "rygt-windows-runtime-0-unstable-2026-12-09",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-windows"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ry/rygt-windows-runtime/package.nix#L111",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "rygt-windows-runtime-x86_64-w64-mingw32-0-unstable-2026-12-09",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "rygt-windows-runtime-x86_64-w64-mingw32",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-09",
+        "_attr": "rygt-windows-runtime",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.rygt-wine": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "RyGT Windows launcher and renderer with cross-compiled runtime, run with Wine or Steam Proton",
+            "homepage": "https://github.com/RyGT-Team/RyGT",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "rygt-wine",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "rygt-wine",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "mainProgram": "rygt-wine",
+            "maintainers": [],
+            "name": "rygt-wine-0-unstable-2026-12-09",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "x86_64-darwin",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ry/rygt-wine/package.nix#L97",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "rygt-wine-0-unstable-2026-12-09",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "rygt-wine",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-09",
+        "_attr": "rygt-wine",
         "_repo": "mio"
     },
     "nur.repos.mio.rygt7": {
