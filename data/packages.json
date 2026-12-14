@@ -410315,7 +410315,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mattrobenolt/pkgs/ziglint/package.nix",
                 "line": 52
             },
-            "name": "ziglint-0.11.0",
+            "name": "ziglint-0.11.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -410341,14 +410341,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ziglint-0.11.0",
+        "name": "ziglint-0.11.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ziglint",
         "system": "x86_64-linux",
-        "version": "0.11.0",
+        "version": "0.11.1",
         "_attr": "default",
         "_repo": "mattrobenolt"
     },
@@ -768571,6 +768571,102 @@
         "_attr": "gridcraft",
         "_repo": "quriosity"
     },
+    "nur.repos.quriosity.hammerpro": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Garry's Mod map editor",
+            "homepage": "https://github.com/oracleidt/hammerpro",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "hammerpro",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "hammerpro",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                }
+            ],
+            "mainProgram": "hammerpro",
+            "maintainers": [],
+            "name": "hammerpro-2.5.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/quriosity/pkgs/apps/hammerpro/default.nix#L90",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "hammerpro-2.5.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "hammerpro",
+        "system": "x86_64-linux",
+        "version": "2.5.1",
+        "_attr": "hammerpro",
+        "_repo": "quriosity"
+    },
     "nur.repos.quriosity.horizon": {
         "meta": {
             "available": true,
@@ -900514,7 +900610,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/rypkgs/pkgs/pelagica/default.nix",
                 "line": 125
             },
-            "name": "pelagica-4.17.0",
+            "name": "pelagica-4.18.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -900555,14 +900651,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pelagica-4.17.0",
+        "name": "pelagica-4.18.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pelagica",
         "system": "x86_64-linux",
-        "version": "4.17.0",
+        "version": "4.18.0",
         "_attr": "pelagica",
         "_repo": "rypkgs"
     },
