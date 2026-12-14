@@ -255159,7 +255159,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.10.0",
+            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.11.0",
             "description": "Command-line interface for driving Ardia browser",
             "homepage": "https://ardia.dev/cli/",
             "identifiers": {
@@ -255204,7 +255204,7 @@
             },
             "mainProgram": "ardia",
             "maintainers": [],
-            "name": "ardia-cli-0.10.0",
+            "name": "ardia-cli-0.11.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -255229,14 +255229,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ardia-cli-0.10.0",
+        "name": "ardia-cli-0.11.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ardia-cli",
         "system": "x86_64-linux",
-        "version": "0.10.0",
+        "version": "0.11.0",
         "_attr": "ardia-cli",
         "_repo": "davinci42"
     },
@@ -255572,7 +255572,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6372",
+            "name": "magpie-0.1.6446",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -255598,14 +255598,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6372",
+        "name": "magpie-0.1.6446",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6372",
+        "version": "0.1.6446",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -507695,7 +507695,7 @@
     },
     "nur.repos.mio.gt6": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "identifiers": {
                 "cpeParts": {
@@ -507725,16 +507725,24 @@
                 }
             },
             "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
             "maintainers": [],
             "name": "4FB0A20D13220A02369CB5218074539F3D310A10",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/re/requireFileT/package.nix#L31",
             "problems": {},
-            "unfree": false,
-            "unsupported": false,
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio"
+            "unfree": true,
+            "unsupported": false
         },
         "name": "4FB0A20D13220A02369CB5218074539F3D310A10",
         "outputName": "out",
@@ -527149,7 +527157,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "description": "WIP Linux Vulkan build of Project Grand Tourer Advanced",
+            "description": "WIP Linux Vulkan build of Project Grand Tourer Advanced (GT6 static recompilation)",
             "homepage": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced",
             "identifiers": {
                 "cpeParts": {
@@ -527191,7 +527199,7 @@
             },
             "mainProgram": "GT6Recomp",
             "maintainers": [],
-            "name": "project-grand-tourer-advanced-0.1.0-unstable-2026-12-05",
+            "name": "project-grand-tourer-advanced-0.1.0-unstable-2026-12-14",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -527199,7 +527207,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L75",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L100",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -527209,14 +527217,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "project-grand-tourer-advanced-0.1.0-unstable-2026-12-05",
+        "name": "project-grand-tourer-advanced-0.1.0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-grand-tourer-advanced",
         "system": "x86_64-linux",
-        "version": "0.1.0-unstable-2026-12-05",
+        "version": "0.1.0-unstable-2026-12-14",
         "_attr": "project-grand-tourer-advanced",
         "_repo": "mio"
     },
@@ -794503,7 +794511,7 @@
                 "activeTab",
                 "*://*.twitch.tv/*"
             ],
-            "name": "betterttv-7.7.35",
+            "name": "betterttv-7.7.36",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -794600,14 +794608,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "betterttv-7.7.35",
+        "name": "betterttv-7.7.36",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "betterttv",
         "system": "x86_64-linux",
-        "version": "7.7.35",
+        "version": "7.7.36",
         "_attr": "firefox-addons.betterttv",
         "_repo": "rycee"
     },
@@ -798294,6 +798302,7 @@
                 "*://*.eastwest.eu/*",
                 "*://*.echo-online.de/*",
                 "*://*.economictimes.com/*",
+                "*://*.economist.com/*",
                 "*://*.editorialedomani.it/*",
                 "*://*.edmontonjournal.com/*",
                 "*://*.elcomercio.es/*",
@@ -798916,6 +798925,7 @@
                 "*://*.vn.nl/*",
                 "*://*.vogue.co.uk/*",
                 "*://*.vogue.com/*",
+                "*://*.vol.at/*",
                 "*://*.volksfreund.de/*",
                 "*://*.volkskrant.nl/*",
                 "*://*.vosgesmatin.fr/*",
@@ -798956,6 +798966,7 @@
                 "*://*.yogajournal.com/*",
                 "*://*.yorkshirepost.co.uk/*",
                 "*://*.zeit.de/*",
+                "*://*.zerohedge.com/*",
                 "*://*.amplitude.com/*",
                 "*://*.ampproject.org/*",
                 "*://*.arc-cdn.net/*",
@@ -799017,7 +799028,7 @@
                 "*://gitflic.ru/*",
                 "*://*/*"
             ],
-            "name": "bypass-paywalls-clean-4.5.1.4",
+            "name": "bypass-paywalls-clean-4.5.1.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -799114,14 +799125,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "bypass-paywalls-clean-4.5.1.4",
+        "name": "bypass-paywalls-clean-4.5.1.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bypass-paywalls-clean",
         "system": "x86_64-linux",
-        "version": "4.5.1.4",
+        "version": "4.5.1.5",
         "_attr": "firefox-addons.bypass-paywalls-clean",
         "_repo": "rycee"
     },
@@ -809619,7 +809630,7 @@
                 "scripting",
                 "https://dearrow.ajay.app/*"
             ],
-            "name": "dearrow-2.3.10",
+            "name": "dearrow-2.3.11",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -809716,14 +809727,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dearrow-2.3.10",
+        "name": "dearrow-2.3.11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dearrow",
         "system": "x86_64-linux",
-        "version": "2.3.10",
+        "version": "2.3.11",
         "_attr": "firefox-addons.dearrow",
         "_repo": "rycee"
     },
@@ -810411,7 +810422,7 @@
                 "contextMenus",
                 "<all_urls>"
             ],
-            "name": "dictionaries-10.1.1",
+            "name": "dictionaries-10.1.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -810508,14 +810519,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dictionaries-10.1.1",
+        "name": "dictionaries-10.1.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dictionaries",
         "system": "x86_64-linux",
-        "version": "10.1.1",
+        "version": "10.1.2",
         "_attr": "firefox-addons.dictionaries",
         "_repo": "rycee"
     },
@@ -832800,7 +832811,7 @@
                 "http://localhost/file-translate.html*",
                 "http://127.0.0.1/file-translate.html*"
             ],
-            "name": "kiss-translator-2.2.8",
+            "name": "kiss-translator-2.2.9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -832897,14 +832908,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kiss-translator-2.2.8",
+        "name": "kiss-translator-2.2.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "kiss-translator",
         "system": "x86_64-linux",
-        "version": "2.2.8",
+        "version": "2.2.9",
         "_attr": "firefox-addons.kiss-translator",
         "_repo": "rycee"
     },
@@ -837749,7 +837760,7 @@
                 "*://m.youtube.com/*",
                 "*://youtube.com/*"
             ],
-            "name": "lockedin-yt-1.2.6",
+            "name": "lockedin-yt-1.2.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -837846,14 +837857,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lockedin-yt-1.2.6",
+        "name": "lockedin-yt-1.2.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lockedin-yt",
         "system": "x86_64-linux",
-        "version": "1.2.6",
+        "version": "1.2.7",
         "_attr": "firefox-addons.lockedin-yt",
         "_repo": "rycee"
     },
@@ -843564,7 +843575,7 @@
                 "tabGroups",
                 "tabs"
             ],
-            "name": "new-tab-override-19.0.0",
+            "name": "new-tab-override-20.0.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -843661,14 +843672,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "new-tab-override-19.0.0",
+        "name": "new-tab-override-20.0.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "new-tab-override",
         "system": "x86_64-linux",
-        "version": "19.0.0",
+        "version": "20.0.0",
         "_attr": "firefox-addons.new-tab-override",
         "_repo": "rycee"
     },
@@ -849991,7 +850002,7 @@
                 "*://ollama.com/*",
                 "*://www.youtube.com/watch*"
             ],
-            "name": "page-assist-1.5.95",
+            "name": "page-assist-1.5.96",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -850088,14 +850099,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "page-assist-1.5.95",
+        "name": "page-assist-1.5.96",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "page-assist",
         "system": "x86_64-linux",
-        "version": "1.5.95",
+        "version": "1.5.96",
         "_attr": "firefox-addons.page-assist",
         "_repo": "rycee"
     },
@@ -858957,7 +858968,7 @@
                 "contextMenus",
                 "notifications"
             ],
-            "name": "re-enable-right-click-0.6.9",
+            "name": "re-enable-right-click-0.7.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -859054,14 +859065,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "re-enable-right-click-0.6.9",
+        "name": "re-enable-right-click-0.7.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "re-enable-right-click",
         "system": "x86_64-linux",
-        "version": "0.6.9",
+        "version": "0.7.0",
         "_attr": "firefox-addons.re-enable-right-click",
         "_repo": "rycee"
     },
@@ -886269,7 +886280,7 @@
                 "http://*/*",
                 "https://*/*"
             ],
-            "name": "wappalyzer-6.12.9",
+            "name": "wappalyzer-6.12.11",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -886366,14 +886377,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "wappalyzer-6.12.9",
+        "name": "wappalyzer-6.12.11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "wappalyzer",
         "system": "x86_64-linux",
-        "version": "6.12.9",
+        "version": "6.12.11",
         "_attr": "firefox-addons.wappalyzer",
         "_repo": "rycee"
     },
@@ -892733,7 +892744,7 @@
                 "https://*.youtube.com/*",
                 "webRequest"
             ],
-            "name": "youtube-subscription-groups-18.12.8",
+            "name": "youtube-subscription-groups-18.12.13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -892830,14 +892841,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "youtube-subscription-groups-18.12.8",
+        "name": "youtube-subscription-groups-18.12.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "youtube-subscription-groups",
         "system": "x86_64-linux",
-        "version": "18.12.8",
+        "version": "18.12.13",
         "_attr": "firefox-addons.youtube-subscription-groups",
         "_repo": "rycee"
     },
