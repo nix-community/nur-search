@@ -29742,6 +29742,149 @@
         "_attr": "artmatic",
         "_repo": "MCSeekeri"
     },
+    "nur.repos.MCSeekeri.computer-use-linux": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.68",
+            "description": "Native Linux desktop control for AI agents over MCP, Pi and CLI",
+            "homepage": "https://github.com/agent-sh/computer-use-linux",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "computer-use-linux",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "computer-use-linux",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "computer-use-linux",
+            "maintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/computer-use-linux/default.nix",
+                "line": 58
+            },
+            "name": "computer-use-linux-0.7.68",
+            "nonTeamMaintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/computer-use-linux/default.nix#L51",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "computer-use-linux-0.7.68",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "computer-use-linux",
+        "system": "x86_64-linux",
+        "version": "0.7.68",
+        "_attr": "computer-use-linux",
+        "_repo": "MCSeekeri"
+    },
     "nur.repos.MCSeekeri.edrawmax": {
         "meta": {
             "available": false,
@@ -254768,7 +254911,7 @@
             },
             "mainProgram": "dartotsu-alpha",
             "maintainers": [],
-            "name": "dartotsu-alpha-46438e9",
+            "name": "dartotsu-alpha-0e2d7ab",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -254792,14 +254935,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "dartotsu-alpha-46438e9",
+        "name": "dartotsu-alpha-0e2d7ab",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dartotsu-alpha",
         "system": "x86_64-linux",
-        "version": "46438e9",
+        "version": "0e2d7ab",
         "_attr": "alpha",
         "_repo": "dartotsu"
     },
@@ -1038926,7 +1039069,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-26.4-64",
+            "name": "papermc-26.4-67",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1038956,14 +1039099,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-26.4-64",
+        "name": "papermc-26.4-67",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "26.4-64",
+        "version": "26.4-67",
         "_attr": "papermc",
         "_repo": "toyvo"
     },
@@ -1042300,7 +1042443,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-1.21.11-132",
+            "name": "papermc-1.21.11-133",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1042330,14 +1042473,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-1.21.11-132",
+        "name": "papermc-1.21.11-133",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "1.21.11-132",
+        "version": "1.21.11-133",
         "_attr": "papermc-1_21_11",
         "_repo": "toyvo"
     },
@@ -1043411,7 +1043554,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-26.3-273",
+            "name": "papermc-26.3-277",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1043441,14 +1043584,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-26.3-273",
+        "name": "papermc-26.3-277",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "26.3-273",
+        "version": "26.3-277",
         "_attr": "papermc-26_3",
         "_repo": "toyvo"
     },
@@ -1043681,7 +1043824,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/purpurServers/derivation.nix",
                 "line": 55
             },
-            "name": "purpur-26.4-2664",
+            "name": "purpur-26.4-2665",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1043711,14 +1043854,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "purpur-26.4-2664",
+        "name": "purpur-26.4-2665",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "purpur",
         "system": "x86_64-linux",
-        "version": "26.4-2664",
+        "version": "26.4-2665",
         "_attr": "purpur",
         "_repo": "toyvo"
     },
