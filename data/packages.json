@@ -1025275,6 +1025275,93 @@
         "_attr": "upplay",
         "_repo": "thomas725"
     },
+    "nur.repos.tnmt.asyar": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/Xoshbin/asyar/releases/tag/v0.1.3-2",
+            "description": "Fast cross-platform launcher built with Tauri and Rust",
+            "homepage": "https://github.com/Xoshbin/asyar",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "asyar",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "asyar",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "asyar",
+            "maintainers": [],
+            "name": "asyar-0.1.3-2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "x86_64-darwin",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/tnmt/pkgs/asyar/default.nix#L44",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "asyar-0.1.3-2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "asyar",
+        "system": "x86_64-linux",
+        "version": "0.1.3-2",
+        "_attr": "asyar",
+        "_repo": "tnmt"
+    },
     "nur.repos.tnmt.givy": {
         "meta": {
             "available": true,
@@ -1025874,7 +1025961,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.29",
+            "changelog": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.32",
             "description": "Interactive plan and code review tool for AI coding agents",
             "homepage": "https://github.com/backnotprop/plannotator",
             "identifiers": {
@@ -1025931,7 +1026018,7 @@
             ],
             "mainProgram": "plannotator",
             "maintainers": [],
-            "name": "plannotator-0.29.29",
+            "name": "plannotator-0.29.32",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1025958,14 +1026045,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "plannotator-0.29.29",
+        "name": "plannotator-0.29.32",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "plannotator",
         "system": "x86_64-linux",
-        "version": "0.29.29",
+        "version": "0.29.32",
         "_attr": "plannotator",
         "_repo": "tnmt"
     },
@@ -1026309,7 +1026396,7 @@
             ],
             "mainProgram": "sozoro-bridge",
             "maintainers": [],
-            "name": "sozoro-bridge-1.145.0",
+            "name": "sozoro-bridge-1.156.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1026350,14 +1026437,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sozoro-bridge-1.145.0",
+        "name": "sozoro-bridge-1.156.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sozoro-bridge",
         "system": "x86_64-linux",
-        "version": "1.145.0",
+        "version": "1.156.1",
         "_attr": "sozoro-bridge",
         "_repo": "tnmt"
     },
