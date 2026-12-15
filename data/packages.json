@@ -6954,7 +6954,7 @@
             },
             "mainProgram": "chunker",
             "maintainers": [],
-            "name": "chunker-1.21.0",
+            "name": "chunker-1.22.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -6969,14 +6969,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "chunker-1.21.0",
+        "name": "chunker-1.22.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chunker",
         "system": "x86_64-linux",
-        "version": "1.21.0",
+        "version": "1.22.1",
         "_attr": "chunker",
         "_repo": "AndrewKvalheim"
     },
@@ -7862,7 +7862,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/AndrewKvalheim/library/feedbin-tools.pkg.nix#L14",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/AndrewKvalheim/library/feedbin-tools.pkg.nix#L13",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -9692,7 +9692,7 @@
             },
             "mainProgram": "udon",
             "maintainers": [],
-            "name": "udon-0.066",
+            "name": "udon-0.067",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -9741,7 +9741,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "udon-0.066",
+        "name": "udon-0.067",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -9749,7 +9749,7 @@
         },
         "pname": "udon",
         "system": "x86_64-linux",
-        "version": "0.066",
+        "version": "0.067",
         "_attr": "udon",
         "_repo": "AndrewKvalheim"
     },
@@ -367281,6 +367281,87 @@
         "_attr": "animeko",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.autohand-cli": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Autohand terminal coding agent with ACP support",
+            "homepage": "https://github.com/autohandai/code-cli",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "autohand-cli",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "autohand-cli",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "autohand",
+            "maintainers": [],
+            "name": "autohand-cli-0.9.15",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/autohand-cli/default.nix#L64",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "autohand-cli-0.9.15",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "autohand-cli",
+        "system": "x86_64-linux",
+        "version": "0.9.15",
+        "_attr": "autohand-cli",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.botmux": {
         "meta": {
             "available": true,
@@ -367702,6 +367783,89 @@
         "_attr": "claude-cage",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.codexhub": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Desktop bridge for controlling Codex from Feishu, WeChat and Telegram",
+            "homepage": "https://github.com/happy-loki/codexhub",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "codexhub",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "codexhub",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "codexhub",
+            "maintainers": [],
+            "name": "codexhub-0.4.31",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/codexhub/default.nix#L107",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "codexhub-0.4.31",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "codexhub",
+        "system": "x86_64-linux",
+        "version": "0.4.31",
+        "_attr": "codexhub",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.crm": {
         "meta": {
             "available": true,
@@ -367839,6 +368003,89 @@
         "_attr": "crm",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.deepseek-harness-eac": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Tauri desktop workbench with the EAC DeepSeek Harness plugin runtime",
+            "homepage": "https://github.com/Ebony-Vinyl/EAC-Desktop",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "deepseek-harness-eac",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "deepseek-harness-eac",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "deepseek-harness-eac",
+            "maintainers": [],
+            "name": "deepseek-harness-eac-5.3.6",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/deepseek-harness-eac/default.nix#L209",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "deepseek-harness-eac-5.3.6",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "deepseek-harness-eac",
+        "system": "x86_64-linux",
+        "version": "5.3.6",
+        "_attr": "deepseek-harness-eac",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.docker-easyconnect": {
         "meta": {
             "available": false,
@@ -367910,6 +368157,83 @@
         "system": "x86_64-linux",
         "version": "7.6.7.tar",
         "_attr": "docker-easyconnect",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.dsh-gtk": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "GTK 3 and WebKitGTK tray frontend for DeepSeek Harness",
+            "homepage": "https://github.com/abcabc0330/dsh-gtk",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "dsh-gtk",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "dsh-gtk",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "dsh-gtk",
+            "maintainers": [],
+            "name": "dsh-gtk-0.1.4",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/dsh-gtk/default.nix#L89",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "dsh-gtk-0.1.4",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "dsh-gtk",
+        "system": "x86_64-linux",
+        "version": "0.1.4",
+        "_attr": "dsh-gtk",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.endeavouros-community-wallpapers": {
@@ -368377,6 +368701,255 @@
         "_attr": "grub-theme-dedsec",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.hapi": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Local-first coding agent CLI, web hub and runner",
+            "homepage": "https://github.com/tiann/hapi",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "hapi",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "hapi",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "hapi",
+            "maintainers": [],
+            "name": "hapi-0.37.3",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/hapi/default.nix#L58",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "hapi-0.37.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "hapi",
+        "system": "x86_64-linux",
+        "version": "0.37.3",
+        "_attr": "hapi",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.hc-tui": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Terminal frontend for Herdr Core sessions",
+            "homepage": "https://github.com/followcat/hc-tui",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "hc-tui",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "hc-tui",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "hc-tui",
+            "maintainers": [],
+            "name": "hc-tui-0.1.36",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/hc-tui/default.nix#L38",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "hc-tui-0.1.36",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "hc-tui",
+        "system": "x86_64-linux",
+        "version": "0.1.36",
+        "_attr": "hc-tui",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.herdr-corral": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Terminal file explorer, source control and GitHub sidebar for Herdr",
+            "homepage": "https://github.com/xifan2333/herdr-corral",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "herdr-corral",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "herdr-corral",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "corral",
+            "maintainers": [],
+            "name": "herdr-corral-0.1.11",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/herdr-corral/default.nix#L77",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "herdr-corral-0.1.11",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "herdr-corral",
+        "system": "x86_64-linux",
+        "version": "0.1.11",
+        "_attr": "herdr-corral",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.hokit": {
         "meta": {
             "available": false,
@@ -368457,6 +369030,189 @@
         "system": "x86_64-linux",
         "version": "2.1.1",
         "_attr": "hokit",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.paseo-bun": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Third-party Paseo fork with a Bun AOT CLI and daemon, Elysia and Tauri desktop",
+            "homepage": "https://github.com/maci0/paseo-bun",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "paseo-bun",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "paseo-bun",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "paseo-bun",
+            "maintainers": [],
+            "name": "paseo-bun-0.21.3-bun.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/paseo-bun/default.nix#L108",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "paseo-bun-0.21.3-bun.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "paseo-bun",
+        "system": "x86_64-linux",
+        "version": "0.21.3-bun.1",
+        "_attr": "paseo-bun",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.paseo-tray": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "StatusNotifierItem tray controller for the Paseo daemon",
+            "homepage": "https://github.com/ArcticLampyrid/paseo-tray",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "paseo-tray",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "paseo-tray",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "GNU General Public License v3.0 only",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "gpl3Only",
+                    "spdxId": "GPL-3.0-only",
+                    "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Apache License 2.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "asl20",
+                    "spdxId": "Apache-2.0",
+                    "url": "https://spdx.org/licenses/Apache-2.0.html"
+                }
+            ],
+            "mainProgram": "paseo-tray",
+            "maintainers": [],
+            "name": "paseo-tray-0-unstable-2026-12-07",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/paseo-tray/default.nix#L77",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "paseo-tray-0-unstable-2026-12-07",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "paseo-tray",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-07",
+        "_attr": "paseo-tray",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.qoder": {
@@ -368621,6 +369377,89 @@
         "_attr": "qoder-cn",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.stakpak": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Terminal-based DevOps agent with an Agent Client Protocol server",
+            "homepage": "https://github.com/stakpak/agent",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "stakpak",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "stakpak",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "stakpak",
+            "maintainers": [],
+            "name": "stakpak-0.3.88",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/stakpak/default.nix#L41",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "stakpak-0.3.88",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "stakpak",
+        "system": "x86_64-linux",
+        "version": "0.3.88",
+        "_attr": "stakpak",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.tela-icon-theme": {
         "meta": {
             "available": true,
@@ -368776,11 +369615,126 @@
         "_attr": "tela-icon-theme",
         "_repo": "jimmywang0417"
     },
+    "nur.repos.jimmywang0417.thyra": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Browser and mobile PWA client for a separately managed Herdr server",
+            "homepage": "https://github.com/Yubo-Cao/thyra",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "thyra",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "thyra",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "SIL Open Font License 1.1",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "ofl",
+                    "spdxId": "OFL-1.1",
+                    "url": "https://spdx.org/licenses/OFL-1.1.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "bsd3",
+                    "spdxId": "BSD-3-Clause",
+                    "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Creative Commons Attribution 4.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "cc-by-40",
+                    "spdxId": "CC-BY-4.0",
+                    "url": "https://spdx.org/licenses/CC-BY-4.0.html"
+                }
+            ],
+            "mainProgram": "thyra",
+            "maintainers": [],
+            "name": "thyra-0.12.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/thyra/default.nix#L84",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "thyra-0.12.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "thyra",
+        "system": "x86_64-linux",
+        "version": "0.12.0",
+        "_attr": "thyra",
+        "_repo": "jimmywang0417"
+    },
     "nur.repos.jimmywang0417.token-monitor": {
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Desktop monitor for AI token usage, costs, and limits",
+            "description": "Live token usage, costs and quota dashboard for coding tools",
             "homepage": "https://github.com/Javis603/token-monitor",
             "identifiers": {
                 "cpeParts": {
@@ -368832,7 +369786,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/token-monitor/default.nix#L31",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/token-monitor/default.nix#L91",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -369020,6 +369974,101 @@
         "system": "x86_64-linux",
         "version": "0.11.18-plugin-1.19.19",
         "_attr": "typora",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.vtcode": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Rust coding assistant with an ACP bridge for editors",
+            "homepage": "https://github.com/vinhnx/VTCode",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "vtcode",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "vtcode",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Apache License 2.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "asl20",
+                    "spdxId": "Apache-2.0",
+                    "url": "https://spdx.org/licenses/Apache-2.0.html"
+                }
+            ],
+            "mainProgram": "vtcode",
+            "maintainers": [],
+            "name": "vtcode-0.191.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/vtcode/default.nix#L43",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "vtcode-0.191.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "vtcode",
+        "system": "x86_64-linux",
+        "version": "0.191.1",
+        "_attr": "vtcode",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.whitesur-kde": {
@@ -1193526,7 +1194575,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6469",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.6574",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1193583,7 +1194632,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 145
             },
-            "name": "magpie-0.1.6469",
+            "name": "magpie-0.1.6574",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1193627,14 +1194676,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6469",
+        "name": "magpie-0.1.6574",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6469",
+        "version": "0.1.6574",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
