@@ -250017,7 +250017,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/qingjian-team/qingjian/releases/tag/v0.3.3",
+            "changelog": "https://github.com/qingjian-team/qingjian/releases/tag/v0.4.1",
             "description": "Pinyin input method that shows a translation of each candidate in the language you are learning",
             "homepage": "https://qingjian.app",
             "identifiers": {
@@ -250136,9 +250136,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/congee/pkgs/qingjian/default.nix",
-                "line": 260
+                "line": 265
             },
-            "name": "qingjian-0.3.3",
+            "name": "qingjian-0.4.1",
             "nonTeamMaintainers": [
                 {
                     "email": "changshengwu@pm.me",
@@ -250156,19 +250156,19 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/congee/pkgs/qingjian/default.nix#L242",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/congee/pkgs/qingjian/default.nix#L247",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "qingjian-0.3.3",
+        "name": "qingjian-0.4.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qingjian",
         "system": "x86_64-linux",
-        "version": "0.3.3",
+        "version": "0.4.1",
         "_attr": "qingjian",
         "_repo": "congee"
     },
@@ -368432,7 +368432,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/hokit/default.nix#L42",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/hokit/default.nix#L46",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -368774,6 +368774,89 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2026-08-10",
         "_attr": "tela-icon-theme",
+        "_repo": "jimmywang0417"
+    },
+    "nur.repos.jimmywang0417.token-monitor": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Desktop monitor for AI token usage, costs, and limits",
+            "homepage": "https://github.com/Javis603/token-monitor",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "token-monitor",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "token-monitor",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "token-monitor",
+            "maintainers": [],
+            "name": "token-monitor-0.109.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jimmywang0417/pkgs/token-monitor/default.nix#L31",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "token-monitor-0.109.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "token-monitor",
+        "system": "x86_64-linux",
+        "version": "0.109.0",
+        "_attr": "token-monitor",
         "_repo": "jimmywang0417"
     },
     "nur.repos.jimmywang0417.trae-cn": {
@@ -1053593,7 +1053676,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-26.4-67",
+            "name": "papermc-26.4-70",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1053623,14 +1053706,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-26.4-67",
+        "name": "papermc-26.4-70",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "26.4-67",
+        "version": "26.4-70",
         "_attr": "papermc",
         "_repo": "toyvo"
     },
