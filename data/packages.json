@@ -506942,7 +506942,7 @@
                     "shortName": "unfreeRedistributableFirmware"
                 }
             ],
-            "longDescription": "A PySide6 launcher and a GT6-tuned RPCS3 built from source. It installs\nthe official PS3 firmware, applies GT6's update chain, writes the\nemulator configuration and patches, and starts the game. Sony PS3\nfirmware 4.93 is bundled so first-run setup does not\nneed to download it. It includes no game data or keys: you need a disc\nimage made from your own Gran Turismo 6 copy before playing.\n",
+            "longDescription": "A PySide6 launcher and a GT6-tuned RPCS3 built from source. The Nix build\ninstalls Sony PS3 firmware 4.93, bundles the official and\nAlexHaust patch databases, and ships the EU (BCES01893) 1.02\u21921.22 update\npackages. When gameFiles is set (gt6bces01893 by default) it also installs\nthat update chain into a seed RPCS3 data tree for x86_64-linux. First\nlaunch copies the seed into the user data directory. It includes no game\ndisc image or keys of its own: point the launcher at your own dump/ISO.\n",
             "mainProgram": "gt6-launcher",
             "maintainers": [],
             "name": "gran-turismo-6-pc-1.2",
@@ -506953,7 +506953,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gr/gran-turismo-6-pc/package.nix#L220",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gr/gran-turismo-6-pc/package.nix#L335",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -508027,7 +508027,7 @@
             },
             "mainProgram": "gt5-recomp",
             "maintainers": [],
-            "name": "gt5-recomp-0.1.236",
+            "name": "gt5-recomp-0.1.238",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -508047,14 +508047,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gt5-recomp-0.1.236",
+        "name": "gt5-recomp-0.1.238",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gt5-recomp",
         "system": "x86_64-linux",
-        "version": "0.1.236",
+        "version": "0.1.238",
         "_attr": "gt5-recomp",
         "_repo": "mio"
     },
@@ -593369,7 +593369,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v52.0.0/packages/pi-permission-system/CHANGELOG.md",
+            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v52.1.0/packages/pi-permission-system/CHANGELOG.md",
             "description": "Permission enforcement extension for the Pi coding agent",
             "downloadPage": "https://github.com/gotgenes/pi-packages/releases",
             "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system",
@@ -593432,7 +593432,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/go/gotgenes-pi-permission-system/package.nix",
                 "line": 65
             },
-            "name": "gotgenes-pi-permission-system-52.0.0",
+            "name": "gotgenes-pi-permission-system-52.1.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -593478,14 +593478,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gotgenes-pi-permission-system-52.0.0",
+        "name": "gotgenes-pi-permission-system-52.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gotgenes-pi-permission-system",
         "system": "x86_64-linux",
-        "version": "52.0.0",
+        "version": "52.1.0",
         "_attr": "gotgenes-pi-permission-system",
         "_repo": "prince213"
     },
@@ -594326,7 +594326,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/kodama-community/kodama/releases/tag/v1.4.1",
+            "changelog": "https://github.com/kodama-community/kodama/releases/tag/v1.4.2",
             "description": "Typst-friendly static Zettelk\u00e4sten site generator",
             "downloadPage": "https://github.com/kodama-community/kodama/releases",
             "homepage": "https://github.com/kodama-community/kodama",
@@ -594389,7 +594389,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ko/kodama/package.nix",
                 "line": 33
             },
-            "name": "kodama-1.4.1",
+            "name": "kodama-1.4.2",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -594452,14 +594452,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "kodama-1.4.1",
+        "name": "kodama-1.4.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "kodama",
         "system": "x86_64-linux",
-        "version": "1.4.1",
+        "version": "1.4.2",
         "_attr": "kodama",
         "_repo": "prince213"
     },
@@ -762464,7 +762464,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.71.2/packages/pi-usage/CHANGELOG.md",
+            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.71.3/packages/pi-usage/CHANGELOG.md",
             "description": "Pi extension that shows current-account usage and DeepSeek API balance for supported providers",
             "downloadPage": "https://github.com/narumiruna/pi-extensions/releases",
             "homepage": "https://github.com/narumiruna/pi-extensions/tree/main/packages/pi-usage",
@@ -762527,7 +762527,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/na/narumitw-pi-usage/package.nix",
                 "line": 48
             },
-            "name": "narumitw-pi-usage-0.71.2",
+            "name": "narumitw-pi-usage-0.71.3",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -762573,14 +762573,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "narumitw-pi-usage-0.71.2",
+        "name": "narumitw-pi-usage-0.71.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "narumitw-pi-usage",
         "system": "x86_64-linux",
-        "version": "0.71.2",
+        "version": "0.71.3",
         "_attr": "narumitw-pi-usage",
         "_repo": "prince213"
     },
@@ -765021,7 +765021,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/si/sing-box-dashboard/package.nix",
                 "line": 57
             },
-            "name": "sing-box-dashboard-0-unstable-2026-10-11",
+            "name": "sing-box-dashboard-0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -765067,14 +765067,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-dashboard-0-unstable-2026-10-11",
+        "name": "sing-box-dashboard-0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-dashboard",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-10-11",
+        "version": "0-unstable-2026-12-13",
         "_attr": "sing-box-dashboard",
         "_repo": "prince213"
     },
@@ -765145,7 +765145,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/si/sing-box-dashboard/package.nix",
                 "line": 57
             },
-            "name": "sing-box-dashboard-beta-0-unstable-2026-12-05",
+            "name": "sing-box-dashboard-beta-0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -765191,14 +765191,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-dashboard-beta-0-unstable-2026-12-05",
+        "name": "sing-box-dashboard-beta-0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-dashboard-beta",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-05",
+        "version": "0-unstable-2026-12-14",
         "_attr": "sing-box-dashboard-beta",
         "_repo": "prince213"
     },
@@ -765750,7 +765750,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.9.1",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.9.2",
             "description": "LLM gateway",
             "downloadPage": "https://github.com/TokenFlux/TokenRouter/releases",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
@@ -765826,7 +765826,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 129
             },
-            "name": "tokenrouter-0.9.1",
+            "name": "tokenrouter-0.9.2",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -765881,14 +765881,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.9.1",
+        "name": "tokenrouter-0.9.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.9.1",
+        "version": "0.9.2",
         "_attr": "tokenrouter",
         "_repo": "prince213"
     },
