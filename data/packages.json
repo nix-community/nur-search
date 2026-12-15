@@ -535973,6 +535973,116 @@
         "_attr": "tlottie",
         "_repo": "mio"
     },
+    "nur.repos.mio.topswatch": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Web dashboard and Prometheus exporter for watching Intel NPU and GPU metrics",
+            "homepage": "https://github.com/scottmbaker/topswatch",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "topswatch",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "topswatch",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "longDescription": "Hardware telemetry monitor for Edge AI devices. Reads CPU, GPU and NPU\nmetrics from sysfs, hwmon, Intel PMT, RAPL and perf_event_open, and\nserves a web dashboard, a Prometheus endpoint, a terminal dashboard\n(--tui) and one-shot text output. Linux only.\n",
+            "mainProgram": "topswatch",
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/to/topswatch/package.nix",
+                "line": 56
+            },
+            "name": "topswatch-0-unstable-2026-10-21",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/to/topswatch/package.nix#L43",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "topswatch-0-unstable-2026-10-21",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "topswatch",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-10-21",
+        "_attr": "topswatch",
+        "_repo": "mio"
+    },
     "nur.repos.mio.toshy": {
         "meta": {
             "available": true,
