@@ -777861,7 +777861,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ru/rustledger/package.nix",
-                "line": 52
+                "line": 54
             },
             "name": "rustledger-0.25.0",
             "nonTeamMaintainers": [
@@ -777921,7 +777921,7 @@
                 "x86_64-redox",
                 "wasm32-wasip1"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ru/rustledger/package.nix#L47",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/ru/rustledger/package.nix#L49",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -786051,6 +786051,97 @@
         "_attr": "nixbox-cli",
         "_repo": "rajveer"
     },
+    "nur.repos.rajveer.nixbox-cli-nightly": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/SINGH-RAJVEER/nixbox/blob/2f85dca97744f2a979d040d86040a837983e37f7/docs/RELEASE_NOTES.md",
+            "description": "Command-line package manager for NixOS and Home Manager",
+            "homepage": "https://github.com/SINGH-RAJVEER/nixbox",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nixbox-cli-nightly",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nixbox-cli-nightly",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "nixbox-cli",
+            "maintainers": [],
+            "name": "nixbox-cli-nightly-0.5.5-nightly.20261215T074952Z.174",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/rajveer/pkgs/nixbox/package.nix#L94",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "nixbox-cli-nightly-0.5.5-nightly.20261215T074952Z.174",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nixbox-cli-nightly",
+        "system": "x86_64-linux",
+        "version": "0.5.5-nightly.20261215T074952Z.174",
+        "_attr": "nixbox-cli-nightly",
+        "_repo": "rajveer"
+    },
     "nur.repos.rajveer.nixbox-gui": {
         "meta": {
             "available": true,
@@ -786139,6 +786230,186 @@
         "system": "x86_64-linux",
         "version": "0.5.5",
         "_attr": "nixbox-gui",
+        "_repo": "rajveer"
+    },
+    "nur.repos.rajveer.nixbox-gui-nightly": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/SINGH-RAJVEER/nixbox/blob/2f85dca97744f2a979d040d86040a837983e37f7/docs/RELEASE_NOTES.md",
+            "description": "Desktop package manager for NixOS and Home Manager",
+            "homepage": "https://github.com/SINGH-RAJVEER/nixbox",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nixbox-nightly",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nixbox-nightly",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "nixbox-gui",
+            "maintainers": [],
+            "name": "nixbox-nightly-0.5.5-nightly.20261215T074952Z.174",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/rajveer/pkgs/nixbox/package.nix#L94",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "nixbox-nightly-0.5.5-nightly.20261215T074952Z.174",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nixbox-nightly",
+        "system": "x86_64-linux",
+        "version": "0.5.5-nightly.20261215T074952Z.174",
+        "_attr": "nixbox-gui-nightly",
+        "_repo": "rajveer"
+    },
+    "nur.repos.rajveer.nixbox-nightly": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/SINGH-RAJVEER/nixbox/blob/2f85dca97744f2a979d040d86040a837983e37f7/docs/RELEASE_NOTES.md",
+            "description": "Desktop package manager for NixOS and Home Manager",
+            "homepage": "https://github.com/SINGH-RAJVEER/nixbox",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nixbox-nightly",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nixbox-nightly",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "nixbox-gui",
+            "maintainers": [],
+            "name": "nixbox-nightly-0.5.5-nightly.20261215T074952Z.174",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/rajveer/pkgs/nixbox/package.nix#L94",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "nixbox-nightly-0.5.5-nightly.20261215T074952Z.174",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nixbox-nightly",
+        "system": "x86_64-linux",
+        "version": "0.5.5-nightly.20261215T074952Z.174",
+        "_attr": "nixbox-nightly",
         "_repo": "rajveer"
     },
     "nur.repos.rajveer.nixbox-tui": {
@@ -786230,6 +786501,97 @@
         "system": "x86_64-linux",
         "version": "0.5.5",
         "_attr": "nixbox-tui",
+        "_repo": "rajveer"
+    },
+    "nur.repos.rajveer.nixbox-tui-nightly": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/SINGH-RAJVEER/nixbox/blob/2f85dca97744f2a979d040d86040a837983e37f7/docs/RELEASE_NOTES.md",
+            "description": "Terminal UI package manager for NixOS and Home Manager",
+            "homepage": "https://github.com/SINGH-RAJVEER/nixbox",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "nixbox-tui-nightly",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "nixbox-tui-nightly",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "nixbox",
+            "maintainers": [],
+            "name": "nixbox-tui-nightly-0.5.5-nightly.20261215T074952Z.174",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/rajveer/pkgs/nixbox/package.nix#L94",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "nixbox-tui-nightly-0.5.5-nightly.20261215T074952Z.174",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "nixbox-tui-nightly",
+        "system": "x86_64-linux",
+        "version": "0.5.5-nightly.20261215T074952Z.174",
+        "_attr": "nixbox-tui-nightly",
         "_repo": "rajveer"
     },
     "nur.repos.rajveer.noxi": {
@@ -1085254,7 +1085616,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/adspower/default.nix",
                 "line": 165
             },
-            "name": "adspower-8.11.17",
+            "name": "adspower-8.12.14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1085288,14 +1085650,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "adspower-8.11.17",
+        "name": "adspower-8.12.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "adspower",
         "system": "x86_64-linux",
-        "version": "8.11.17",
+        "version": "8.12.14",
         "_attr": "adspower",
         "_repo": "xddxdd"
     },
@@ -1088520,7 +1088882,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.25",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.27",
             "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1088585,7 +1088947,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/cliproxyapi/default.nix",
                 "line": 32
             },
-            "name": "cliproxyapi-8.1.25",
+            "name": "cliproxyapi-8.1.27",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1088636,14 +1088998,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.25",
+        "name": "cliproxyapi-8.1.27",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.25",
+        "version": "8.1.27",
         "_attr": "cliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1091387,7 +1091749,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/tag/v0.3.145",
+            "changelog": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/tag/v0.3.150",
             "description": "Desktop GUI for managing CLIProxyAPI and configuring AI agent clients",
             "homepage": "https://github.com/router-for-me/EasyCLIProxyAPI",
             "identifiers": {
@@ -1091452,7 +1091814,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/easycliproxyapi/default.nix",
                 "line": 133
             },
-            "name": "easycliproxyapi-0.3.145",
+            "name": "easycliproxyapi-0.3.150",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1091498,14 +1091860,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "easycliproxyapi-0.3.145",
+        "name": "easycliproxyapi-0.3.150",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "easycliproxyapi",
         "system": "x86_64-linux",
-        "version": "0.3.145",
+        "version": "0.3.150",
         "_attr": "easycliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1094240,7 +1094602,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/funasr/default.nix",
                 "line": 91
             },
-            "name": "python3.14-funasr-1.4.29-unstable-2026-12-14",
+            "name": "python3.14-funasr-1.4.29-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1094299,7 +1094661,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-funasr-1.4.29-unstable-2026-12-14",
+        "name": "python3.14-funasr-1.4.29-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -1094307,7 +1094669,7 @@
         },
         "pname": "python3.14-funasr",
         "system": "x86_64-linux",
-        "version": "1.4.29-unstable-2026-12-14",
+        "version": "1.4.29-unstable-2026-12-15",
         "_attr": "funasr",
         "_repo": "xddxdd"
     },
@@ -1095640,7 +1096002,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-13",
+            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-14",
             "description": "BGP flowspec executor",
             "homepage": "https://github.com/hack3ric/flow",
             "identifiers": {
@@ -1095705,7 +1096067,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/hack3ric-flow/default.nix",
                 "line": 36
             },
-            "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
+            "name": "hack3ric-flow-0.2.0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1095770,14 +1096132,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
+        "name": "hack3ric-flow-0.2.0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hack3ric-flow",
         "system": "x86_64-linux",
-        "version": "0.2.0-unstable-2026-12-13",
+        "version": "0.2.0-unstable-2026-12-14",
         "_attr": "hack3ric-flow",
         "_repo": "xddxdd"
     },
@@ -1096653,7 +1097015,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1096725,14 +1097087,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1096804,7 +1097166,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1096876,14 +1097238,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1096955,7 +1097317,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1097027,14 +1097389,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1097109,7 +1097471,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1097181,14 +1097543,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1100063,7 +1100425,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-10",
+            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-15",
             "description": "Sipwise media proxy for Kamailio (kernel module)",
             "homepage": "https://github.com/sipwise/rtpengine",
             "identifiers": {
@@ -1100127,7 +1100489,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/kernel-modules/xt_rtpengine/default.nix",
                 "line": 54
             },
-            "name": "xt_rtpengine-0-unstable-2026-12-10",
+            "name": "xt_rtpengine-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1100178,14 +1100540,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "xt_rtpengine-0-unstable-2026-12-10",
+        "name": "xt_rtpengine-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "xt_rtpengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-15",
         "_attr": "kernel-modules.xt_rtpengine",
         "_repo": "xddxdd"
     },
@@ -1103293,7 +1103655,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/open-quantum-safe/liboqs/releases/tag/0-unstable-2026-12-11",
+            "changelog": "https://github.com/open-quantum-safe/liboqs/releases/tag/0-unstable-2026-12-14",
             "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
             "homepage": "https://openquantumsafe.org",
             "identifiers": {
@@ -1103359,7 +1103721,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/liboqs/unstable.nix",
                 "line": 53
             },
-            "name": "liboqs-0-unstable-2026-12-11",
+            "name": "liboqs-0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1103384,14 +1103746,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "liboqs-0-unstable-2026-12-11",
+        "name": "liboqs-0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "liboqs",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-11",
+        "version": "0-unstable-2026-12-14",
         "_attr": "liboqs-unstable",
         "_repo": "xddxdd"
     },
@@ -1103463,7 +1103825,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/lightpanda/default.nix",
                 "line": 50
             },
-            "name": "lightpanda-1.0.8",
+            "name": "lightpanda-1.0.9",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1103492,14 +1103854,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lightpanda-1.0.8",
+        "name": "lightpanda-1.0.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lightpanda",
         "system": "x86_64-linux",
-        "version": "1.0.8",
+        "version": "1.0.9",
         "_attr": "lightpanda",
         "_repo": "xddxdd"
     },
@@ -1104366,7 +1104728,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mages-bin/default.nix",
                 "line": 41
             },
-            "name": "mages-bin-5.5.6",
+            "name": "mages-bin-5.5.7",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1104401,14 +1104763,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mages-bin-5.5.6",
+        "name": "mages-bin-5.5.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mages-bin",
         "system": "x86_64-linux",
-        "version": "5.5.6",
+        "version": "5.5.7",
         "_attr": "mages-bin",
         "_repo": "xddxdd"
     },
@@ -1108385,7 +1108747,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/oidc-tester-app/default.nix",
                 "line": 27
             },
-            "name": "oidc-tester-app-0-unstable-2026-12-09",
+            "name": "oidc-tester-app-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1108442,14 +1108804,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oidc-tester-app-0-unstable-2026-12-09",
+        "name": "oidc-tester-app-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oidc-tester-app",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-09",
+        "version": "0-unstable-2026-12-15",
         "_attr": "oidc-tester-app",
         "_repo": "xddxdd"
     },
@@ -1147634,7 +1147996,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/openssl-oqs-provider/default.nix",
                 "line": 62
             },
-            "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-13",
+            "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1147659,14 +1148021,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-13",
+        "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "openssl-oqs-provider",
         "system": "x86_64-linux",
-        "version": "0.12.0-unstable-2026-12-13",
+        "version": "0.12.0-unstable-2026-12-14",
         "_attr": "openssl-oqs-provider",
         "_repo": "xddxdd"
     },
@@ -1149329,7 +1149691,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.16",
+            "name": "project-maya-1.2.18",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1149380,14 +1149742,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.16",
+        "name": "project-maya-1.2.18",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.16",
+        "version": "1.2.18",
         "_attr": "project-maya",
         "_repo": "xddxdd"
     },
@@ -1151961,7 +1152323,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/funasr/default.nix",
                 "line": 91
             },
-            "name": "python3.14-funasr-1.4.29-unstable-2026-12-14",
+            "name": "python3.14-funasr-1.4.29-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1152020,7 +1152382,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-funasr-1.4.29-unstable-2026-12-14",
+        "name": "python3.14-funasr-1.4.29-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -1152028,7 +1152390,7 @@
         },
         "pname": "python3.14-funasr",
         "system": "x86_64-linux",
-        "version": "1.4.29-unstable-2026-12-14",
+        "version": "1.4.29-unstable-2026-12-15",
         "_attr": "python3Packages.funasr",
         "_repo": "xddxdd"
     },
@@ -1158200,7 +1158562,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-10",
+            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-15",
             "description": "Sipwise media proxy for Kamailio",
             "homepage": "https://github.com/sipwise/rtpengine",
             "identifiers": {
@@ -1158265,7 +1158627,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/rtpengine/default.nix",
                 "line": 89
             },
-            "name": "rtpengine-0-unstable-2026-12-10",
+            "name": "rtpengine-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1158290,14 +1158652,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rtpengine-0-unstable-2026-12-10",
+        "name": "rtpengine-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rtpengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-15",
         "_attr": "rtpengine",
         "_repo": "xddxdd"
     },
@@ -1159997,7 +1160359,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.30",
+            "name": "strata-0.2.31",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1160048,14 +1160410,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.30",
+        "name": "strata-runtime-0.2.31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.30",
+        "version": "0.2.31",
         "_attr": "strata",
         "_repo": "xddxdd"
     },
@@ -1161913,7 +1162275,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/adspower/default.nix",
                 "line": 165
             },
-            "name": "adspower-8.11.17",
+            "name": "adspower-8.12.14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1161947,14 +1162309,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "adspower-8.11.17",
+        "name": "adspower-8.12.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "adspower",
         "system": "x86_64-linux",
-        "version": "8.11.17",
+        "version": "8.12.14",
         "_attr": "uncategorized.adspower",
         "_repo": "xddxdd"
     },
@@ -1165004,7 +1165366,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.25",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.27",
             "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1165069,7 +1165431,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/cliproxyapi/default.nix",
                 "line": 32
             },
-            "name": "cliproxyapi-8.1.25",
+            "name": "cliproxyapi-8.1.27",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1165120,14 +1165482,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.25",
+        "name": "cliproxyapi-8.1.27",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.25",
+        "version": "8.1.27",
         "_attr": "uncategorized.cliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1166287,7 +1166649,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/tag/v0.3.145",
+            "changelog": "https://github.com/router-for-me/EasyCLIProxyAPI/releases/tag/v0.3.150",
             "description": "Desktop GUI for managing CLIProxyAPI and configuring AI agent clients",
             "homepage": "https://github.com/router-for-me/EasyCLIProxyAPI",
             "identifiers": {
@@ -1166352,7 +1166714,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/easycliproxyapi/default.nix",
                 "line": 133
             },
-            "name": "easycliproxyapi-0.3.145",
+            "name": "easycliproxyapi-0.3.150",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1166398,14 +1166760,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "easycliproxyapi-0.3.145",
+        "name": "easycliproxyapi-0.3.150",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "easycliproxyapi",
         "system": "x86_64-linux",
-        "version": "0.3.145",
+        "version": "0.3.150",
         "_attr": "uncategorized.easycliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1169831,7 +1170193,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-13",
+            "changelog": "https://github.com/hack3ric/flow/releases/tag/v0.2.0-unstable-2026-12-14",
             "description": "BGP flowspec executor",
             "homepage": "https://github.com/hack3ric/flow",
             "identifiers": {
@@ -1169896,7 +1170258,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/hack3ric-flow/default.nix",
                 "line": 36
             },
-            "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
+            "name": "hack3ric-flow-0.2.0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1169961,14 +1170323,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hack3ric-flow-0.2.0-unstable-2026-12-13",
+        "name": "hack3ric-flow-0.2.0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hack3ric-flow",
         "system": "x86_64-linux",
-        "version": "0.2.0-unstable-2026-12-13",
+        "version": "0.2.0-unstable-2026-12-14",
         "_attr": "uncategorized.hack3ric-flow",
         "_repo": "xddxdd"
     },
@@ -1170738,7 +1171100,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1170810,14 +1171172,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1170889,7 +1171251,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1170961,14 +1171323,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1171040,7 +1171402,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1171112,14 +1171474,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1171194,7 +1171556,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-14",
+            "name": "ik-llama-cpp-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1171266,14 +1171628,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-14",
+        "name": "ik-llama-cpp-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-14",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1172871,7 +1173233,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/open-quantum-safe/liboqs/releases/tag/0-unstable-2026-12-11",
+            "changelog": "https://github.com/open-quantum-safe/liboqs/releases/tag/0-unstable-2026-12-14",
             "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
             "homepage": "https://openquantumsafe.org",
             "identifiers": {
@@ -1172937,7 +1173299,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/liboqs/unstable.nix",
                 "line": 53
             },
-            "name": "liboqs-0-unstable-2026-12-11",
+            "name": "liboqs-0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1172962,14 +1173324,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "liboqs-0-unstable-2026-12-11",
+        "name": "liboqs-0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "liboqs",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-11",
+        "version": "0-unstable-2026-12-14",
         "_attr": "uncategorized.liboqs-unstable",
         "_repo": "xddxdd"
     },
@@ -1173041,7 +1173403,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/lightpanda/default.nix",
                 "line": 50
             },
-            "name": "lightpanda-1.0.8",
+            "name": "lightpanda-1.0.9",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1173070,14 +1173432,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lightpanda-1.0.8",
+        "name": "lightpanda-1.0.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lightpanda",
         "system": "x86_64-linux",
-        "version": "1.0.8",
+        "version": "1.0.9",
         "_attr": "uncategorized.lightpanda",
         "_repo": "xddxdd"
     },
@@ -1173770,7 +1174132,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mages-bin/default.nix",
                 "line": 41
             },
-            "name": "mages-bin-5.5.6",
+            "name": "mages-bin-5.5.7",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1173805,14 +1174167,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mages-bin-5.5.6",
+        "name": "mages-bin-5.5.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mages-bin",
         "system": "x86_64-linux",
-        "version": "5.5.6",
+        "version": "5.5.7",
         "_attr": "uncategorized.mages-bin",
         "_repo": "xddxdd"
     },
@@ -1176068,7 +1176430,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/oidc-tester-app/default.nix",
                 "line": 27
             },
-            "name": "oidc-tester-app-0-unstable-2026-12-09",
+            "name": "oidc-tester-app-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1176125,14 +1176487,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oidc-tester-app-0-unstable-2026-12-09",
+        "name": "oidc-tester-app-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oidc-tester-app",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-09",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.oidc-tester-app",
         "_repo": "xddxdd"
     },
@@ -1176418,7 +1176780,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/openssl-oqs-provider/default.nix",
                 "line": 62
             },
-            "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-13",
+            "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1176443,14 +1176805,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-13",
+        "name": "openssl-oqs-provider-0.12.0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "openssl-oqs-provider",
         "system": "x86_64-linux",
-        "version": "0.12.0-unstable-2026-12-13",
+        "version": "0.12.0-unstable-2026-12-14",
         "_attr": "uncategorized.openssl-oqs-provider",
         "_repo": "xddxdd"
     },
@@ -1178113,7 +1178475,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.16",
+            "name": "project-maya-1.2.18",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1178164,14 +1178526,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.16",
+        "name": "project-maya-1.2.18",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.16",
+        "version": "1.2.18",
         "_attr": "uncategorized.project-maya",
         "_repo": "xddxdd"
     },
@@ -1180162,7 +1180524,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-10",
+            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-15",
             "description": "Sipwise media proxy for Kamailio",
             "homepage": "https://github.com/sipwise/rtpengine",
             "identifiers": {
@@ -1180227,7 +1180589,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/rtpengine/default.nix",
                 "line": 89
             },
-            "name": "rtpengine-0-unstable-2026-12-10",
+            "name": "rtpengine-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1180252,14 +1180614,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rtpengine-0-unstable-2026-12-10",
+        "name": "rtpengine-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rtpengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-15",
         "_attr": "uncategorized.rtpengine",
         "_repo": "xddxdd"
     },
@@ -1181259,7 +1181621,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.30",
+            "name": "strata-0.2.31",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1181310,14 +1181672,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.30",
+        "name": "strata-runtime-0.2.31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.30",
+        "version": "0.2.31",
         "_attr": "uncategorized.strata",
         "_repo": "xddxdd"
     },
@@ -1182735,7 +1183097,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/uni-api/default.nix",
                 "line": 37
             },
-            "name": "uni-api-1.7.276-unstable-2026-12-13",
+            "name": "uni-api-1.7.276-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1182800,14 +1183162,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "uni-api-1.7.276-unstable-2026-12-13",
+        "name": "uni-api-1.7.276-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uni-api",
         "system": "x86_64-linux",
-        "version": "1.7.276-unstable-2026-12-13",
+        "version": "1.7.276-unstable-2026-12-14",
         "_attr": "uncategorized.uni-api",
         "_repo": "xddxdd"
     },
@@ -1184259,7 +1184621,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/waline/default.nix",
                 "line": 46
             },
-            "name": "waline-1.43.9",
+            "name": "waline-1.44.1",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1184310,14 +1184672,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "waline-1.43.9",
+        "name": "waline-1.44.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "waline",
         "system": "x86_64-linux",
-        "version": "1.43.9",
+        "version": "1.44.1",
         "_attr": "uncategorized.waline",
         "_repo": "xddxdd"
     },
@@ -1184937,7 +1185299,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/uni-api/default.nix",
                 "line": 37
             },
-            "name": "uni-api-1.7.276-unstable-2026-12-13",
+            "name": "uni-api-1.7.276-unstable-2026-12-14",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1185002,14 +1185364,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "uni-api-1.7.276-unstable-2026-12-13",
+        "name": "uni-api-1.7.276-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uni-api",
         "system": "x86_64-linux",
-        "version": "1.7.276-unstable-2026-12-13",
+        "version": "1.7.276-unstable-2026-12-14",
         "_attr": "uni-api",
         "_repo": "xddxdd"
     },
@@ -1186461,7 +1186823,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/waline/default.nix",
                 "line": 46
             },
-            "name": "waline-1.43.9",
+            "name": "waline-1.44.1",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1186512,14 +1186874,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "waline-1.43.9",
+        "name": "waline-1.44.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "waline",
         "system": "x86_64-linux",
-        "version": "1.43.9",
+        "version": "1.44.1",
         "_attr": "waline",
         "_repo": "xddxdd"
     },
@@ -1187416,7 +1187778,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-10",
+            "changelog": "https://github.com/sipwise/rtpengine/releases/tag/v0-unstable-2026-12-15",
             "description": "Sipwise media proxy for Kamailio (kernel module)",
             "homepage": "https://github.com/sipwise/rtpengine",
             "identifiers": {
@@ -1187480,7 +1187842,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/kernel-modules/xt_rtpengine/default.nix",
                 "line": 54
             },
-            "name": "xt_rtpengine-0-unstable-2026-12-10",
+            "name": "xt_rtpengine-0-unstable-2026-12-15",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1187531,14 +1187893,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "xt_rtpengine-0-unstable-2026-12-10",
+        "name": "xt_rtpengine-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "xt_rtpengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-15",
         "_attr": "xt_rtpengine",
         "_repo": "xddxdd"
     },
@@ -1207538,7 +1207900,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.58.0",
+            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.59.0",
             "description": "Multi-provider AI plan usage widget, CLI and TUI",
             "homepage": "https://github.com/akitaonrails/ai-usagebar",
             "identifiers": {
@@ -1207593,7 +1207955,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/ai-usagebar/default.nix",
                 "line": 56
             },
-            "name": "ai-usagebar-1.58.0",
+            "name": "ai-usagebar-1.59.0",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1207612,14 +1207974,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ai-usagebar-1.58.0",
+        "name": "ai-usagebar-1.59.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ai-usagebar",
         "system": "x86_64-linux",
-        "version": "1.58.0",
+        "version": "1.59.0",
         "_attr": "ai-usagebar",
         "_repo": "zhyiheihei"
     },
@@ -1212794,7 +1213156,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.58.0",
+            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.59.0",
             "description": "Multi-provider AI plan usage widget, CLI and TUI",
             "homepage": "https://github.com/akitaonrails/ai-usagebar",
             "identifiers": {
@@ -1212849,7 +1213211,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/ai-usagebar/default.nix",
                 "line": 56
             },
-            "name": "ai-usagebar-1.58.0",
+            "name": "ai-usagebar-1.59.0",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1212868,14 +1213230,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ai-usagebar-1.58.0",
+        "name": "ai-usagebar-1.59.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ai-usagebar",
         "system": "x86_64-linux",
-        "version": "1.58.0",
+        "version": "1.59.0",
         "_attr": "uncategorized.ai-usagebar",
         "_repo": "zhyiheihei"
     },
@@ -1214991,7 +1215353,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/zcode/default.nix",
                 "line": 118
             },
-            "name": "zcode-4.2.0",
+            "name": "zcode-4.2.1",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1215015,14 +1215377,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "zcode-4.2.0",
+        "name": "zcode-4.2.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "zcode",
         "system": "x86_64-linux",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "_attr": "uncategorized.zcode",
         "_repo": "zhyiheihei"
     },
@@ -1215400,7 +1215762,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/zcode/default.nix",
                 "line": 118
             },
-            "name": "zcode-4.2.0",
+            "name": "zcode-4.2.1",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1215424,14 +1215786,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "zcode-4.2.0",
+        "name": "zcode-4.2.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "zcode",
         "system": "x86_64-linux",
-        "version": "4.2.0",
+        "version": "4.2.1",
         "_attr": "zcode",
         "_repo": "zhyiheihei"
     },
