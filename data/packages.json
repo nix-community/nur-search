@@ -249727,7 +249727,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/congee/pkgs/llmster/default.nix",
                 "line": 60
             },
-            "name": "llmster-0.1.2+1",
+            "name": "llmster-0.1.5+1",
             "nonTeamMaintainers": [
                 {
                     "email": "changshengwu@pm.me",
@@ -249754,14 +249754,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "llmster-0.1.2+1",
+        "name": "llmster-0.1.5+1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "llmster",
         "system": "x86_64-linux",
-        "version": "0.1.2+1",
+        "version": "0.1.5+1",
         "_attr": "llmster",
         "_repo": "congee"
     },
@@ -539289,6 +539289,83 @@
         "system": "x86_64-linux",
         "version": "2024-11-21",
         "_attr": "vllm-run-cluster",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.vodka": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "VODKA Linux runtime (source-built Windows core)",
+            "homepage": "https://github.com/skuza-oss/vodka",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "vodka",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "vodka",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "vodka",
+            "maintainers": [],
+            "name": "vodka-0.7.3",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vo/vodka/package.nix#L154",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "vodka-0.7.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "vodka",
+        "system": "x86_64-linux",
+        "version": "0.7.3",
+        "_attr": "vodka",
         "_repo": "mio"
     },
     "nur.repos.mio.vphone-cli": {
