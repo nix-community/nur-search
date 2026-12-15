@@ -91334,7 +91334,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/akshatagarwl/pkgs/rexboard/default.nix",
-                "line": 69
+                "line": 71
             },
             "name": "rexboard-0.37.0",
             "nonTeamMaintainers": [
@@ -91384,7 +91384,7 @@
                 "riscv64-netbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/rexboard/default.nix#L64",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/rexboard/default.nix#L66",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -542336,7 +542336,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "description": "WIP Linux Vulkan build of Project Grand Tourer Advanced (GT6 static recompilation)",
+            "description": "WIP Vulkan/Metal build of Project Grand Tourer Advanced (GT6 static recompilation)",
             "homepage": "https://github.com/PrimeTimerer/Project-Grand-Tourer-Advanced",
             "identifiers": {
                 "cpeParts": {
@@ -542389,9 +542389,11 @@
                 "out"
             ],
             "platforms": [
-                "x86_64-linux"
+                "x86_64-linux",
+                "x86_64-darwin",
+                "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L436",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L536",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
