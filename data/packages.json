@@ -255727,9 +255727,10 @@
                 "out"
             ],
             "platforms": [
+                "aarch64-darwin",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia/default.nix#L238",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia/default.nix#L266",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -255812,9 +255813,10 @@
             ],
             "platforms": [
                 "aarch64-darwin",
+                "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia-cli/default.nix#L56",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia-cli/default.nix#L60",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -343184,7 +343186,7 @@
             },
             "mainProgram": "vim",
             "maintainers": [],
-            "name": "evi-evi10.0-preview-0-unstable-2026-12-03",
+            "name": "evi-evi10.0-preview-0-unstable-2026-12-15",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out",
@@ -343247,7 +343249,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "evi-evi10.0-preview-0-unstable-2026-12-03",
+        "name": "evi-evi10.0-preview-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null,
@@ -343255,7 +343257,7 @@
         },
         "pname": "evi-evi10.0-preview",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-03",
+        "version": "0-unstable-2026-12-15",
         "_attr": "evi",
         "_repo": "ihaveamac"
     },
@@ -343307,7 +343309,7 @@
             },
             "mainProgram": "vim",
             "maintainers": [],
-            "name": "evi-full-evi10.0-preview-0-unstable-2026-12-03",
+            "name": "evi-full-evi10.0-preview-0-unstable-2026-12-15",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out",
@@ -343370,7 +343372,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "evi-full-evi10.0-preview-0-unstable-2026-12-03",
+        "name": "evi-full-evi10.0-preview-0-unstable-2026-12-15",
         "outputName": "out",
         "outputs": {
             "out": null,
@@ -343378,7 +343380,7 @@
         },
         "pname": "evi-full-evi10.0-preview",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-03",
+        "version": "0-unstable-2026-12-15",
         "_attr": "evi-full",
         "_repo": "ihaveamac"
     },
@@ -343484,7 +343486,7 @@
     },
     "nur.repos.ihaveamac.gmodpatchtool": {
         "meta": {
-            "available": false,
+            "available": true,
             "badPlatforms": [
                 {
                     "abi": {
@@ -343496,7 +343498,7 @@
                     }
                 }
             ],
-            "broken": true,
+            "broken": false,
             "description": "Patches for Garry's Mod. Updates/Improves CEF and Fixes common launch/performance issues (esp. on Linux/Proton/macOS)",
             "homepage": "https://github.com/ticky/lnshot",
             "identifiers": {
@@ -343586,12 +343588,8 @@
                 "x86_64-redox",
                 "wasm32-wasip1"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ihaveamac/pkgs/gmodpatchtool/package.nix#L22",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ihaveamac/pkgs/gmodpatchtool/package.nix#L28",
             "problems": {
-                "broken": {
-                    "kind": "broken",
-                    "message": "This package is broken."
-                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
@@ -344916,7 +344914,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-1.43.13",
+            "name": "mediawiki-1.43.14",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -345013,14 +345011,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-1.43.13",
+        "name": "mediawiki-1.43.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki",
         "system": "x86_64-linux",
-        "version": "1.43.13",
+        "version": "1.43.14",
         "_attr": "mediawiki_1_43",
         "_repo": "ihaveamac"
     },
@@ -345072,7 +345070,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-core-1.43.13",
+            "name": "mediawiki-core-1.43.14",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -345169,14 +345167,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-core-1.43.13",
+        "name": "mediawiki-core-1.43.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki-core",
         "system": "x86_64-linux",
-        "version": "1.43.13",
+        "version": "1.43.14",
         "_attr": "mediawiki_1_43_core",
         "_repo": "ihaveamac"
     },
@@ -345498,7 +345496,7 @@
     },
     "nur.repos.ihaveamac.mediawiki_1_45": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "description": "The collaborative editing software that runs Wikipedia",
             "homepage": "https://www.mediawiki.org/",
@@ -345531,8 +345529,10 @@
                     "purls": []
                 }
             },
-            "insecure": false,
-            "knownVulnerabilities": [],
+            "insecure": true,
+            "knownVulnerabilities": [
+                "MediaWiki 1.45 has been end-of-life since 2026-12."
+            ],
             "license": {
                 "deprecated": false,
                 "free": true,
@@ -345544,7 +345544,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-1.45.8",
+            "name": "mediawiki-1.45.9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -345641,20 +345641,20 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-1.45.8",
+        "name": "mediawiki-1.45.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki",
         "system": "x86_64-linux",
-        "version": "1.45.8",
+        "version": "1.45.9",
         "_attr": "mediawiki_1_45",
         "_repo": "ihaveamac"
     },
     "nur.repos.ihaveamac.mediawiki_1_45_core": {
         "meta": {
-            "available": true,
+            "available": false,
             "broken": false,
             "description": "The collaborative editing software that runs Wikipedia (without bundled extensions)",
             "homepage": "https://www.mediawiki.org/",
@@ -345687,8 +345687,10 @@
                     "purls": []
                 }
             },
-            "insecure": false,
-            "knownVulnerabilities": [],
+            "insecure": true,
+            "knownVulnerabilities": [
+                "MediaWiki 1.45 has been end-of-life since 2026-12."
+            ],
             "license": {
                 "deprecated": false,
                 "free": true,
@@ -345700,7 +345702,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-core-1.45.8",
+            "name": "mediawiki-core-1.45.9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -345797,14 +345799,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-core-1.45.8",
+        "name": "mediawiki-core-1.45.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki-core",
         "system": "x86_64-linux",
-        "version": "1.45.8",
+        "version": "1.45.9",
         "_attr": "mediawiki_1_45_core",
         "_repo": "ihaveamac"
     },
@@ -345856,7 +345858,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-1.46.4",
+            "name": "mediawiki-1.46.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -345953,14 +345955,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-1.46.4",
+        "name": "mediawiki-1.46.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki",
         "system": "x86_64-linux",
-        "version": "1.46.4",
+        "version": "1.46.5",
         "_attr": "mediawiki_1_46",
         "_repo": "ihaveamac"
     },
@@ -346012,7 +346014,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-core-1.46.4",
+            "name": "mediawiki-core-1.46.5",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -346109,14 +346111,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-core-1.46.4",
+        "name": "mediawiki-core-1.46.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki-core",
         "system": "x86_64-linux",
-        "version": "1.46.4",
+        "version": "1.46.5",
         "_attr": "mediawiki_1_46_core",
         "_repo": "ihaveamac"
     },
@@ -346168,7 +346170,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-1.47.0",
+            "name": "mediawiki-1.47.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -346265,14 +346267,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-1.47.0",
+        "name": "mediawiki-1.47.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki",
         "system": "x86_64-linux",
-        "version": "1.47.0",
+        "version": "1.47.1",
         "_attr": "mediawiki_1_47",
         "_repo": "ihaveamac"
     },
@@ -346324,7 +346326,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "mediawiki-core-1.47.0",
+            "name": "mediawiki-core-1.47.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -346421,14 +346423,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mediawiki-core-1.47.0",
+        "name": "mediawiki-core-1.47.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mediawiki-core",
         "system": "x86_64-linux",
-        "version": "1.47.0",
+        "version": "1.47.1",
         "_attr": "mediawiki_1_47_core",
         "_repo": "ihaveamac"
     },
@@ -350658,7 +350660,7 @@
             },
             "mainProgram": "WheelWizard",
             "maintainers": [],
-            "name": "wheelwizard-2.6.10",
+            "name": "wheelwizard-2.6.12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -350678,14 +350680,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "wheelwizard-2.6.10",
+        "name": "wheelwizard-2.6.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "wheelwizard",
         "system": "x86_64-linux",
-        "version": "2.6.10",
+        "version": "2.6.12",
         "_attr": "wheelwizard",
         "_repo": "ihaveamac"
     },
@@ -1164105,6 +1164107,143 @@
         "_attr": "sx1302-hal",
         "_repo": "xddxdd"
     },
+    "nur.repos.xddxdd.tbxark-mcp-proxy": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/tbxark/mcp-proxy/releases/tag/v1.8.0",
+            "description": "MCP proxy that exposes multiple MCP servers on separate HTTP routes",
+            "homepage": "https://github.com/tbxark/mcp-proxy",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tbxark-mcp-proxy",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tbxark-mcp-proxy",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "mcp-proxy",
+            "maintainers": [
+                {
+                    "email": "b980120@hotmail.com",
+                    "github": "xddxdd",
+                    "githubId": 5778879,
+                    "keys": [
+                        {
+                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
+                        },
+                        {
+                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
+                        }
+                    ],
+                    "name": "Yuhui Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/tbxark-mcp-proxy/default.nix",
+                "line": 40
+            },
+            "name": "tbxark-mcp-proxy-1.8.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "b980120@hotmail.com",
+                    "github": "xddxdd",
+                    "githubId": 5778879,
+                    "keys": [
+                        {
+                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
+                        },
+                        {
+                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
+                        }
+                    ],
+                    "name": "Yuhui Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/tbxark-mcp-proxy/default.nix#L41",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "tbxark-mcp-proxy-1.8.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "tbxark-mcp-proxy",
+        "system": "x86_64-linux",
+        "version": "1.8.0",
+        "_attr": "tbxark-mcp-proxy",
+        "_repo": "xddxdd"
+    },
     "nur.repos.xddxdd.tcpser": {
         "meta": {
             "available": true,
@@ -1185261,6 +1185400,143 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2023-02-06",
         "_attr": "uncategorized.sx1302-hal",
+        "_repo": "xddxdd"
+    },
+    "nur.repos.xddxdd.uncategorized.tbxark-mcp-proxy": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/tbxark/mcp-proxy/releases/tag/v1.8.0",
+            "description": "MCP proxy that exposes multiple MCP servers on separate HTTP routes",
+            "homepage": "https://github.com/tbxark/mcp-proxy",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tbxark-mcp-proxy",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tbxark-mcp-proxy",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "mcp-proxy",
+            "maintainers": [
+                {
+                    "email": "b980120@hotmail.com",
+                    "github": "xddxdd",
+                    "githubId": 5778879,
+                    "keys": [
+                        {
+                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
+                        },
+                        {
+                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
+                        }
+                    ],
+                    "name": "Yuhui Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/tbxark-mcp-proxy/default.nix",
+                "line": 40
+            },
+            "name": "tbxark-mcp-proxy-1.8.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "b980120@hotmail.com",
+                    "github": "xddxdd",
+                    "githubId": 5778879,
+                    "keys": [
+                        {
+                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
+                        },
+                        {
+                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
+                        }
+                    ],
+                    "name": "Yuhui Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/tbxark-mcp-proxy/default.nix#L41",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "tbxark-mcp-proxy-1.8.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "tbxark-mcp-proxy",
+        "system": "x86_64-linux",
+        "version": "1.8.0",
+        "_attr": "uncategorized.tbxark-mcp-proxy",
         "_repo": "xddxdd"
     },
     "nur.repos.xddxdd.uncategorized.tcpser": {
