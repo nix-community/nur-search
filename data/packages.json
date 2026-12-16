@@ -506956,7 +506956,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/bi/bifrost/package.nix",
-                "line": 254
+                "line": 255
             },
             "name": "bifrost-2.1.4",
             "nonTeamMaintainers": [
@@ -506997,7 +506997,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/bi/bifrost/package.nix#L245",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/bi/bifrost/package.nix#L246",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -510504,6 +510504,7 @@
                 "out"
             ],
             "platforms": [
+                "aarch64-darwin",
                 "aarch64-linux",
                 "armv6l-linux",
                 "armv7l-linux",
@@ -510524,7 +510525,7 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/co2stats/package.nix#L103",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/co2stats/package.nix#L117",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -517333,6 +517334,60 @@
         "system": "x86_64-linux",
         "version": "4.5.4",
         "_attr": "famistudio_patched",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.fastrmx": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "404CD9BEA45A5B08796BE13E282683DE8EECCC54",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "problems": {},
+            "unfree": false,
+            "unsupported": false,
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio"
+        },
+        "name": "404CD9BEA45A5B08796BE13E282683DE8EECCC54",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "404CD9BEA45A5B08796BE13E282683DE8EECCC54",
+        "system": "x86_64-linux",
+        "version": "",
+        "_attr": "fastrmx",
         "_repo": "mio"
     },
     "nur.repos.mio.fdroidcl_git": {
@@ -542464,6 +542519,170 @@
         "_attr": "project-grand-tourer-advanced",
         "_repo": "mio"
     },
+    "nur.repos.mio.project-tourline-5": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.6.2",
+            "description": "Project Tourline 5 Linux Vulkan port (smoke/check-only; override gameFiles for a full lift)",
+            "homepage": "https://github.com/mathewdouglas/Project-Tourline-5",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "project-tourline-5",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "project-tourline-5",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Linux native build of mathewdouglas/Project-Tourline-5 with a Vulkan RSX\nbackend (ps3recomp). Upstream is Windows/D3D12-only; linux-port.patch\nwires CMake, present.cpp and Win32 UI stubs.\n\nDefault nix build is GT5P_CHECK_ONLY (smoke title, verifies the port\ncompiles). For a playable binary:\n\n  pkgs.project-tourline-5.override {\n    gameFiles = /path/to/BCUS98114;  # PS3_GAME/ + EMAIN.ELF\n  }\n\nThe Windows player ZIP run through Wine/Proton is project-tourline-5-windows.\n",
+            "mainProgram": "project-tourline-5",
+            "maintainers": [],
+            "name": "project-tourline-5-0.6.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-tourline-5/package.nix#L221",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "project-tourline-5-0.6.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "project-tourline",
+        "system": "x86_64-linux",
+        "version": "5-0.6.2",
+        "_attr": "project-tourline-5",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.project-tourline-5-windows": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/mathewdouglas/Project-Tourline-5/releases/tag/v0.6.2",
+            "description": "Project Tourline 5 Windows player (v0.6.2), run through Wine with Proton's D3D12 stack",
+            "homepage": "https://github.com/mathewdouglas/Project-Tourline-5",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "project-tourline-5-windows",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "project-tourline-5-windows",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Packages the official Windows x64 player ZIP from\nmathewdouglas/Project-Tourline-5 and runs tourline5.exe (or gt5.exe)\nunder Wine. Direct3D 12 goes through Proton-GE's vkd3d-proton and DXVK\nDLLs installed into the prefix.\n\nYou still need your own US disc dump (BCUS98114). First launch follows\nupstream setup (RPCS3 unpack of the disc update). Storage defaults to\n~/.local/share/project-tourline-5 via the Wine LocalAppData mapping.\n\nUpstream does not publish a MinGW-friendly host; this variant uses their\nMSVC release binaries rather than a source cross-compile.\n",
+            "mainProgram": "project-tourline-5-windows",
+            "maintainers": [],
+            "name": "project-tourline-5-windows-0.6.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-tourline-5-windows/package.nix#L160",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "project-tourline-5-windows-0.6.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "project-tourline",
+        "system": "x86_64-linux",
+        "version": "5-windows-0.6.2",
+        "_attr": "project-tourline-5-windows",
+        "_repo": "mio"
+    },
     "nur.repos.mio.projectdodo": {
         "meta": {
             "available": true,
@@ -557968,6 +558187,83 @@
         "system": "x86_64-linux",
         "version": "24.13",
         "_attr": "xpipe_patched",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.yatmb": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Native PC recompilation of Yoshi and the Mysterious Book (Switch 2, 1.0.2)",
+            "homepage": "https://github.com/STS78721/YATMB",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "yatmb",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "yatmb",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "yatmb",
+            "maintainers": [],
+            "name": "yatmb-0.6.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ya/yatmb/package.nix#L303",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "yatmb-0.6.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "yatmb",
+        "system": "x86_64-linux",
+        "version": "0.6.2",
+        "_attr": "yatmb",
         "_repo": "mio"
     },
     "nur.repos.mio.yoshimb": {
