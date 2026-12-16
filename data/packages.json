@@ -1081720,7 +1081720,7 @@
             "maintainersPosition": {
                 "column": 7,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/vladexa/pkgs/proton-cachyos/package.nix",
-                "line": 95
+                "line": 103
             },
             "name": "proton-cachyos-bin-x86_64-11.0-20261204",
             "nonTeamMaintainers": [
@@ -1081738,7 +1081738,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L87",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L95",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -1081819,7 +1081819,7 @@
             "maintainersPosition": {
                 "column": 7,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/vladexa/pkgs/proton-cachyos/package.nix",
-                "line": 95
+                "line": 103
             },
             "name": "proton-cachyos-bin-arm64-11.0-20261204",
             "nonTeamMaintainers": [
@@ -1081837,7 +1081837,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L87",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L95",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -1081858,6 +1081858,105 @@
         "system": "x86_64-linux",
         "version": "11.0-20261204",
         "_attr": "proton-cachyos-arm64",
+        "_repo": "vladexa"
+    },
+    "nur.repos.vladexa.proton-cachyos-llvm": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/CachyOS/proton-cachyos/releases/tag/cachyos-11.0-20261204-slr",
+            "description": "Compatibility tool for Steam Play based on Wine and additional components.\n\n(This is intended for use in the `programs.steam.extraCompatPackages` option only.)\n",
+            "homepage": "https://github.com/CachyOS/proton-cachyos",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "proton-cachyos-bin-x86_64-llvm",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "proton-cachyos-bin-x86_64-llvm",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "maintainers": [
+                {
+                    "email": "vgrechannik@gmail.com",
+                    "github": "VlaDexa",
+                    "githubId": 52157081,
+                    "name": "Vladislav Grechannik"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/vladexa/pkgs/proton-cachyos/package.nix",
+                "line": 103
+            },
+            "name": "proton-cachyos-bin-x86_64-llvm-11.0-20261204",
+            "nonTeamMaintainers": [
+                {
+                    "email": "vgrechannik@gmail.com",
+                    "github": "VlaDexa",
+                    "githubId": 52157081,
+                    "name": "Vladislav Grechannik"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L95",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "proton-cachyos-bin-x86_64-llvm-11.0-20261204",
+        "outputName": "out",
+        "outputs": {
+            "out": null,
+            "steamcompattool": null
+        },
+        "pname": "proton-cachyos-bin-x86_64-llvm",
+        "system": "x86_64-linux",
+        "version": "11.0-20261204",
+        "_attr": "proton-cachyos-llvm",
         "_repo": "vladexa"
     },
     "nur.repos.vladexa.proton-cachyos-v3": {
@@ -1081918,7 +1082017,7 @@
             "maintainersPosition": {
                 "column": 7,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/vladexa/pkgs/proton-cachyos/package.nix",
-                "line": 95
+                "line": 103
             },
             "name": "proton-cachyos-bin-x86_64_v3-11.0-20261204",
             "nonTeamMaintainers": [
@@ -1081936,7 +1082035,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L87",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L95",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -1081957,6 +1082056,105 @@
         "system": "x86_64-linux",
         "version": "11.0-20261204",
         "_attr": "proton-cachyos-v3",
+        "_repo": "vladexa"
+    },
+    "nur.repos.vladexa.proton-cachyos-v3-llvm": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/CachyOS/proton-cachyos/releases/tag/cachyos-11.0-20261204-slr",
+            "description": "Compatibility tool for Steam Play based on Wine and additional components.\n\n(This is intended for use in the `programs.steam.extraCompatPackages` option only.)\n",
+            "homepage": "https://github.com/CachyOS/proton-cachyos",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "proton-cachyos-bin-x86_64_v3-llvm",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "proton-cachyos-bin-x86_64_v3-llvm",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "maintainers": [
+                {
+                    "email": "vgrechannik@gmail.com",
+                    "github": "VlaDexa",
+                    "githubId": 52157081,
+                    "name": "Vladislav Grechannik"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/vladexa/pkgs/proton-cachyos/package.nix",
+                "line": 103
+            },
+            "name": "proton-cachyos-bin-x86_64_v3-llvm-11.0-20261204",
+            "nonTeamMaintainers": [
+                {
+                    "email": "vgrechannik@gmail.com",
+                    "github": "VlaDexa",
+                    "githubId": 52157081,
+                    "name": "Vladislav Grechannik"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/vladexa/pkgs/proton-cachyos/package.nix#L95",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "proton-cachyos-bin-x86_64_v3-llvm-11.0-20261204",
+        "outputName": "out",
+        "outputs": {
+            "out": null,
+            "steamcompattool": null
+        },
+        "pname": "proton-cachyos-bin-x86_64_v3-llvm",
+        "system": "x86_64-linux",
+        "version": "11.0-20261204",
+        "_attr": "proton-cachyos-v3-llvm",
         "_repo": "vladexa"
     },
     "nur.repos.wamserma.bandit": {
