@@ -48598,7 +48598,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/antigravity/default.nix",
                 "line": 195
             },
-            "name": "antigravity-2.41.1-6030960702128128",
+            "name": "antigravity-2.41.2-6477684595884032",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -48617,14 +48617,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-2.41.1-6030960702128128",
+        "name": "antigravity-2.41.2-6477684595884032",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity",
         "system": "x86_64-linux",
-        "version": "2.41.1-6030960702128128",
+        "version": "2.41.2-6477684595884032",
         "_attr": "antigravity",
         "_repo": "Sittymin"
     },
@@ -286006,7 +286006,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.5.1",
+            "name": "opencode-2.6.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -286024,14 +286024,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.5.1",
+        "name": "opencode-2.6.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.5.1",
+        "version": "2.6.0",
         "_attr": "opencode",
         "_repo": "falconprogrammer"
     },
@@ -286084,7 +286084,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.5.1",
+            "name": "opencode-2.6.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -286102,14 +286102,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.5.1",
+        "name": "opencode-2.6.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.5.1",
+        "version": "2.6.0",
         "_attr": "opencode-sst",
         "_repo": "falconprogrammer"
     },
@@ -510147,6 +510147,218 @@
         "_attr": "chatgpt-pake",
         "_repo": "mio"
     },
+    "nur.repos.mio.cheip-os": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Touchscreen desktop environment and Wayland shell from Cheip OS (Rust + Slint)",
+            "homepage": "https://cheipstudio-cmyk.github.io/cheip-os/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cheip-shell",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cheip-shell",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "cheip-session",
+            "maintainers": [],
+            "name": "cheip-shell-0.6.42",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ch/cheip-shell/package.nix#L312",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cheip-shell-0.6.42",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cheip-shell",
+        "system": "x86_64-linux",
+        "version": "0.6.42",
+        "_attr": "cheip-os",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.cheip-shell": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Touchscreen desktop environment and Wayland shell from Cheip OS (Rust + Slint)",
+            "homepage": "https://cheipstudio-cmyk.github.io/cheip-os/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "cheip-shell",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "cheip-shell",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "cheip-session",
+            "maintainers": [],
+            "name": "cheip-shell-0.6.42",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ch/cheip-shell/package.nix#L312",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cheip-shell-0.6.42",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "cheip-shell",
+        "system": "x86_64-linux",
+        "version": "0.6.42",
+        "_attr": "cheip-shell",
+        "_repo": "mio"
+    },
     "nur.repos.mio.chipotlai-max": {
         "meta": {
             "available": true,
@@ -542923,7 +543135,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L536",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pr/project-grand-tourer-advanced/package.nix#L540",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -596687,7 +596899,7 @@
             },
             "mainProgram": "cua-driver",
             "maintainers": [],
-            "name": "cua-driver-0.76.6",
+            "name": "cua-driver-0.76.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -596714,14 +596926,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cua-driver-0.76.6",
+        "name": "cua-driver-0.76.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cua-driver",
         "system": "x86_64-linux",
-        "version": "0.76.6",
+        "version": "0.76.7",
         "_attr": "cua-driver",
         "_repo": "nosugarcoffee"
     },
