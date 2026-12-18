@@ -28277,7 +28277,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-13.1.39",
+            "name": "ps5upload-13.1.40",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -28302,14 +28302,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-13.1.39",
+        "name": "ps5upload-13.1.40",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "13.1.39",
+        "version": "13.1.40",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
@@ -71355,7 +71355,7 @@
                 "file": "/nix/store/ylp7amg8n56i7r2f183sl0c558wgyir1-source/pkgs/by-name/nu/nu_scripts/package.nix",
                 "line": 41
             },
-            "name": "nu_scripts-0-unstable-2026-12-17",
+            "name": "nu_scripts-0-unstable-2026-12-18",
             "nonTeamMaintainers": [
                 {
                     "email": "kiran@ostrolenk.co.uk",
@@ -71424,14 +71424,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nu_scripts-0-unstable-2026-12-17",
+        "name": "nu_scripts-0-unstable-2026-12-18",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nu_scripts",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-17",
+        "version": "0-unstable-2026-12-18",
         "_attr": "nu_scripts_git",
         "_repo": "abszero"
     },
@@ -206263,7 +206263,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/agent-lsp/package.nix",
                 "line": 45
             },
-            "name": "agent-lsp-0.27.0",
+            "name": "agent-lsp-0.28.0",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -206307,14 +206307,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "agent-lsp-0.27.0",
+        "name": "agent-lsp-0.28.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "agent-lsp",
         "system": "x86_64-linux",
-        "version": "0.27.0",
+        "version": "0.28.0",
         "_attr": "agent-lsp",
         "_repo": "colinsane"
     },
@@ -208494,6 +208494,96 @@
         "_attr": "coderag",
         "_repo": "colinsane"
     },
+    "nur.repos.colinsane.crowdgpt": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Client for training a language model on volunteered computers",
+            "homepage": "https://crowdgpt.net",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "crowdgpt",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "crowdgpt",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "crowdgpt",
+            "maintainers": [
+                {
+                    "email": "colin@uninsane.org",
+                    "github": "uninsane",
+                    "githubId": 106709944,
+                    "matrix": "@colin:uninsane.org",
+                    "name": "Colin Sane"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/crowdgpt/package.nix",
+                "line": 128
+            },
+            "name": "crowdgpt-0-unstable-2026-12-18",
+            "nonTeamMaintainers": [
+                {
+                    "email": "colin@uninsane.org",
+                    "github": "uninsane",
+                    "githubId": 106709944,
+                    "matrix": "@colin:uninsane.org",
+                    "name": "Colin Sane"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/crowdgpt/package.nix#L125",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "crowdgpt-0-unstable-2026-12-18",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "crowdgpt",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-18",
+        "_attr": "crowdgpt",
+        "_repo": "colinsane"
+    },
     "nur.repos.colinsane.crust-firmware-pinephone": {
         "meta": {
             "available": true,
@@ -208797,85 +208887,6 @@
         "system": "x86_64-linux",
         "version": "",
         "_attr": "curlftprs",
-        "_repo": "colinsane"
-    },
-    "nur.repos.colinsane.depthcharge-tools": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Tools to manage the Chrome OS bootloader",
-            "homepage": "https://github.com/alpernebbi/depthcharge-tools",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "depthcharge-tools",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "depthcharge-tools",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "maintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/depthcharge-tools/package.nix",
-                "line": 51
-            },
-            "name": "depthcharge-tools-0.6.2",
-            "nonTeamMaintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/depthcharge-tools/package.nix#L50",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "depthcharge-tools-0.6.2",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "depthcharge-tools",
-        "system": "x86_64-linux",
-        "version": "0.6.2",
-        "_attr": "depthcharge-tools",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.docsets.cargoDocsetHook": {
@@ -209778,89 +209789,6 @@
         "_attr": "eg25-control",
         "_repo": "colinsane"
     },
-    "nur.repos.colinsane.emgucv": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "A cross platform .Net wrapper to the OpenCV image processing library",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "emgucv",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "emgucv",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "maintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/emgucv/package.nix",
-                "line": 121
-            },
-            "name": "emgucv-4.10.0",
-            "nonTeamMaintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "aarch64-darwin"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/emgucv/package.nix#L120",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "emgucv-4.10.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "emgucv",
-        "system": "x86_64-linux",
-        "version": "4.10.0",
-        "_attr": "emgucv",
-        "_repo": "colinsane"
-    },
     "nur.repos.colinsane.envelope": {
         "meta": {
             "available": true,
@@ -209920,9 +209848,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/envelope/package.nix",
-                "line": 85
+                "line": 103
             },
-            "name": "envelope-0.1.0-unstable-2025-05-17",
+            "name": "envelope-0-unstable-2025-10-04",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -209961,19 +209889,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/envelope/package.nix#L82",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/envelope/package.nix#L100",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "envelope-0.1.0-unstable-2025-05-17",
+        "name": "envelope-0-unstable-2025-10-04",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "envelope",
         "system": "x86_64-linux",
-        "version": "0.1.0-unstable-2025-05-17",
+        "version": "0-unstable-2025-10-04",
         "_attr": "envelope",
         "_repo": "colinsane"
     },
@@ -210251,9 +210179,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/feedsearch-crawler/package.nix",
-                "line": 71
+                "line": 64
             },
-            "name": "feedsearch-crawler-0.2.7-unstable-2022-05-28",
+            "name": "feedsearch-crawler-0-unstable-2026-11-19",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -210266,19 +210194,19 @@
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/feedsearch-crawler/package.nix#L69",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/feedsearch-crawler/package.nix#L62",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "feedsearch-crawler-0.2.7-unstable-2022-05-28",
+        "name": "feedsearch-crawler-0-unstable-2026-11-19",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "feedsearch-crawler",
         "system": "x86_64-linux",
-        "version": "0.2.7-unstable-2022-05-28",
+        "version": "0-unstable-2026-11-19",
         "_attr": "feedsearch-crawler",
         "_repo": "colinsane"
     },
@@ -212021,7 +211949,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/geary-gtk4/package.nix",
                 "line": 139
             },
-            "name": "geary-gtk4-46.0-unstable-2026-12-08",
+            "name": "geary-gtk4-46.0-unstable-2026-12-13",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -212065,14 +211993,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "geary-gtk4-46.0-unstable-2026-12-08",
+        "name": "geary-gtk4-46.0-unstable-2026-12-13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "geary-gtk4",
         "system": "x86_64-linux",
-        "version": "46.0-unstable-2026-12-08",
+        "version": "46.0-unstable-2026-12-13",
         "_attr": "geary-gtk4",
         "_repo": "colinsane"
     },
@@ -213105,7 +213033,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/Microck/kagi-cli/releases/tag/v0.24.3",
+            "changelog": "https://github.com/Microck/kagi-cli/releases/tag/v0.25.2",
             "description": "terminal CLI for Kagi that gives you command-line access to search, lenses, assistant, summarization, feeds, and paid API commands",
             "homepage": "https://kagi.micr.dev",
             "identifiers": {
@@ -213163,7 +213091,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/kagi-cli/package.nix",
                 "line": 58
             },
-            "name": "kagi-cli-0.24.3",
+            "name": "kagi-cli-0.25.2",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -213177,10 +213105,6 @@
                 "out"
             ],
             "platforms": [
-                "aarch64-darwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "x86_64-solaris",
                 "aarch64-linux",
                 "armv6l-linux",
                 "armv7l-linux",
@@ -213192,15 +213116,6 @@
                 "riscv64-linux",
                 "s390x-linux",
                 "x86_64-linux",
-                "aarch64-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "powerpc-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "i686-windows",
-                "x86_64-windows",
                 "armv5tel-linux",
                 "armv7a-linux",
                 "m68k-linux",
@@ -213208,27 +213123,21 @@
                 "mips64-linux",
                 "mipsel-linux",
                 "mips64el-linux",
-                "riscv32-linux",
-                "armv6l-netbsd",
-                "mipsel-netbsd",
-                "riscv64-netbsd",
-                "riscv32-none",
-                "x86_64-redox",
-                "wasm32-wasip1"
+                "riscv32-linux"
             ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/kagi-cli/package.nix#L54",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "kagi-cli-0.24.3",
+        "name": "kagi-cli-0.25.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "kagi-cli",
         "system": "x86_64-linux",
-        "version": "0.24.3",
+        "version": "0.25.2",
         "_attr": "kagi-cli",
         "_repo": "colinsane"
     },
@@ -216274,13 +216183,13 @@
                     "target_sw": "*"
                 },
                 "possibleCPEs": [],
-                "purl": "pkg:github/natsukium/mcp-servers-nix@2fa3b879cdd0530c4ef63db171d577d918895461",
+                "purl": "pkg:github/natsukium/mcp-servers-nix@67ffaa1e69ed8b2955f26493715ec8a5f1d5e128",
                 "purlParts": {
-                    "spec": "natsukium/mcp-servers-nix@2fa3b879cdd0530c4ef63db171d577d918895461",
+                    "spec": "natsukium/mcp-servers-nix@67ffaa1e69ed8b2955f26493715ec8a5f1d5e128",
                     "type": "github"
                 },
                 "purls": [
-                    "pkg:github/natsukium/mcp-servers-nix@2fa3b879cdd0530c4ef63db171d577d918895461"
+                    "pkg:github/natsukium/mcp-servers-nix@67ffaa1e69ed8b2955f26493715ec8a5f1d5e128"
                 ],
                 "v1": {
                     "cpeParts": {
@@ -216294,15 +216203,15 @@
                         "target_sw": "*"
                     },
                     "possibleCPEs": [],
-                    "purl": "pkg:github/natsukium/mcp-servers-nix@2fa3b879cdd0530c4ef63db171d577d918895461",
+                    "purl": "pkg:github/natsukium/mcp-servers-nix@67ffaa1e69ed8b2955f26493715ec8a5f1d5e128",
                     "purls": [
-                        "pkg:github/natsukium/mcp-servers-nix@2fa3b879cdd0530c4ef63db171d577d918895461"
+                        "pkg:github/natsukium/mcp-servers-nix@67ffaa1e69ed8b2955f26493715ec8a5f1d5e128"
                     ]
                 }
             },
             "insecure": false,
             "maintainers": [],
-            "name": "mcp-servers-nix-0-unstable-2026-12-10",
+            "name": "mcp-servers-nix-0-unstable-2026-12-16",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -216312,14 +216221,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mcp-servers-nix-0-unstable-2026-12-10",
+        "name": "mcp-servers-nix-0-unstable-2026-12-16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mcp-servers-nix",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-16",
         "_attr": "mcp-servers-nix",
         "_repo": "colinsane"
     },
@@ -216396,7 +216305,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/mcpls/package.nix",
                 "line": 61
             },
-            "name": "mcpls-0.10.0",
+            "name": "mcpls-0.11.0",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -216435,14 +216344,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mcpls-0.10.0",
+        "name": "mcpls-0.11.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mcpls",
         "system": "x86_64-linux",
-        "version": "0.10.0",
+        "version": "0.11.0",
         "_attr": "mcpls",
         "_repo": "colinsane"
     },
@@ -221733,7 +221642,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "model2vec-0.12.1",
+            "name": "model2vec-0.13.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -221769,14 +221678,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "model2vec-0.12.1",
+        "name": "model2vec-0.13.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "model2vec",
         "system": "x86_64-linux",
-        "version": "0.12.1",
+        "version": "0.13.0",
         "_attr": "model2vec",
         "_repo": "colinsane"
     },
@@ -221815,7 +221724,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "model2vec_rs-0.6.0",
+            "name": "model2vec_rs-0.6.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -221851,14 +221760,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "model2vec_rs-0.6.0",
+        "name": "model2vec_rs-0.6.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "model2vec_rs",
         "system": "x86_64-linux",
-        "version": "0.6.0",
+        "version": "0.6.1",
         "_attr": "model2vec_rs",
         "_repo": "colinsane"
     },
@@ -222431,7 +222340,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "nanogpt-data-0-unstable-2026-12-10",
+            "name": "nanogpt-data-0-unstable-2026-12-16",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -222472,14 +222381,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nanogpt-data-0-unstable-2026-12-10",
+        "name": "nanogpt-data-0-unstable-2026-12-16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nanogpt-data",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-10",
+        "version": "0-unstable-2026-12-16",
         "_attr": "nanogpt-data",
         "_repo": "colinsane"
     },
@@ -222533,7 +222442,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/nanogpt-mcp/package.nix",
                 "line": 35
             },
-            "name": "nanogpt-mcp-1.7.0",
+            "name": "nanogpt-mcp-1.8.0",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -222548,11 +222457,7 @@
             ],
             "platforms": [
                 "x86_64-linux",
-                "aarch64-darwin",
                 "aarch64-linux",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
                 "arc-linux",
                 "armv5tel-linux",
                 "armv6l-linux",
@@ -222560,13 +222465,20 @@
                 "armv7l-linux",
                 "i686-linux",
                 "loongarch64-linux",
+                "m68k-linux",
                 "sh4-linux",
+                "microblaze-linux",
                 "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
                 "mips64el-linux",
                 "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
                 "powerpc64le-linux",
                 "riscv32-linux",
                 "riscv64-linux",
+                "s390-linux",
                 "s390x-linux"
             ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/nanogpt-mcp/package.nix#L33",
@@ -222574,14 +222486,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nanogpt-mcp-1.7.0",
+        "name": "nanogpt-mcp-1.8.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nanogpt-mcp",
         "system": "x86_64-linux",
-        "version": "1.7.0",
+        "version": "1.8.0",
         "_attr": "nanogpt-mcp",
         "_repo": "colinsane"
     },
@@ -223331,7 +223243,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/peerswap/package.nix",
                 "line": 54
             },
-            "name": "peerswap-3.99",
+            "name": "peerswap-7.0.2",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -223375,14 +223287,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "peerswap-3.99",
+        "name": "peerswap-7.0.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "peerswap",
         "system": "x86_64-linux",
-        "version": "3.99",
+        "version": "7.0.2",
         "_attr": "peerswap",
         "_repo": "colinsane"
     },
@@ -223815,7 +223727,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-codex-goal/package.nix",
                 "line": 29
             },
-            "name": "pi-codex-goal-0.7.19",
+            "name": "pi-codex-goal-0.7.23",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -223859,14 +223771,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-codex-goal-0.7.19",
+        "name": "pi-codex-goal-0.7.23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-codex-goal",
         "system": "x86_64-linux",
-        "version": "0.7.19",
+        "version": "0.7.23",
         "_attr": "pi-codex-goal",
         "_repo": "colinsane"
     },
@@ -224456,9 +224368,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-md-export/package.nix",
-                "line": 51
+                "line": 52
             },
-            "name": "pi-md-export-0.5.14",
+            "name": "pi-md-export-0.5.16",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -224471,19 +224383,45 @@
             "outputsToInstall": [
                 "out"
             ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-md-export/package.nix#L49",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-md-export-0.5.14",
+        "name": "pi-md-export-0.5.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-md-export",
         "system": "x86_64-linux",
-        "version": "0.5.14",
+        "version": "0.5.16",
         "_attr": "pi-md-export",
         "_repo": "colinsane"
     },
@@ -224545,9 +224483,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-move-session/package.nix",
-                "line": 45
+                "line": 46
             },
-            "name": "pi-move-session-0.5.14",
+            "name": "pi-move-session-0.5.16",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -224560,19 +224498,45 @@
             "outputsToInstall": [
                 "out"
             ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-move-session/package.nix#L43",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-move-session-0.5.14",
+        "name": "pi-move-session-0.5.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-move-session",
         "system": "x86_64-linux",
-        "version": "0.5.14",
+        "version": "0.5.16",
         "_attr": "pi-move-session",
         "_repo": "colinsane"
     },
@@ -225810,7 +225774,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/probe/package.nix",
                 "line": 69
             },
-            "name": "probe-0.6.0-rc347",
+            "name": "probe-0.6.0-rc348",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -225849,14 +225813,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "probe-0.6.0-rc347",
+        "name": "probe-0.6.0-rc348",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "probe",
         "system": "x86_64-linux",
-        "version": "0.6.0-rc347",
+        "version": "0.6.0-rc348",
         "_attr": "probe",
         "_repo": "colinsane"
     },
@@ -229854,7 +229818,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/semble/package.nix",
                 "line": 87
             },
-            "name": "semble-0.9.0",
+            "name": "semble-0.9.2",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -229898,14 +229862,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "semble-0.9.0",
+        "name": "semble-0.9.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "semble",
         "system": "x86_64-linux",
-        "version": "0.9.0",
+        "version": "0.9.2",
         "_attr": "semble",
         "_repo": "colinsane"
     },
@@ -248193,90 +248157,6 @@
         "_attr": "update-source-version",
         "_repo": "colinsane"
     },
-    "nur.repos.colinsane.uvtools": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "MSLA/DLP, file analysis, calibration, repair, conversion and manipulation",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "uvtools",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "uvtools",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "mainProgram": "UVtoolsCmd",
-            "maintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/uvtools/package.nix",
-                "line": 42
-            },
-            "name": "UVtools-7.1.2",
-            "nonTeamMaintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "aarch64-darwin"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/uvtools/package.nix#L41",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "UVtools-7.1.2",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "UVtools",
-        "system": "x86_64-linux",
-        "version": "7.1.2",
-        "_attr": "uvtools",
-        "_repo": "colinsane"
-    },
     "nur.repos.colinsane.vanilla-mobile-nixos": {
         "meta": {
             "available": true,
@@ -248294,13 +248174,13 @@
                     "target_sw": "*"
                 },
                 "possibleCPEs": [],
-                "purl": "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@ef8d603afa8f67753ae9ec34028f8a806d696d00",
+                "purl": "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@39b6dbc2d39a1efccb04309c0950d60ae855bee2",
                 "purlParts": {
-                    "spec": "vanilla-mobile-nixos/vanilla-mobile-nixos@ef8d603afa8f67753ae9ec34028f8a806d696d00",
+                    "spec": "vanilla-mobile-nixos/vanilla-mobile-nixos@39b6dbc2d39a1efccb04309c0950d60ae855bee2",
                     "type": "github"
                 },
                 "purls": [
-                    "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@ef8d603afa8f67753ae9ec34028f8a806d696d00"
+                    "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@39b6dbc2d39a1efccb04309c0950d60ae855bee2"
                 ],
                 "v1": {
                     "cpeParts": {
@@ -248314,15 +248194,15 @@
                         "target_sw": "*"
                     },
                     "possibleCPEs": [],
-                    "purl": "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@ef8d603afa8f67753ae9ec34028f8a806d696d00",
+                    "purl": "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@39b6dbc2d39a1efccb04309c0950d60ae855bee2",
                     "purls": [
-                        "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@ef8d603afa8f67753ae9ec34028f8a806d696d00"
+                        "pkg:github/vanilla-mobile-nixos/vanilla-mobile-nixos@39b6dbc2d39a1efccb04309c0950d60ae855bee2"
                     ]
                 }
             },
             "insecure": false,
             "maintainers": [],
-            "name": "vanilla-mobile-nixos-0-unstable-2026-12-08",
+            "name": "vanilla-mobile-nixos-0-unstable-2026-12-14",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -248332,14 +248212,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vanilla-mobile-nixos-0-unstable-2026-12-08",
+        "name": "vanilla-mobile-nixos-0-unstable-2026-12-14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vanilla-mobile-nixos",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-08",
+        "version": "0-unstable-2026-12-14",
         "_attr": "vanilla-mobile-nixos",
         "_repo": "colinsane"
     },
@@ -248377,25 +248257,72 @@
                 }
             },
             "insecure": false,
-            "maintainers": [],
-            "name": "vicinity-0.4.6",
-            "nonTeamMaintainers": [],
+            "maintainers": [
+                {
+                    "email": "colin@uninsane.org",
+                    "github": "uninsane",
+                    "githubId": 106709944,
+                    "matrix": "@colin:uninsane.org",
+                    "name": "Colin Sane"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/vicinity/package.nix",
+                "line": 49
+            },
+            "name": "vicinity-0.5.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "colin@uninsane.org",
+                    "github": "uninsane",
+                    "githubId": 106709944,
+                    "matrix": "@colin:uninsane.org",
+                    "name": "Colin Sane"
+                }
+            ],
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/vicinity/package.nix#L10",
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/vicinity/package.nix#L11",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "vicinity-0.4.6",
+        "name": "vicinity-0.5.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vicinity",
         "system": "x86_64-linux",
-        "version": "0.4.6",
+        "version": "0.5.0",
         "_attr": "vicinity",
         "_repo": "colinsane"
     },
@@ -248678,9 +248605,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/wvkbd-mk/package.nix",
-                "line": 60
+                "line": 62
             },
-            "name": "wvkbd-mk-unstable-2024-01-01",
+            "name": "wvkbd-mk-0-unstable-2025-02-23",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -248719,19 +248646,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/wvkbd-mk/package.nix#L51",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/wvkbd-mk/package.nix#L53",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "wvkbd-mk-unstable-2024-01-01",
+        "name": "wvkbd-mk-0-unstable-2025-02-23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "wvkbd-mk-unstable",
+        "pname": "wvkbd-mk",
         "system": "x86_64-linux",
-        "version": "2024-01-01",
+        "version": "0-unstable-2025-02-23",
         "_attr": "wvkbd-mk",
         "_repo": "colinsane"
     },
@@ -516354,7 +516281,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L319",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L320",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -516664,7 +516591,7 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ha/hanga/package.nix#L88",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ha/hanga/package.nix#L93",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
