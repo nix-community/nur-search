@@ -376238,150 +376238,6 @@
         "_attr": "snapmaker-orca",
         "_repo": "jkorinth"
     },
-    "nur.repos.jleightcap.cpuid2cpuflags": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/projg2/cpuid2cpuflags/releases/tag/v12",
-            "description": "CPU_FLAGS_* generator",
-            "homepage": "https://github.com/projg2/cpuid2cpuflags",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "BSD 2-clause \"Simplified\" License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "bsd2",
-                "spdxId": "BSD-2-Clause",
-                "url": "https://spdx.org/licenses/BSD-2-Clause.html"
-            },
-            "longDescription": "Obtains the identification and capabilities of the currently used CPU,\nand print the matching set of CPU_FLAGS_* flags for Gentoo.\n",
-            "maintainers": [],
-            "name": "cpuid2cpuflags-v12",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jleightcap/pkgs/cpuid2cpuflags/default.nix#L16",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "cpuid2cpuflags-v12",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "cpuid2cpuflags-v12",
-        "system": "x86_64-linux",
-        "version": "",
-        "_attr": "cpuid2cpuflags",
-        "_repo": "jleightcap"
-    },
-    "nur.repos.jleightcap.romcc": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Compile a C source file generating a binary that does not implicitly use RAM",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": true,
-                "free": true,
-                "fullName": "GNU General Public License v2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl2",
-                "spdxId": "GPL-2.0",
-                "url": "https://spdx.org/licenses/GPL-2.0.html"
-            },
-            "longDescription": "A C compiler which produces binaries which do not rely on RAM, but instead\nonly use CPU registers.\n\nIt is prominently used in the coreboot project to compile C code which\nneeds to run before the firmware has initialized the RAM, but can be\nused for other purposes, too.\n",
-            "maintainers": [],
-            "name": "romcc-4.11",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jleightcap/pkgs/romcc/default.nix#L23",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "romcc-4.11",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "romcc",
-        "system": "x86_64-linux",
-        "version": "4.11",
-        "_attr": "romcc",
-        "_repo": "jleightcap"
-    },
     "nur.repos.jo1gi.AAXtoMP3": {
         "meta": {
             "available": true,
@@ -383550,9 +383406,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kira-bruneau/pkgs/by-name/li/lichii/package.nix",
-                "line": 200
+                "line": 219
             },
-            "name": "lichii-457",
+            "name": "lichii-715",
             "nonTeamMaintainers": [
                 {
                     "email": "kira.bruneau@pm.me",
@@ -383568,19 +383424,19 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kira-bruneau/pkgs/by-name/li/lichii/package.nix#L197",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kira-bruneau/pkgs/by-name/li/lichii/package.nix#L216",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "lichii-457",
+        "name": "lichii-715",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lichii",
         "system": "x86_64-linux",
-        "version": "457",
+        "version": "715",
         "_attr": "lichii",
         "_repo": "kira-bruneau"
     },
@@ -409083,8 +408939,8 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/FreeFem/FreeFem-sources/blob/a4294467dda86eba357edbd76276962f0c4fe3ef/CHANGELOG.md",
-            "description": "A high level multiphysics finite element software",
+            "changelog": "https://github.com/FreeFem/FreeFem-sources/blob/v4.17/CHANGELOG.md",
+            "description": "High level multiphysics finite element software",
             "homepage": "https://freefem.org",
             "identifiers": {
                 "cpeParts": {
@@ -409128,7 +408984,7 @@
             },
             "longDescription": "FreeFEM is a popular 2D and 3D partial differential equations (PDE)\nsolver used by thousands of researchers across the world.\n\nIt allows you to easily implement your own physics modules using the\nprovided FreeFEM language. FreeFEM offers a large list of finite\nelements, like the Lagrange, Taylor-Hood, etc., usable in the\ncontinuous and discontinuous Galerkin method framework.\n",
             "maintainers": [],
-            "name": "freefem-unstable-2023-02-27",
+            "name": "freefem-4.17",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -409159,7 +409015,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/freefem/default.nix#L163",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/freefem/default.nix#L215",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -409169,14 +409025,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "freefem-unstable-2023-02-27",
+        "name": "freefem-4.17",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "freefem-unstable",
+        "pname": "freefem",
         "system": "x86_64-linux",
-        "version": "2023-02-27",
+        "version": "4.17",
         "_attr": "freefem",
         "_repo": "lucasfa"
     },
@@ -409259,7 +409115,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/libslimbook/default.nix#L86",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/libslimbook/default.nix#L91",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -409292,7 +409148,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "python-slimbook",
+                    "product": "slimbook",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -409306,7 +409162,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "python-slimbook",
+                        "product": "slimbook",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -409361,7 +409217,7 @@
                 "url": "https://spdx.org/licenses/LGPL-3.0-or-later.html"
             },
             "maintainers": [],
-            "name": "python3.14-python-slimbook-1.27.0",
+            "name": "python3.14-slimbook-1.27.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -409410,16 +409266,330 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-python-slimbook-1.27.0",
+        "name": "python3.14-slimbook-1.27.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "python3.14-python-slimbook",
+        "pname": "python3.14-slimbook",
         "system": "x86_64-linux",
         "version": "1.27.0",
         "_attr": "python-slimbook",
+        "_repo": "lucasfa"
+    },
+    "nur.repos.lucasfa.qc71_slimbook_laptop": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Linux driver for QC71 laptop, with Slimbook patches",
+            "homepage": "https://github.com/Slimbook-Team/qc71_laptop/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "qc71_slimbook_laptop",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "qc71_slimbook_laptop",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "maintainers": [
+                {
+                    "github": "LucasFA",
+                    "githubId": 23667494,
+                    "matrix": "@lucasfa:matrix.org",
+                    "name": "Lucas Fehlau Arbulu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lucasfa/pkgs/linux-packages/qc71_slimbook_laptop.nix",
+                "line": 43
+            },
+            "name": "qc71_slimbook_laptop-1.3.3",
+            "nonTeamMaintainers": [
+                {
+                    "github": "LucasFA",
+                    "githubId": 23667494,
+                    "matrix": "@lucasfa:matrix.org",
+                    "name": "Lucas Fehlau Arbulu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/linux-packages/qc71_slimbook_laptop.nix#L40",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "qc71_slimbook_laptop-1.3.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "qc71_slimbook_laptop",
+        "system": "x86_64-linux",
+        "version": "1.3.3",
+        "_attr": "qc71_slimbook_laptop",
+        "_repo": "lucasfa"
+    },
+    "nur.repos.lucasfa.slimbook-controlpanel": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Slimbook control panel: sensors dashboard, power profiles and TDP",
+            "homepage": "https://github.com/Slimbook-Team/slimbook-controlpanel",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "slimbook-controlpanel",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "slimbook-controlpanel",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Needs the root helper registered on the system bus. On NixOS:\nservices.dbus.packages = [ pkgs.slimbook-controlpanel ];\nPower profiles go through power-profiles-daemon.\n",
+            "mainProgram": "slimbook-controlpanel",
+            "maintainers": [],
+            "name": "slimbook-controlpanel-0-unstable-2026-12-18",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/slimbook-controlpanel/default.nix#L55",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "slimbook-controlpanel-0-unstable-2026-12-18",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "slimbook-controlpanel",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-18",
+        "_attr": "slimbook-controlpanel",
+        "_repo": "lucasfa"
+    },
+    "nur.repos.lucasfa.slimbook-service": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Slimbook daemon for hotkey/touchpad events and notifications, plus its tray indicator",
+            "homepage": "https://github.com/Slimbook-Team/slimbook_service",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "slimbook-service",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "slimbook-service",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "slimbookindicator",
+            "maintainers": [],
+            "name": "slimbook-service-1.0.16-unstable-2026-12-10",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lucasfa/pkgs/slimbook-service/default.nix#L127",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "slimbook-service-1.0.16-unstable-2026-12-10",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "slimbook-service",
+        "system": "x86_64-linux",
+        "version": "1.0.16-unstable-2026-12-10",
+        "_attr": "slimbook-service",
         "_repo": "lucasfa"
     },
     "nur.repos.lucassabreu.clockify-cli": {
@@ -1015977,7 +1016147,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.11.4",
+            "changelog": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
             "description": "Download manager with browser integration",
             "homepage": "https://abdownloadmanager.com",
             "identifiers": {
@@ -1016022,7 +1016192,7 @@
             },
             "mainProgram": "ABDownloadManager",
             "maintainers": [],
-            "name": "ab-download-manager-1.11.4",
+            "name": "ab-download-manager-1.12.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1016031,7 +1016201,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/so1ve/pkgs/ab-download-manager/default.nix#L137",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/so1ve/pkgs/ab-download-manager/default.nix#L141",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1016047,14 +1016217,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ab-download-manager-1.11.4",
+        "name": "ab-download-manager-1.12.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ab-download-manager",
         "system": "x86_64-linux",
-        "version": "1.11.4",
+        "version": "1.12.0",
         "_attr": "ab-download-manager",
         "_repo": "so1ve"
     },
@@ -1016263,6 +1016433,90 @@
         "_attr": "alger-music-player",
         "_repo": "so1ve"
     },
+    "nur.repos.so1ve.antigravity-app": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "changelog": "https://antigravity.google/changelog",
+            "description": "Desktop environment for managing multiple autonomous agents across independent projects",
+            "downloadPage": "https://antigravity.google/download",
+            "homepage": "https://antigravity.google",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "antigravity-app",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "antigravity-app",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "antigravity",
+            "maintainers": [],
+            "name": "antigravity-app-2.42.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/so1ve/pkgs/antigravity-app/default.nix#L128",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "antigravity-app-2.42.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "antigravity-app",
+        "system": "x86_64-linux",
+        "version": "2.42.0",
+        "_attr": "antigravity-app",
+        "_repo": "so1ve"
+    },
     "nur.repos.so1ve.antigravity-cli": {
         "meta": {
             "available": false,
@@ -1016344,90 +1016598,6 @@
         "system": "x86_64-linux",
         "version": "1.6.1",
         "_attr": "antigravity-cli",
-        "_repo": "so1ve"
-    },
-    "nur.repos.so1ve.antigravity-hub": {
-        "meta": {
-            "available": false,
-            "broken": false,
-            "changelog": "https://antigravity.google/changelog",
-            "description": "Desktop environment for managing multiple autonomous agents across independent projects",
-            "downloadPage": "https://antigravity.google/download",
-            "homepage": "https://antigravity.google",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "antigravity-hub",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "antigravity-hub",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": false,
-                "fullName": "Unfree",
-                "licenseType": "simple",
-                "redistributable": false,
-                "shortName": "unfree"
-            },
-            "mainProgram": "antigravity",
-            "maintainers": [],
-            "name": "antigravity-hub-2.41.3",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/so1ve/pkgs/antigravity-hub/default.nix#L128",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
-            "unfree": true,
-            "unsupported": false
-        },
-        "name": "antigravity-hub-2.41.3",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "antigravity-hub",
-        "system": "x86_64-linux",
-        "version": "2.41.3",
-        "_attr": "antigravity-hub",
         "_repo": "so1ve"
     },
     "nur.repos.so1ve.antigravity-ide": {
@@ -1017210,7 +1017380,7 @@
             },
             "mainProgram": "dsh",
             "maintainers": [],
-            "name": "deepseek-harness-0.2.2-rc.5",
+            "name": "deepseek-harness-0.3.0-rc.4",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1017229,14 +1017399,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "deepseek-harness-0.2.2-rc.5",
+        "name": "deepseek-harness-0.3.0-rc.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "deepseek-harness",
         "system": "x86_64-linux",
-        "version": "0.2.2-rc.5",
+        "version": "0.3.0-rc.4",
         "_attr": "deepseek-harness",
         "_repo": "so1ve"
     },
@@ -1018312,7 +1018482,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6651",
+            "changelog": "https://github.com/yetone/magpie-releases/releases/tag/v0.1.6689",
             "description": "One local gateway for the model every coding agent uses",
             "homepage": "https://usemagpie.ai",
             "identifiers": {
@@ -1018357,7 +1018527,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.6651",
+            "name": "magpie-0.1.6689",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1018376,14 +1018546,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.6651",
+        "name": "magpie-0.1.6689",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.6651",
+        "version": "0.1.6689",
         "_attr": "magpie",
         "_repo": "so1ve"
     },
@@ -1020246,7 +1020416,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/BIT-Admin/Yanhekt-AutoSlides/releases/tag/v5.2.3",
+            "changelog": "https://github.com/BIT-Admin/Yanhekt-AutoSlides/releases/tag/v5.3.0",
             "description": "\u5317\u4eac\u7406\u5de5\u5927\u5b66\u5ef6\u6cb3\u8bfe\u5802\u7b2c\u4e09\u65b9\u5ba2\u6237\u7aef",
             "homepage": "https://github.com/BIT-Admin/Yanhekt-AutoSlides",
             "identifiers": {
@@ -1020291,7 +1020461,7 @@
             },
             "mainProgram": "autoslides",
             "maintainers": [],
-            "name": "yanhekt-autoslides-5.2.3",
+            "name": "yanhekt-autoslides-5.3.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1020310,14 +1020480,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "yanhekt-autoslides-5.2.3",
+        "name": "yanhekt-autoslides-5.3.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "yanhekt-autoslides",
         "system": "x86_64-linux",
-        "version": "5.2.3",
+        "version": "5.3.0",
         "_attr": "yanhekt-autoslides",
         "_repo": "so1ve"
     },
