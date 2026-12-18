@@ -515217,7 +515217,7 @@
                     "shortName": "unfreeRedistributableFirmware"
                 }
             ],
-            "longDescription": "A PySide6 launcher and a GT6-tuned RPCS3 built from source. The Nix build\ninstalls Sony PS3 firmware 4.93, bundles the official and\nAlexHaust patch databases, and ships the EU (BCES01893) 1.02\u21921.22 update\npackages. When gameFiles is set (gt6bces01893 by default) it also installs\nthat update chain into a seed RPCS3 data tree for x86_64-linux and\nheadlessly precompiles PPU/SPU LLVM caches for x86-64-v3 (Null renderer,\nno GPU). GPU shader caches still build at runtime.\nFirst launch copies the seed into the user data directory. Recompilation\nUI is hidden at runtime. It includes no game disc image or keys of its\nown: point the launcher at your own dump/ISO.\n",
+            "longDescription": "A PySide6 launcher and a GT6-tuned RPCS3 built from source. The Nix build\ninstalls Sony PS3 firmware 4.93, bundles the official and\nAlexHaust patch databases, and ships the EU (BCES01893) 1.02\u21921.22 update\npackages. When gameFiles is set (gt6bces01893 by default) it also installs\nthat update chain into a seed RPCS3 data tree for x86_64-linux and\nheadlessly precompiles PPU/SPU LLVM caches for x86-64-v3 (Null renderer,\nno GPU). GPU shader caches still build at runtime.\nThe launcher reads the prepared tree through a rootless overlay. Linux\nuser namespaces and writable overlayfs support are required. Recompilation\ncontrols are hidden and Play uses the configured gameFiles input.\n",
             "mainProgram": "gt6-launcher",
             "maintainers": [],
             "name": "gran-turismo-6-pc-1.2",
@@ -515228,7 +515228,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gr/gran-turismo-6-pc/package.nix#L436",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gr/gran-turismo-6-pc/package.nix#L473",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
