@@ -576344,6 +576344,104 @@
         "_attr": "cnb-cli",
         "_repo": "mzwing"
     },
+    "nur.repos.mzwing.cnb-cli-rust": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/lbyxiaolizi/cnb-cli/releases/tag/v0.1.0",
+            "description": "A gh-style command line interface for CNB (cnb.cool)",
+            "homepage": "https://github.com/lbyxiaolizi/cnb-cli",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "cnb",
+            "maintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 9,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/cnb-cli-rust/default.nix",
+                "line": 65
+            },
+            "name": "cnb-cli-rust-0.1.0",
+            "nonTeamMaintainers": [
+                {
+                    "name": "mzwing"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mzwing/pkgs/cnb-cli-rust/default.nix#L60",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "cnb-cli-rust-0.1.0",
+        "outputName": "out",
+        "outputs": {
+            "lib": null,
+            "out": null
+        },
+        "pname": "cnb-cli-rust",
+        "system": "x86_64-linux",
+        "version": "0.1.0",
+        "_attr": "cnb-cli-rust",
+        "_repo": "mzwing"
+    },
     "nur.repos.mzwing.codegraph": {
         "meta": {
             "available": true,
@@ -578613,7 +578711,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/tag/v0.6.2",
+            "changelog": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/tag/v0.7.0",
             "description": "Local daemon and browser extensions that let an agent or script work in Chrome or Firefox",
             "homepage": "https://oh-my-webbridge.github.io",
             "identifiers": {
@@ -578667,7 +578765,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/oh-my-webbridge/default.nix",
                 "line": 57
             },
-            "name": "oh-my-webbridge-0.6.2",
+            "name": "oh-my-webbridge-0.7.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -578686,14 +578784,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oh-my-webbridge-0.6.2",
+        "name": "oh-my-webbridge-0.7.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oh-my-webbridge",
         "system": "x86_64-linux",
-        "version": "0.6.2",
+        "version": "0.7.0",
         "_attr": "oh-my-webbridge",
         "_repo": "mzwing"
     },
@@ -579028,7 +579126,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.3",
+            "changelog": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.4",
             "description": "Universal proxy platform",
             "homepage": "https://sing-box.sagernet.org",
             "identifiers": {
@@ -579082,7 +579180,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/sing-box-rc/package.nix",
                 "line": 104
             },
-            "name": "sing-box-alpha-1.15.0-beta.3",
+            "name": "sing-box-alpha-1.15.0-beta.4",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -579101,14 +579199,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-alpha-1.15.0-beta.3",
+        "name": "sing-box-alpha-1.15.0-beta.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-alpha",
         "system": "x86_64-linux",
-        "version": "1.15.0-beta.3",
+        "version": "1.15.0-beta.4",
         "_attr": "sing-box-alpha",
         "_repo": "mzwing"
     },
@@ -579116,7 +579214,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.3",
+            "changelog": "https://github.com/SagerNet/sing-box/releases/tag/v1.15.0-beta.4",
             "description": "Universal proxy platform",
             "homepage": "https://sing-box.sagernet.org",
             "identifiers": {
@@ -579170,7 +579268,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/sing-box-rc/package.nix",
                 "line": 104
             },
-            "name": "sing-box-beta-1.15.0-beta.3",
+            "name": "sing-box-beta-1.15.0-beta.4",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -579189,14 +579287,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-beta-1.15.0-beta.3",
+        "name": "sing-box-beta-1.15.0-beta.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-beta",
         "system": "x86_64-linux",
-        "version": "1.15.0-beta.3",
+        "version": "1.15.0-beta.4",
         "_attr": "sing-box-beta",
         "_repo": "mzwing"
     },
@@ -579293,7 +579391,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1265-7138cbe",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1266-da36a8e",
             "description": "Diffusion model inference in pure C/C++",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -579347,7 +579445,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-1265-7138cbe",
+            "name": "stable-diffusion-cpp-1266-da36a8e",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -579366,7 +579464,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-1265-7138cbe",
+        "name": "stable-diffusion-cpp-1266-da36a8e",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -579374,7 +579472,7 @@
         },
         "pname": "stable-diffusion-cpp",
         "system": "x86_64-linux",
-        "version": "1265-7138cbe",
+        "version": "1266-da36a8e",
         "_attr": "stable-diffusion-cpp",
         "_repo": "mzwing"
     },
@@ -579383,7 +579481,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1265-7138cbe",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1266-da36a8e",
             "description": "Diffusion model inference in pure C/C++ (BLAS)",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -579437,7 +579535,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-blas-1265-7138cbe",
+            "name": "stable-diffusion-cpp-blas-1266-da36a8e",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -579456,7 +579554,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-blas-1265-7138cbe",
+        "name": "stable-diffusion-cpp-blas-1266-da36a8e",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -579464,7 +579562,7 @@
         },
         "pname": "stable-diffusion-cpp-blas",
         "system": "x86_64-linux",
-        "version": "1265-7138cbe",
+        "version": "1266-da36a8e",
         "_attr": "stable-diffusion-cpp-blas",
         "_repo": "mzwing"
     },
@@ -579473,7 +579571,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1265-7138cbe",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1266-da36a8e",
             "description": "Diffusion model inference in pure C/C++ (Vulkan)",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -579527,7 +579625,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-vulkan-1265-7138cbe",
+            "name": "stable-diffusion-cpp-vulkan-1266-da36a8e",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -579546,7 +579644,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-vulkan-1265-7138cbe",
+        "name": "stable-diffusion-cpp-vulkan-1266-da36a8e",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -579554,7 +579652,7 @@
         },
         "pname": "stable-diffusion-cpp-vulkan",
         "system": "x86_64-linux",
-        "version": "1265-7138cbe",
+        "version": "1266-da36a8e",
         "_attr": "stable-diffusion-cpp-vulkan",
         "_repo": "mzwing"
     },
