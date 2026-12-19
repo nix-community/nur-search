@@ -17930,7 +17930,7 @@
             },
             "mainProgram": "cstarc",
             "maintainers": [],
-            "name": "cstar-toolchain-0.6.0",
+            "name": "cstar-toolchain-0.6.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -17954,14 +17954,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "cstar-toolchain-0.6.0",
+        "name": "cstar-toolchain-0.6.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cstar-toolchain",
         "system": "x86_64-linux",
-        "version": "0.6.0",
+        "version": "0.6.1",
         "_attr": "cstar-toolchain",
         "_repo": "DzmingLi"
     },
@@ -255919,91 +255919,6 @@
         "_attr": "stable",
         "_repo": "dartotsu"
     },
-    "nur.repos.davinci42.ardia": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/ardia-browser/ardia/releases/tag/v0.2.51",
-            "description": "Chromium-based browser with Arc's sidebar, Dia's polish, and built-in uBlock Origin",
-            "homepage": "https://ardia.dev",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "ardia",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "ardia",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU General Public License v3.0 only",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl3Only",
-                "spdxId": "GPL-3.0-only",
-                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
-            },
-            "mainProgram": "ardia",
-            "maintainers": [],
-            "name": "ardia-0.2.51",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "aarch64-darwin",
-                "x86_64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/ardia/default.nix#L266",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "sourceProvenance": [
-                {
-                    "isSource": false,
-                    "shortName": "binaryNativeCode"
-                }
-            ],
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "ardia-0.2.51",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "ardia",
-        "system": "x86_64-linux",
-        "version": "0.2.51",
-        "_attr": "ardia",
-        "_repo": "davinci42"
-    },
     "nur.repos.davinci42.ardia-cli": {
         "meta": {
             "available": true,
@@ -256432,7 +256347,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/magpie/default.nix#L47",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/magpie/default.nix#L51",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -304449,7 +304364,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/beeper-nightly/default.nix",
                 "line": 26
             },
-            "name": "beeper-nightly-4.3.449",
+            "name": "beeper-nightly-4.3.453",
             "nonTeamMaintainers": [
                 {
                     "email": "me@joshuadcampbell.com",
@@ -304508,14 +304423,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "beeper-nightly-4.3.449",
+        "name": "beeper-nightly-4.3.453",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "beeper-nightly",
         "system": "x86_64-linux",
-        "version": "4.3.449",
+        "version": "4.3.453",
         "_attr": "beeper-nightly",
         "_repo": "forkprince"
     },
@@ -305794,7 +305709,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/cordial/default.nix",
                 "line": 90
             },
-            "name": "cordial-0.35.1",
+            "name": "cordial-0.35.4",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -305842,14 +305757,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cordial-0.35.1",
+        "name": "cordial-0.35.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cordial",
         "system": "x86_64-linux",
-        "version": "0.35.1",
+        "version": "0.35.4",
         "_attr": "cordial",
         "_repo": "forkprince"
     },
@@ -306494,7 +306409,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/discord/metadata.nix",
                 "line": 72
             },
-            "name": "discord-1.0.175",
+            "name": "discord-1.0.176",
             "nonTeamMaintainers": [
                 {
                     "email": "artturin@artturin.com",
@@ -306559,14 +306474,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "discord-1.0.175",
+        "name": "discord-1.0.176",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "discord",
         "system": "x86_64-linux",
-        "version": "1.0.175",
+        "version": "1.0.176",
         "_attr": "discord",
         "_repo": "forkprince"
     },
@@ -306667,7 +306582,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/discord/metadata.nix",
                 "line": 72
             },
-            "name": "discord-canary-1.0.2594",
+            "name": "discord-canary-1.0.2596",
             "nonTeamMaintainers": [
                 {
                     "email": "artturin@artturin.com",
@@ -306732,14 +306647,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "discord-canary-1.0.2594",
+        "name": "discord-canary-1.0.2596",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "discord-canary",
         "system": "x86_64-linux",
-        "version": "1.0.2594",
+        "version": "1.0.2596",
         "_attr": "discord-canary",
         "_repo": "forkprince"
     },
@@ -307465,7 +307380,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/elixiroffice/default.nix",
                 "line": 16
             },
-            "name": "elixiroffice-0.9.8",
+            "name": "elixiroffice-0.9.9",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -307491,14 +307406,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "elixiroffice-0.9.8",
+        "name": "elixiroffice-0.9.9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "elixiroffice",
         "system": "x86_64-linux",
-        "version": "0.9.8",
+        "version": "0.9.9",
         "_attr": "elixiroffice",
         "_repo": "forkprince"
     },
@@ -308405,7 +308320,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/fluxer-stable-bin/default.nix",
                 "line": 21
             },
-            "name": "fluxer-stable-bin-2026.1213.22759",
+            "name": "fluxer-stable-bin-2026.1219.40327",
             "nonTeamMaintainers": [
                 {
                     "github": "WoutFontaine",
@@ -308459,14 +308374,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "fluxer-stable-bin-2026.1213.22759",
+        "name": "fluxer-stable-bin-2026.1219.40327",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "fluxer-stable-bin",
         "system": "x86_64-linux",
-        "version": "2026.1213.22759",
+        "version": "2026.1219.40327",
         "_attr": "fluxer-stable-bin",
         "_repo": "forkprince"
     },
@@ -308619,7 +308534,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/folio-studio/default.nix",
                 "line": 17
             },
-            "name": "folio-studio-0.1.25",
+            "name": "folio-studio-0.1.26",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -308668,14 +308583,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "folio-studio-0.1.25",
+        "name": "folio-studio-0.1.26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "folio-studio",
         "system": "x86_64-linux",
-        "version": "0.1.25",
+        "version": "0.1.26",
         "_attr": "folio-studio",
         "_repo": "forkprince"
     },
@@ -309567,7 +309482,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/gitcraft/default.nix",
                 "line": 16
             },
-            "name": "gitcraft-0.1.77",
+            "name": "gitcraft-0.1.78",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -309616,14 +309531,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gitcraft-0.1.77",
+        "name": "gitcraft-0.1.78",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gitcraft",
         "system": "x86_64-linux",
-        "version": "0.1.77",
+        "version": "0.1.78",
         "_attr": "gitcraft",
         "_repo": "forkprince"
     },
@@ -310229,7 +310144,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/hex/default.nix",
                 "line": 40
             },
-            "name": "hex-3.9.0",
+            "name": "hex-3.9.1",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -310278,14 +310193,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hex-3.9.0",
+        "name": "hex-3.9.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hex",
         "system": "x86_64-linux",
-        "version": "3.9.0",
+        "version": "3.9.1",
         "_attr": "hex",
         "_repo": "forkprince"
     },
@@ -311485,7 +311400,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/light-studio/default.nix",
                 "line": 17
             },
-            "name": "light-studio-0.1.49",
+            "name": "light-studio-0.1.50",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -311534,14 +311449,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "light-studio-0.1.49",
+        "name": "light-studio-0.1.50",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "light-studio",
         "system": "x86_64-linux",
-        "version": "0.1.49",
+        "version": "0.1.50",
         "_attr": "light-studio",
         "_repo": "forkprince"
     },
@@ -312228,7 +312143,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/mcpelauncher-swift/default.nix",
                 "line": 20
             },
-            "name": "mcpelauncher-swift-0.2.0",
+            "name": "mcpelauncher-swift-0.3.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -312253,14 +312168,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mcpelauncher-swift-0.2.0",
+        "name": "mcpelauncher-swift-0.3.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mcpelauncher-swift",
         "system": "x86_64-linux",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "_attr": "mcpelauncher-swift",
         "_repo": "forkprince"
     },
@@ -312663,7 +312578,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/motrix/default.nix",
                 "line": 17
             },
-            "name": "motrix-2.6.1",
+            "name": "motrix-2.7.1",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -312712,14 +312627,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "motrix-2.6.1",
+        "name": "motrix-2.7.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "motrix",
         "system": "x86_64-linux",
-        "version": "2.6.1",
+        "version": "2.7.1",
         "_attr": "motrix",
         "_repo": "forkprince"
     },
@@ -312972,7 +312887,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/nexus-launcher/default.nix",
                 "line": 37
             },
-            "name": "nexus-launcher-0.6.2",
+            "name": "nexus-launcher-0.6.3",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -312997,14 +312912,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nexus-launcher-0.6.2",
+        "name": "nexus-launcher-0.6.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nexus-launcher",
         "system": "x86_64-linux",
-        "version": "0.6.2",
+        "version": "0.6.3",
         "_attr": "nexus-launcher",
         "_repo": "forkprince"
     },
@@ -313067,7 +312982,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/nightcap/default.nix",
                 "line": 132
             },
-            "name": "nightcap-0.6.1",
+            "name": "nightcap-0.7.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -313092,14 +313007,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nightcap-0.6.1",
+        "name": "nightcap-0.7.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nightcap",
         "system": "x86_64-linux",
-        "version": "0.6.1",
+        "version": "0.7.0",
         "_attr": "nightcap",
         "_repo": "forkprince"
     },
@@ -313162,7 +313077,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/nightcap-mac/default.nix",
                 "line": 120
             },
-            "name": "nightcap-mac-0.2.4",
+            "name": "nightcap-mac-0.2.5",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -313187,14 +313102,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nightcap-mac-0.2.4",
+        "name": "nightcap-mac-0.2.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nightcap-mac",
         "system": "x86_64-linux",
-        "version": "0.2.4",
+        "version": "0.2.5",
         "_attr": "nightcap-mac",
         "_repo": "forkprince"
     },
@@ -314219,7 +314134,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/openchamber/default.nix",
                 "line": 16
             },
-            "name": "openchamber-2.10.2",
+            "name": "openchamber-2.11.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -314268,14 +314183,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "openchamber-2.10.2",
+        "name": "openchamber-2.11.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "openchamber",
         "system": "x86_64-linux",
-        "version": "2.10.2",
+        "version": "2.11.0",
         "_attr": "openchamber",
         "_repo": "forkprince"
     },
@@ -314337,7 +314252,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/opendisk/default.nix",
                 "line": 20
             },
-            "name": "opendisk-1.6",
+            "name": "opendisk-1.6.1",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -314362,14 +314277,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opendisk-1.6",
+        "name": "opendisk-1.6.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opendisk",
         "system": "x86_64-linux",
-        "version": "1.6",
+        "version": "1.6.1",
         "_attr": "opendisk",
         "_repo": "forkprince"
     },
@@ -315260,7 +315175,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/orca/default.nix",
                 "line": 20
             },
-            "name": "orca-1.4.313",
+            "name": "orca-1.4.314",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -315285,14 +315200,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "orca-1.4.313",
+        "name": "orca-1.4.314",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "orca",
         "system": "x86_64-linux",
-        "version": "1.4.313",
+        "version": "1.4.314",
         "_attr": "orca",
         "_repo": "forkprince"
     },
@@ -315596,7 +315511,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/osu-tachyon/default.nix",
                 "line": 44
             },
-            "name": "osu-tachyon-2026.1215.1-tachyon",
+            "name": "osu-tachyon-2026.1219.1-tachyon",
             "nonTeamMaintainers": [
                 {
                     "email": "gutyina.gergo.2@gmail.com",
@@ -315667,14 +315582,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "osu-tachyon-2026.1215.1-tachyon",
+        "name": "osu-tachyon-2026.1219.1-tachyon",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "osu-tachyon",
         "system": "x86_64-linux",
-        "version": "2026.1215.1-tachyon",
+        "version": "2026.1219.1-tachyon",
         "_attr": "osu-tachyon",
         "_repo": "forkprince"
     },
@@ -316441,7 +316356,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/photon-studio/default.nix",
                 "line": 17
             },
-            "name": "photon-studio-0.1.91",
+            "name": "photon-studio-0.1.92",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -316490,14 +316405,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "photon-studio-0.1.91",
+        "name": "photon-studio-0.1.92",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "photon-studio",
         "system": "x86_64-linux",
-        "version": "0.1.91",
+        "version": "0.1.92",
         "_attr": "photon-studio",
         "_repo": "forkprince"
     },
@@ -316922,7 +316837,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/prism/default.nix",
                 "line": 26
             },
-            "name": "prism-1.4.0",
+            "name": "prism-1.4.1",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -316948,14 +316863,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "prism-1.4.0",
+        "name": "prism-1.4.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "prism",
         "system": "x86_64-linux",
-        "version": "1.4.0",
+        "version": "1.4.1",
         "_attr": "prism",
         "_repo": "forkprince"
     },
@@ -318553,7 +318468,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261217.135",
+            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261219.137",
             "description": "Tiny, performant & 100% native client for Discord made in Rust",
             "homepage": "https://github.com/ViceVerse-cz/Serein",
             "identifiers": {
@@ -318621,7 +318536,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/serein/default.nix",
                 "line": 36
             },
-            "name": "serein-1.0.0-nightly.20261217.135",
+            "name": "serein-1.0.0-nightly.20261219.137",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -318647,14 +318562,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "serein-1.0.0-nightly.20261217.135",
+        "name": "serein-1.0.0-nightly.20261219.137",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "serein",
         "system": "x86_64-linux",
-        "version": "1.0.0-nightly.20261217.135",
+        "version": "1.0.0-nightly.20261219.137",
         "_attr": "serein",
         "_repo": "forkprince"
     },
@@ -319323,7 +319238,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sonorahq/sonora/releases/tag/v0.54.0",
+            "changelog": "https://github.com/sonorahq/sonora/releases/tag/v0.55.0",
             "description": "A native, familiar music streaming client",
             "homepage": "https://sonorahq.org/",
             "identifiers": {
@@ -319401,7 +319316,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/sonora/default.nix",
                 "line": 22
             },
-            "name": "sonora-0.54.0",
+            "name": "sonora-0.55.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -319450,14 +319365,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sonora-0.54.0",
+        "name": "sonora-0.55.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sonora",
         "system": "x86_64-linux",
-        "version": "0.54.0",
+        "version": "0.55.0",
         "_attr": "sonora",
         "_repo": "forkprince"
     },
@@ -321077,7 +320992,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/vector-studio/default.nix",
                 "line": 17
             },
-            "name": "vector-studio-0.1.45",
+            "name": "vector-studio-0.1.46",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -321126,14 +321041,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "vector-studio-0.1.45",
+        "name": "vector-studio-0.1.46",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vector-studio",
         "system": "x86_64-linux",
-        "version": "0.1.45",
+        "version": "0.1.46",
         "_attr": "vector-studio",
         "_repo": "forkprince"
     },
