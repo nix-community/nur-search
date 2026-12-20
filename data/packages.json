@@ -440585,7 +440585,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/default.nix#L1079",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/default.nix#L1083",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -449017,6 +449017,155 @@
         "system": "x86_64-linux",
         "version": "0.15.0",
         "_attr": "kobo-book-downloader",
+        "_repo": "milahu"
+    },
+    "nur.repos.milahu.leasehold": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/chalkworth/leasehold/blob/refs/tags/v0.4.0/CHANGELOG.md",
+            "description": "Run several coding agents on one Linux machine without it grinding to a halt: leases, sizing and rootless cgroup containment for heavy commands",
+            "homepage": "https://github.com/chalkworth/leasehold",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "leasehold",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "leasehold",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "leasehold",
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/milahu/pkgs/development/python-modules/leasehold/default.nix",
+                "line": 50
+            },
+            "name": "leasehold-0.4.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/pkgs/development/python-modules/leasehold/default.nix#L46",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "leasehold-0.4.0",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "leasehold",
+        "system": "x86_64-linux",
+        "version": "0.4.0",
+        "_attr": "leasehold",
         "_repo": "milahu"
     },
     "nur.repos.milahu.libalf": {
@@ -556934,7 +557083,7 @@
                 "devtools",
                 "<all_urls>"
             ],
-            "name": "reduxdevtools-3.2.12",
+            "name": "reduxdevtools-3.2.13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -557031,14 +557180,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "reduxdevtools-3.2.12",
+        "name": "reduxdevtools-3.2.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "reduxdevtools",
         "system": "x86_64-linux",
-        "version": "3.2.12",
+        "version": "3.2.13",
         "_attr": "firefox-addons.reduxdevtools",
         "_repo": "mirdukkkkk"
     },
@@ -972641,7 +972790,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/ma/mapsoft2/package.nix",
                 "line": 162
             },
-            "name": "mapsoft2-2.10-alt1-unstable-2025-09-28",
+            "name": "mapsoft2-2.10-alt1-unstable-2026-05-28",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -972714,14 +972863,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mapsoft2-2.10-alt1-unstable-2025-09-28",
+        "name": "mapsoft2-2.10-alt1-unstable-2026-05-28",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mapsoft2",
         "system": "x86_64-linux",
-        "version": "2.10-alt1-unstable-2025-09-28",
+        "version": "2.10-alt1-unstable-2026-05-28",
         "_attr": "mapsoft2",
         "_repo": "sikmir"
     },
@@ -988365,7 +988514,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/py/pygnssutils/package.nix",
                 "line": 45
             },
-            "name": "python3.14-pygnssutils-1.3.2",
+            "name": "python3.14-pygnssutils-1.3.3",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -988422,7 +988571,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pygnssutils-1.3.2",
+        "name": "python3.14-pygnssutils-1.3.3",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -988430,7 +988579,7 @@
         },
         "pname": "python3.14-pygnssutils",
         "system": "x86_64-linux",
-        "version": "1.3.2",
+        "version": "1.3.3",
         "_attr": "pygnssutils",
         "_repo": "sikmir"
     },
@@ -990043,7 +990192,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/py/pyrtcm/package.nix",
                 "line": 29
             },
-            "name": "python3.14-pyrtcm-1.2.1",
+            "name": "python3.14-pyrtcm-1.2.4",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -990100,7 +990249,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pyrtcm-1.2.1",
+        "name": "python3.14-pyrtcm-1.2.4",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -990108,7 +990257,7 @@
         },
         "pname": "python3.14-pyrtcm",
         "system": "x86_64-linux",
-        "version": "1.2.1",
+        "version": "1.2.4",
         "_attr": "pyrtcm",
         "_repo": "sikmir"
     },
@@ -991723,7 +991872,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/py/pyubx2/package.nix",
                 "line": 35
             },
-            "name": "python3.14-pyubx2-1.4.1",
+            "name": "python3.14-pyubx2-1.4.3",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -991780,7 +991929,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pyubx2-1.4.1",
+        "name": "python3.14-pyubx2-1.4.3",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -991788,7 +991937,7 @@
         },
         "pname": "python3.14-pyubx2",
         "system": "x86_64-linux",
-        "version": "1.4.1",
+        "version": "1.4.3",
         "_attr": "pyubx2",
         "_repo": "sikmir"
     },
@@ -991891,7 +992040,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/py/pyubxutils/package.nix",
                 "line": 33
             },
-            "name": "python3.14-pyubxutils-1.0.6",
+            "name": "python3.14-pyubxutils-1.0.7",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -991948,7 +992097,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-pyubxutils-1.0.6",
+        "name": "python3.14-pyubxutils-1.0.7",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -991956,7 +992105,7 @@
         },
         "pname": "python3.14-pyubxutils",
         "system": "x86_64-linux",
-        "version": "1.0.6",
+        "version": "1.0.7",
         "_attr": "pyubxutils",
         "_repo": "sikmir"
     },
@@ -994276,7 +994425,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/ri/rio-cogeo/package.nix",
                 "line": 43
             },
-            "name": "python3.14-rio-cogeo-7.0.2",
+            "name": "python3.14-rio-cogeo-7.0.4",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -994333,7 +994482,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-rio-cogeo-7.0.2",
+        "name": "python3.14-rio-cogeo-7.0.4",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -994341,7 +994490,7 @@
         },
         "pname": "python3.14-rio-cogeo",
         "system": "x86_64-linux",
-        "version": "7.0.2",
+        "version": "7.0.4",
         "_attr": "rio-cogeo",
         "_repo": "sikmir"
     },
@@ -999619,7 +999768,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/sh/shifu/package.nix",
                 "line": 51
             },
-            "name": "shifu-0.100.0",
+            "name": "shifu-0.111.0",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -999674,14 +999823,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "shifu-0.100.0",
+        "name": "shifu-0.111.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "shifu",
         "system": "x86_64-linux",
-        "version": "0.100.0",
+        "version": "0.111.0",
         "_attr": "shifu",
         "_repo": "sikmir"
     },
@@ -1006196,7 +1006345,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/th/thorvg/package.nix",
                 "line": 54
             },
-            "name": "thorvg-1.0.7",
+            "name": "thorvg-1.1.4",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -1006219,14 +1006368,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "thorvg-1.0.7",
+        "name": "thorvg-1.1.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "thorvg",
         "system": "x86_64-linux",
-        "version": "1.0.7",
+        "version": "1.1.4",
         "_attr": "thorvg",
         "_repo": "sikmir"
     },
@@ -1007790,7 +1007939,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/ti/titiler/package.nix",
                 "line": 28
             },
-            "name": "python3.14-titiler-2.4.0",
+            "name": "python3.14-titiler-2.5.1",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -1007847,7 +1007996,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-titiler-2.4.0",
+        "name": "python3.14-titiler-2.5.1",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -1007855,7 +1008004,7 @@
         },
         "pname": "python3.14-titiler",
         "system": "x86_64-linux",
-        "version": "2.4.0",
+        "version": "2.5.1",
         "_attr": "titiler",
         "_repo": "sikmir"
     },
