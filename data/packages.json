@@ -286752,7 +286752,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.6.4",
+            "name": "opencode-2.6.6",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -286770,14 +286770,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.6.4",
+        "name": "opencode-2.6.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.6.4",
+        "version": "2.6.6",
         "_attr": "opencode",
         "_repo": "falconprogrammer"
     },
@@ -286830,7 +286830,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.6.4",
+            "name": "opencode-2.6.6",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -286848,14 +286848,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.6.4",
+        "name": "opencode-2.6.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.6.4",
+        "version": "2.6.6",
         "_attr": "opencode-sst",
         "_repo": "falconprogrammer"
     },
@@ -592169,7 +592169,7 @@
             },
             "mainProgram": "cua-driver",
             "maintainers": [],
-            "name": "cua-driver-0.79.0",
+            "name": "cua-driver-0.79.3",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -592196,14 +592196,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cua-driver-0.79.0",
+        "name": "cua-driver-0.79.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cua-driver",
         "system": "x86_64-linux",
-        "version": "0.79.0",
+        "version": "0.79.3",
         "_attr": "cua-driver",
         "_repo": "nosugarcoffee"
     },
