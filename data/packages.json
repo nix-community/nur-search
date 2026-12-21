@@ -251949,269 +251949,6 @@
         "_attr": "whatcable",
         "_repo": "congee"
     },
-    "nur.repos.connoromalley.finiteflow": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": []
-                }
-            },
-            "insecure": false,
-            "maintainers": [],
-            "name": "finiteflow",
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/connoromalley/pkgs/finiteflow/default.nix#L10",
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "finiteflow",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "finiteflow",
-        "system": "x86_64-linux",
-        "version": "",
-        "_attr": "finiteflow",
-        "_repo": "connoromalley"
-    },
-    "nur.repos.connoromalley.fire6": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "maintainers": [],
-            "name": "fire6",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/connoromalley/pkgs/fire6/default.nix#L8",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "fire6",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "fire6",
-        "system": "x86_64-linux",
-        "version": "",
-        "_attr": "fire6",
-        "_repo": "connoromalley"
-    },
-    "nur.repos.connoromalley.ginac": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "GiNaC C++ library for symbolic manipulations",
-            "homepage": "https://www.ginac.de/",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "ginac",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "ginac",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": true,
-                "free": true,
-                "fullName": "GNU General Public License v2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl2",
-                "spdxId": "GPL-2.0",
-                "url": "https://spdx.org/licenses/GPL-2.0.html"
-            },
-            "maintainers": [],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/connoromalley/pkgs/ginac/default.nix",
-                "line": 45
-            },
-            "name": "ginac-1.8.10",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/connoromalley/pkgs/ginac/default.nix#L43",
-            "problems": {
-                "maintainerless": {
-                    "kind": "maintainerless",
-                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
-                }
-            },
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "ginac-1.8.10",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "ginac",
-        "system": "x86_64-linux",
-        "version": "1.8.10",
-        "_attr": "ginac",
-        "_repo": "connoromalley"
-    },
     "nur.repos.crazazy.cakeml": {
         "meta": {
             "available": true,
@@ -327799,7 +327536,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/gepbird/pkgs/sunbird/default.nix",
                 "line": 86
             },
-            "name": "sunbird-2.0.101321",
+            "name": "sunbird-2.0.101652",
             "nonTeamMaintainers": [
                 {
                     "email": "gutyina.gergo.2@gmail.com",
@@ -327846,14 +327583,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunbird-2.0.101321",
+        "name": "sunbird-2.0.101652",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunbird",
         "system": "x86_64-linux",
-        "version": "2.0.101321",
+        "version": "2.0.101652",
         "_attr": "sunbird",
         "_repo": "gepbird"
     },
