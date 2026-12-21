@@ -201502,6 +201502,304 @@
         "_attr": "shimelinux",
         "_repo": "claymorwan"
     },
+    "nur.repos.claymorwan.solarlauncher": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "A multi-platform launcher for FNF",
+            "homepage": "https://github.com/Team-SolarEngine/solar-lanucher/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "solarlauncher-unwrapped",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "solarlauncher-unwrapped",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "solarlauncher",
+            "maintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/solarlauncher-unwrapped/default.nix",
+                "line": 71
+            },
+            "name": "solarlauncher-unwrapped-0.8.10",
+            "nonTeamMaintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/solarlauncher-unwrapped/default.nix#L68",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "solarlauncher-0.8.10",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "solarlauncher",
+        "system": "x86_64-linux",
+        "version": "0.8.10",
+        "_attr": "solarlauncher",
+        "_repo": "claymorwan"
+    },
+    "nur.repos.claymorwan.solarlauncher-unwrapped": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "A multi-platform launcher for FNF",
+            "homepage": "https://github.com/Team-SolarEngine/solar-lanucher/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "solarlauncher-unwrapped",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "solarlauncher-unwrapped",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "solarlauncher",
+            "maintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/solarlauncher-unwrapped/default.nix",
+                "line": 71
+            },
+            "name": "solarlauncher-unwrapped-0.8.10",
+            "nonTeamMaintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/solarlauncher-unwrapped/default.nix#L68",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "solarlauncher-unwrapped-0.8.10",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "solarlauncher-unwrapped",
+        "system": "x86_64-linux",
+        "version": "0.8.10",
+        "_attr": "solarlauncher-unwrapped",
+        "_repo": "claymorwan"
+    },
     "nur.repos.claymorwan.twintaillauncher": {
         "meta": {
             "available": true,
@@ -201575,7 +201873,7 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/twintaillauncher/twintaillauncher-unwrapped/default.nix",
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/twintaillauncher-unwrapped/default.nix",
                 "line": 93
             },
             "name": "twintaillauncher-unwrapped-2.5.5",
@@ -201616,7 +201914,7 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/twintaillauncher/twintaillauncher-unwrapped/default.nix#L90",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/twintaillauncher-unwrapped/default.nix#L90",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -201705,7 +202003,7 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/twintaillauncher/twintaillauncher-unwrapped/default.nix",
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/twintaillauncher-unwrapped/default.nix",
                 "line": 93
             },
             "name": "twintaillauncher-unwrapped-2.5.5",
@@ -201746,7 +202044,7 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/twintaillauncher/twintaillauncher-unwrapped/default.nix#L90",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/twintaillauncher-unwrapped/default.nix#L90",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -251415,7 +251713,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.8",
+            "changelog": "https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.2.3",
             "description": "Fast local AI inference engine for Apple Silicon with an OpenAI-compatible API",
             "homepage": "https://github.com/raullenchai/Rapid-MLX",
             "identifiers": {
@@ -251507,7 +251805,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/congee/pkgs/rapid-mlx/default.nix",
                 "line": 153
             },
-            "name": "rapid-mlx-1.1.8",
+            "name": "rapid-mlx-1.2.3",
             "nonTeamMaintainers": [
                 {
                     "email": "changshengwu@pm.me",
@@ -251528,7 +251826,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rapid-mlx-1.1.8",
+        "name": "rapid-mlx-1.2.3",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -251536,7 +251834,7 @@
         },
         "pname": "rapid-mlx",
         "system": "x86_64-linux",
-        "version": "1.1.8",
+        "version": "1.2.3",
         "_attr": "rapid-mlx",
         "_repo": "congee"
     },
@@ -481535,7 +481833,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/misuzu/pkgs/by-name/cheap-switch-exporter/package.nix",
                 "line": 30
             },
-            "name": "cheap-switch-exporter-0-unstable-2026-11-02",
+            "name": "cheap-switch-exporter-1.0.0-unstable-2026-12-02",
             "nonTeamMaintainers": [
                 {
                     "email": "bakalolka@gmail.com",
@@ -481584,14 +481882,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cheap-switch-exporter-0-unstable-2026-11-02",
+        "name": "cheap-switch-exporter-1.0.0-unstable-2026-12-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cheap-switch-exporter",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-02",
+        "version": "1.0.0-unstable-2026-12-02",
         "_attr": "cheap-switch-exporter",
         "_repo": "misuzu"
     },
@@ -482026,7 +482324,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/misuzu/pkgs/by-name/tewi/package.nix",
                 "line": 62
             },
-            "name": "tewi-4.0.0",
+            "name": "tewi-6.0.0",
             "nonTeamMaintainers": [
                 {
                     "email": "bakalolka@gmail.com",
@@ -482090,7 +482388,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tewi-4.0.0",
+        "name": "tewi-6.0.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -482098,7 +482396,7 @@
         },
         "pname": "tewi",
         "system": "x86_64-linux",
-        "version": "4.0.0",
+        "version": "6.0.0",
         "_attr": "tewi",
         "_repo": "misuzu"
     },
@@ -483567,7 +483865,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.9.4/CHANGELOG.md",
+            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v0.9.5/CHANGELOG.md",
             "description": "Native Markdown editor with Arc-inspired design",
             "homepage": "https://arcmd.wl.do",
             "identifiers": {
@@ -483642,7 +483940,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ar/arcmd/package.nix",
                 "line": 191
             },
-            "name": "arcmd-0.9.4",
+            "name": "arcmd-0.9.5",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -483692,14 +483990,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "arcmd-0.9.4",
+        "name": "arcmd-0.9.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "arcmd",
         "system": "x86_64-linux",
-        "version": "0.9.4",
+        "version": "0.9.5",
         "_attr": "arcmd",
         "_repo": "moraxyc"
     },
@@ -483769,7 +484067,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ar/artex/package.nix",
                 "line": 57
             },
-            "name": "artex-0-unstable-2026-12-16",
+            "name": "artex-0-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -483824,14 +484122,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "artex-0-unstable-2026-12-16",
+        "name": "artex-0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "artex",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-16",
+        "version": "0-unstable-2026-12-21",
         "_attr": "artex",
         "_repo": "moraxyc"
     },
@@ -484795,7 +485093,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-reductant/package.nix",
                 "line": 94
             },
-            "name": "cpa-reductant-0.1.12",
+            "name": "cpa-reductant-0.1.13",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -484845,14 +485143,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-reductant-0.1.12",
+        "name": "cpa-reductant-0.1.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-reductant",
         "system": "x86_64-linux",
-        "version": "0.1.12",
+        "version": "0.1.13",
         "_attr": "cpa-reductant",
         "_repo": "moraxyc"
     },
@@ -484922,7 +485220,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.2.3-unstable-2026-12-18",
+            "name": "cpa-usage-keeper-2.2.3-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -484977,14 +485275,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.2.3-unstable-2026-12-18",
+        "name": "cpa-usage-keeper-2.2.3-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.2.3-unstable-2026-12-18",
+        "version": "2.2.3-unstable-2026-12-21",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -484992,7 +485290,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/2f5cbeed0df392e7022180129f8303e58ae001a2",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/295296bd507a92c6ad29f62dfe96177c3bf6f1d0",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -485055,7 +485353,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 306
             },
-            "name": "crossdesk-1.7.13-3-20261220-unstable-2026-12-20",
+            "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-22",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -485105,14 +485403,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.13-3-20261220-unstable-2026-12-20",
+        "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.13-3-20261220-unstable-2026-12-20",
+        "version": "1.7.13-4-20261221-unstable-2026-12-22",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -485120,7 +485418,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.55",
+            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.59",
             "description": "Signaling server for the CrossDesk remote desktop",
             "homepage": "https://github.com/kunkundi/crossdesk-server",
             "identifiers": {
@@ -485183,7 +485481,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix",
                 "line": 145
             },
-            "name": "crossdesk-server-1.1.55",
+            "name": "crossdesk-server-1.1.59",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -485232,14 +485530,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-server-1.1.55",
+        "name": "crossdesk-server-1.1.59",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk-server",
         "system": "x86_64-linux",
-        "version": "1.1.55",
+        "version": "1.1.59",
         "_attr": "crossdesk-server",
         "_repo": "moraxyc"
     },
@@ -487170,7 +487468,7 @@
             },
             "mainProgram": "jiufenxuezhang-ielts",
             "maintainers": [],
-            "name": "jiufenxuezhang-ielts-0.9.24-rc.3",
+            "name": "jiufenxuezhang-ielts-0.9.24-rc.4",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -487195,14 +487493,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "jiufenxuezhang-ielts-0.9.24-rc.3",
+        "name": "jiufenxuezhang-ielts-0.9.24-rc.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "jiufenxuezhang-ielts",
         "system": "x86_64-linux",
-        "version": "0.9.24-rc.3",
+        "version": "0.9.24-rc.4",
         "_attr": "jiufenxuezhang-ielts",
         "_repo": "moraxyc"
     },
@@ -487447,7 +487745,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/lm/lm-detector/package.nix",
                 "line": 131
             },
-            "name": "lm-detector-0-unstable-2026-12-19",
+            "name": "lm-detector-0-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -487493,14 +487791,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lm-detector-0-unstable-2026-12-19",
+        "name": "lm-detector-0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lm-detector",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-19",
+        "version": "0-unstable-2026-12-21",
         "_attr": "lm-detector",
         "_repo": "moraxyc"
     },
@@ -488301,7 +488599,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-20",
+            "name": "meta-rules-dat-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -488324,7 +488622,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-20",
+        "name": "meta-rules-dat-2026-12-21",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -488336,7 +488634,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-20",
+        "version": "2026-12-21",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -489480,7 +489778,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "opencode-go-cliproxyapi-0.0.0-unstable-2026-12-17",
+            "name": "opencode-go-cliproxyapi-0.0.0-unstable-2026-12-21",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -489522,14 +489820,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-go-cliproxyapi-0.0.0-unstable-2026-12-17",
+        "name": "opencode-go-cliproxyapi-0.0.0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode-go-cliproxyapi",
         "system": "x86_64-linux",
-        "version": "0.0.0-unstable-2026-12-17",
+        "version": "0.0.0-unstable-2026-12-21",
         "_attr": "opencode-go-cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -489661,7 +489959,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/PBH-BTN/PeerBanHelper/releases/tag/v9.7.0",
+            "changelog": "https://github.com/PBH-BTN/PeerBanHelper/releases/tag/v9.7.1",
             "description": "Automatically block unwanted, leeches and abnormal BT peers with support for customized and cloud rules",
             "homepage": "https://github.com/PBH-BTN/PeerBanHelper",
             "identifiers": {
@@ -489724,7 +490022,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pe/peerbanhelper/package.nix",
                 "line": 128
             },
-            "name": "peerbanhelper-9.7.0",
+            "name": "peerbanhelper-9.7.1",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -489783,14 +490081,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "peerbanhelper-9.7.0",
+        "name": "peerbanhelper-9.7.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "peerbanhelper",
         "system": "x86_64-linux",
-        "version": "9.7.0",
+        "version": "9.7.1",
         "_attr": "peerbanhelper",
         "_repo": "moraxyc"
     },
@@ -490213,7 +490511,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-btw/package.nix",
                 "line": 52
             },
-            "name": "pi-btw-0.11.0",
+            "name": "pi-btw-0.11.1",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -490259,14 +490557,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-btw-0.11.0",
+        "name": "pi-btw-0.11.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-btw",
         "system": "x86_64-linux",
-        "version": "0.11.0",
+        "version": "0.11.1",
         "_attr": "pi-btw",
         "_repo": "moraxyc"
     },
@@ -492136,7 +492434,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-processes/package.nix",
                 "line": 58
             },
-            "name": "pi-processes-0.14.0",
+            "name": "pi-processes-0.14.1",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -492159,14 +492457,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-processes-0.14.0",
+        "name": "pi-processes-0.14.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-processes",
         "system": "x86_64-linux",
-        "version": "0.14.0",
+        "version": "0.14.1",
         "_attr": "pi-processes",
         "_repo": "moraxyc"
     },
@@ -492236,7 +492534,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-remote-pi/package.nix",
                 "line": 102
             },
-            "name": "pi-remote-pi-0.7.0-unstable-2026-12-17",
+            "name": "pi-remote-pi-0.7.0-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -492259,14 +492557,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-remote-pi-0.7.0-unstable-2026-12-17",
+        "name": "pi-remote-pi-0.7.0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-remote-pi",
         "system": "x86_64-linux",
-        "version": "0.7.0-unstable-2026-12-17",
+        "version": "0.7.0-unstable-2026-12-21",
         "_attr": "pi-remote-pi",
         "_repo": "moraxyc"
     },
@@ -493583,7 +493881,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/re/remote-pi-relay/package.nix",
                 "line": 32
             },
-            "name": "remote-pi-relay-0.3.1-unstable-2026-12-17",
+            "name": "remote-pi-relay-0.3.1-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -493642,14 +493940,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "remote-pi-relay-0.3.1-unstable-2026-12-17",
+        "name": "remote-pi-relay-0.3.1-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "remote-pi-relay",
         "system": "x86_64-linux",
-        "version": "0.3.1-unstable-2026-12-17",
+        "version": "0.3.1-unstable-2026-12-21",
         "_attr": "remote-pi-relay",
         "_repo": "moraxyc"
     },
@@ -494639,7 +494937,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-12-19",
+            "name": "sing-rules-geo-2026-12-20",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -494654,7 +494952,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-12-19",
+        "name": "sing-rules-geo-2026-12-20",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -494664,7 +494962,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-12-19",
+        "version": "2026-12-20",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -494999,7 +495297,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-client/package.nix",
                 "line": 77
             },
-            "name": "sunrise-client-0-unstable-2026-12-18",
+            "name": "sunrise-client-0-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -495027,14 +495325,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-client-0-unstable-2026-12-18",
+        "name": "sunrise-client-0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-client",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-18",
+        "version": "0-unstable-2026-12-21",
         "_attr": "sunrise-client",
         "_repo": "moraxyc"
     },
@@ -495112,7 +495410,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-prepare/package.nix",
                 "line": 62
             },
-            "name": "sunrise-prepare-0-unstable-2026-12-18",
+            "name": "sunrise-prepare-0-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -495140,14 +495438,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-prepare-0-unstable-2026-12-18",
+        "name": "sunrise-prepare-0-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-prepare",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-18",
+        "version": "0-unstable-2026-12-21",
         "_attr": "sunrise-prepare",
         "_repo": "moraxyc"
     },
@@ -495155,7 +495453,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.9.5",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.0",
             "description": "Open source unified LLM gateway",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
             "identifiers": {
@@ -495218,7 +495516,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 66
             },
-            "name": "tokenrouter-0.9.5",
+            "name": "tokenrouter-0.10.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -495273,14 +495571,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.9.5",
+        "name": "tokenrouter-0.10.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.9.5",
+        "version": "0.10.0",
         "_attr": "tokenrouter",
         "_repo": "moraxyc"
     },
@@ -495431,7 +495729,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-12-19",
+            "name": "v2ray-rules-dat-2026-12-20",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -495446,7 +495744,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-12-19",
+        "name": "v2ray-rules-dat-2026-12-20",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -495454,7 +495752,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-19",
+        "version": "2026-12-20",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
@@ -495667,7 +495965,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/wh/whois42d-ng/package.nix",
                 "line": 53
             },
-            "name": "whois42d-ng-2.2.1-unstable-2026-12-19",
+            "name": "whois42d-ng-2.2.1-unstable-2026-12-21",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -495730,14 +496028,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "whois42d-ng-2.2.1-unstable-2026-12-19",
+        "name": "whois42d-ng-2.2.1-unstable-2026-12-21",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "whois42d-ng",
         "system": "x86_64-linux",
-        "version": "2.2.1-unstable-2026-12-19",
+        "version": "2.2.1-unstable-2026-12-21",
         "_attr": "whois42d-ng",
         "_repo": "moraxyc"
     },
