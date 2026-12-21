@@ -90517,6 +90517,98 @@
         "_attr": "agent-vault",
         "_repo": "akshatagarwl"
     },
+    "nur.repos.akshatagarwl.backplane": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/BackplaneWorks/Backplane/releases/tag/v0.17.2",
+            "description": "Workspace for agentic hardware development with live KiCad and CAD viewers",
+            "homepage": "https://github.com/BackplaneWorks/Backplane",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "backplane",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "backplane",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "backplane-app",
+            "maintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/akshatagarwl/pkgs/backplane/default.nix",
+                "line": 143
+            },
+            "name": "backplane-0.17.2",
+            "nonTeamMaintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/backplane/default.nix#L138",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "backplane-0.17.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "backplane",
+        "system": "x86_64-linux",
+        "version": "0.17.2",
+        "_attr": "backplane",
+        "_repo": "akshatagarwl"
+    },
     "nur.repos.akshatagarwl.benchstat": {
         "meta": {
             "available": true,
@@ -1004308,7 +1004400,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.32",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.33",
             "description": "Proxy server providing OpenAI-compatible APIs for CLI models",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1004353,7 +1004445,7 @@
             },
             "mainProgram": "cli-proxy-api",
             "maintainers": [],
-            "name": "cliproxyapi-8.1.32",
+            "name": "cliproxyapi-8.1.33",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1004415,14 +1004507,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.32",
+        "name": "cliproxyapi-8.1.33",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.32",
+        "version": "8.1.33",
         "_attr": "cliproxyapi",
         "_repo": "trev"
     },
@@ -1009525,7 +1009617,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.44.5",
+            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.45.0",
             "description": "Cross-platform dependency automation, with a patch for nix",
             "homepage": "https://github.com/renovatebot/renovate",
             "identifiers": {
@@ -1009570,7 +1009662,7 @@
             },
             "mainProgram": "renovate",
             "maintainers": [],
-            "name": "renovate-45.44.5",
+            "name": "renovate-45.45.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1009608,14 +1009700,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "renovate-45.44.5",
+        "name": "renovate-45.45.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "renovate",
         "system": "x86_64-linux",
-        "version": "45.44.5",
+        "version": "45.45.0",
         "_attr": "renovate",
         "_repo": "trev"
     },
@@ -1010724,7 +1010816,7 @@
             },
             "mainProgram": "hyprland-share-picker",
             "maintainers": [],
-            "name": "xdg-desktop-portal-hyprland-1.5.0-unstable-2026-12-15",
+            "name": "xdg-desktop-portal-hyprland-1.5.0-unstable-2026-12-20",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1010765,14 +1010857,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "xdg-desktop-portal-hyprland-1.5.0-unstable-2026-12-15",
+        "name": "xdg-desktop-portal-hyprland-1.5.0-unstable-2026-12-20",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "xdg-desktop-portal-hyprland",
         "system": "x86_64-linux",
-        "version": "1.5.0-unstable-2026-12-15",
+        "version": "1.5.0-unstable-2026-12-20",
         "_attr": "xdg-desktop-portal-hyprland",
         "_repo": "trev"
     },
@@ -1015590,7 +1015682,7 @@
             },
             "mainProgram": "meitou-launcher",
             "maintainers": [],
-            "name": "meitou-launcher-1.28.1",
+            "name": "meitou-launcher-1.29.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1015614,14 +1015706,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meitou-launcher-1.28.1",
+        "name": "meitou-launcher-1.29.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "meitou-launcher",
         "system": "x86_64-linux",
-        "version": "1.28.1",
+        "version": "1.29.0",
         "_attr": "meitou-launcher",
         "_repo": "uriotv"
     },
