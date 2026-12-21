@@ -52305,7 +52305,7 @@
                 "aarch64-linux"
             ],
             "broken": false,
-            "changelog": "https://salsa.debian.org/dgit-team/dgit/-/blob/debian/17.2/debian/changelog",
+            "changelog": "https://salsa.debian.org/dgit-team/dgit/-/blob/debian/17.3/debian/changelog",
             "description": "git integration with the Debian archive",
             "homepage": "https://salsa.debian.org/dgit-team/dgit",
             "identifiers": {
@@ -52363,7 +52363,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/dgit/package.nix",
                 "line": 76
             },
-            "name": "dgit-17.2",
+            "name": "dgit-17.3",
             "nonTeamMaintainers": [
                 {
                     "email": "skye@soss.website",
@@ -52407,14 +52407,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dgit-17.2",
+        "name": "dgit-17.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dgit",
         "system": "x86_64-linux",
-        "version": "17.2",
+        "version": "17.3",
         "_attr": "dgit",
         "_repo": "Skyb0rg007"
     },
@@ -52520,7 +52520,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://github.com/docker/sbx-releases/releases/tag/v0.56.0",
+            "changelog": "https://github.com/docker/sbx-releases/releases/tag/v0.57.0",
             "description": "Safe environments for agents",
             "homepage": "https://docs.docker.com/reference/cli/sbx/",
             "identifiers": {
@@ -52583,7 +52583,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/docker-sbx/package.nix",
                 "line": 121
             },
-            "name": "docker-sbx-0.56.0",
+            "name": "docker-sbx-0.57.0",
             "nonTeamMaintainers": [
                 {
                     "email": "skye@soss.website",
@@ -52618,14 +52618,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "docker-sbx-0.56.0",
+        "name": "docker-sbx-0.57.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "docker-sbx",
         "system": "x86_64-linux",
-        "version": "0.56.0",
+        "version": "0.57.0",
         "_attr": "docker-sbx",
         "_repo": "Skyb0rg007"
     },
@@ -257635,6 +257635,92 @@
         "system": "x86_64-linux",
         "version": "3.0.0-dev9",
         "_attr": "mnamer-rs",
+        "_repo": "davinci42"
+    },
+    "nur.repos.davinci42.mobilecli": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "changelog": "https://github.com/mobile-next/mobilecli/releases/tag/1.0.29",
+            "description": "Universal CLI for controlling iOS and Android devices",
+            "homepage": "https://github.com/mobile-next/mobilecli",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "mobilecli",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "mobilecli",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Functional Source License, Version 1.1, Apache 2.0 Future License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "fsl11Asl20",
+                "spdxId": "FSL-1.1-ALv2",
+                "url": "https://spdx.org/licenses/FSL-1.1-ALv2.html"
+            },
+            "mainProgram": "mobilecli",
+            "maintainers": [],
+            "name": "mobilecli-1.0.29",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/davinci42/pkgs/mobilecli/default.nix#L54",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "mobilecli-1.0.29",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "mobilecli",
+        "system": "x86_64-linux",
+        "version": "1.0.29",
+        "_attr": "mobilecli",
         "_repo": "davinci42"
     },
     "nur.repos.dawidsowa.freshrss": {
@@ -853887,7 +853973,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sakuraba07/pkgs/omp/default.nix",
                 "line": 68
             },
-            "name": "omp-19.8.4",
+            "name": "omp-19.8.6",
             "nonTeamMaintainers": [
                 {
                     "github": "sakuraba07",
@@ -853915,14 +854001,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "omp-19.8.4",
+        "name": "omp-19.8.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "omp",
         "system": "x86_64-linux",
-        "version": "19.8.4",
+        "version": "19.8.6",
         "_attr": "omp",
         "_repo": "sakuraba07"
     },
