@@ -474742,6 +474742,92 @@
         "_attr": "vphone-cli",
         "_repo": "mio"
     },
+    "nur.repos.mio.vscode": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Open source VS Code build from microsoft/vscode source (Code - OSS)",
+            "homepage": "https://github.com/microsoft/vscode",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "vscode",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "vscode",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Upstream microsoft/vscode (Code - OSS) sources, compiled in this\nrepository instead of using the upstream binary release.\n",
+            "mainProgram": "code",
+            "maintainers": [],
+            "name": "vscode-1.143.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscodium/package.nix#L566",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "vscode-1.143.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "vscode",
+        "system": "x86_64-linux",
+        "version": "1.143.1",
+        "_attr": "vscode",
+        "_repo": "mio"
+    },
     "nur.repos.mio.vscodium": {
         "meta": {
             "available": true,
@@ -474801,7 +474887,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscodium/package.nix#L515",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscodium/package.nix#L566",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -474887,7 +474973,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscodium/package.nix#L515",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscodium/package.nix#L566",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -502652,7 +502738,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/MZWNET/devin-search-mcp/releases/tag/v0.1.2",
+            "changelog": "https://github.com/MZWNET/devin-search-mcp/releases/tag/v0.1.3",
             "description": "Devin semantic codebase search and web search CLI and MCP server",
             "homepage": "https://github.com/MZWNET/devin-search-mcp",
             "identifiers": {
@@ -502706,7 +502792,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/devin-search-mcp/default.nix",
                 "line": 82
             },
-            "name": "devin-search-mcp-0.1.2",
+            "name": "devin-search-mcp-0.1.3",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -502725,14 +502811,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "devin-search-mcp-0.1.2",
+        "name": "devin-search-mcp-0.1.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "devin-search-mcp",
         "system": "x86_64-linux",
-        "version": "0.1.2",
+        "version": "0.1.3",
         "_attr": "devin-search-mcp",
         "_repo": "mzwing"
     },
@@ -503900,7 +503986,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/instabox/default.nix",
                 "line": 71
             },
-            "name": "instabox-0.8.849",
+            "name": "instabox-0.8.851",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -503925,14 +504011,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "instabox-0.8.849",
+        "name": "instabox-0.8.851",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "instabox",
         "system": "x86_64-linux",
-        "version": "0.8.849",
+        "version": "0.8.851",
         "_attr": "instabox",
         "_repo": "mzwing"
     },
@@ -504186,7 +504272,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/lmfpd/default.nix",
                 "line": 62
             },
-            "name": "lmfpd-0.0.1797840568792",
+            "name": "lmfpd-0.0.1797917411183",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -504205,14 +504291,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lmfpd-0.0.1797840568792",
+        "name": "lmfpd-0.0.1797917411183",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lmfpd",
         "system": "x86_64-linux",
-        "version": "0.0.1797840568792",
+        "version": "0.0.1797917411183",
         "_attr": "lmfpd",
         "_repo": "mzwing"
     },
@@ -505515,7 +505601,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1281-b76a6c3",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1282-96eeca1",
             "description": "Diffusion model inference in pure C/C++",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -505569,7 +505655,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-1281-b76a6c3",
+            "name": "stable-diffusion-cpp-1282-96eeca1",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -505588,7 +505674,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-1281-b76a6c3",
+        "name": "stable-diffusion-cpp-1282-96eeca1",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -505596,7 +505682,7 @@
         },
         "pname": "stable-diffusion-cpp",
         "system": "x86_64-linux",
-        "version": "1281-b76a6c3",
+        "version": "1282-96eeca1",
         "_attr": "stable-diffusion-cpp",
         "_repo": "mzwing"
     },
@@ -505605,7 +505691,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1281-b76a6c3",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1282-96eeca1",
             "description": "Diffusion model inference in pure C/C++ (BLAS)",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -505659,7 +505745,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-blas-1281-b76a6c3",
+            "name": "stable-diffusion-cpp-blas-1282-96eeca1",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -505678,7 +505764,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-blas-1281-b76a6c3",
+        "name": "stable-diffusion-cpp-blas-1282-96eeca1",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -505686,7 +505772,7 @@
         },
         "pname": "stable-diffusion-cpp-blas",
         "system": "x86_64-linux",
-        "version": "1281-b76a6c3",
+        "version": "1282-96eeca1",
         "_attr": "stable-diffusion-cpp-blas",
         "_repo": "mzwing"
     },
@@ -505695,7 +505781,7 @@
             "available": true,
             "badPlatforms": [],
             "broken": false,
-            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1281-b76a6c3",
+            "changelog": "https://github.com/leejet/stable-diffusion.cpp/releases/tag/master-1282-96eeca1",
             "description": "Diffusion model inference in pure C/C++ (Vulkan)",
             "homepage": "https://github.com/leejet/stable-diffusion.cpp",
             "identifiers": {
@@ -505749,7 +505835,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/stable-diffusion-cpp/package.nix",
                 "line": 442
             },
-            "name": "stable-diffusion-cpp-vulkan-1281-b76a6c3",
+            "name": "stable-diffusion-cpp-vulkan-1282-96eeca1",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -505768,7 +505854,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "stable-diffusion-cpp-vulkan-1281-b76a6c3",
+        "name": "stable-diffusion-cpp-vulkan-1282-96eeca1",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -505776,7 +505862,7 @@
         },
         "pname": "stable-diffusion-cpp-vulkan",
         "system": "x86_64-linux",
-        "version": "1281-b76a6c3",
+        "version": "1282-96eeca1",
         "_attr": "stable-diffusion-cpp-vulkan",
         "_repo": "mzwing"
     },
@@ -1003255,7 +1003341,7 @@
             "description": "Linux CachyOS kernel for x86-64-v3 (non-LTO)",
             "homepage": "https://github.com/CachyOS/linux-cachyos",
             "identifiers": {
-                "cpe": "cpe:2.3:o:linux:linux_kernel:7.3.10:*:*:*:*:*:*:*",
+                "cpe": "cpe:2.3:o:linux:linux_kernel:7.4.0:*:*:*:*:*:*:*",
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
@@ -1003267,11 +1003353,11 @@
                     "target_sw": "*",
                     "update": "*",
                     "vendor": "linux",
-                    "version": "7.3.10"
+                    "version": "7.4.0"
                 },
                 "possibleCPEs": [
                     {
-                        "cpe": "cpe:2.3:o:linux:linux_kernel:7.3.10:*:*:*:*:*:*:*",
+                        "cpe": "cpe:2.3:o:linux:linux_kernel:7.4.0:*:*:*:*:*:*:*",
                         "cpeParts": {
                             "edition": "*",
                             "language": "*",
@@ -1003283,14 +1003369,14 @@
                             "target_sw": "*",
                             "update": "*",
                             "vendor": "linux",
-                            "version": "7.3.10"
+                            "version": "7.4.0"
                         }
                     }
                 ],
                 "purlParts": {},
                 "purls": [],
                 "v1": {
-                    "cpe": "cpe:2.3:o:linux:linux_kernel:7.3.10:*:*:*:*:*:*:*",
+                    "cpe": "cpe:2.3:o:linux:linux_kernel:7.4.0:*:*:*:*:*:*:*",
                     "cpeParts": {
                         "edition": "*",
                         "language": "*",
@@ -1003302,11 +1003388,11 @@
                         "target_sw": "*",
                         "update": "*",
                         "vendor": "linux",
-                        "version": "7.3.10"
+                        "version": "7.4.0"
                     },
                     "possibleCPEs": [
                         {
-                            "cpe": "cpe:2.3:o:linux:linux_kernel:7.3.10:*:*:*:*:*:*:*",
+                            "cpe": "cpe:2.3:o:linux:linux_kernel:7.4.0:*:*:*:*:*:*:*",
                             "cpeParts": {
                                 "edition": "*",
                                 "language": "*",
@@ -1003318,7 +1003404,7 @@
                                 "target_sw": "*",
                                 "update": "*",
                                 "vendor": "linux",
-                                "version": "7.3.10"
+                                "version": "7.4.0"
                             }
                         }
                     ],
@@ -1003404,7 +1003490,7 @@
                 "file": "/nix/store/ylp7amg8n56i7r2f183sl0c558wgyir1-source/pkgs/os-specific/linux/kernel/build.nix",
                 "line": 614
             },
-            "name": "linux-cachyos-latest-x86_64-v3-7.3.10",
+            "name": "linux-cachyos-latest-x86_64-v3-7.4.0",
             "nonTeamMaintainers": [
                 {
                     "email": "aseipp@pobox.com",
@@ -1003532,7 +1003618,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linux-cachyos-latest-x86_64-v3-7.3.10",
+        "name": "linux-cachyos-latest-x86_64-v3-7.4.0",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -1003541,7 +1003627,7 @@
         },
         "pname": "linux-cachyos-latest-x86_64-v3",
         "system": "x86_64-linux",
-        "version": "7.3.10",
+        "version": "7.4.0",
         "_attr": "linux-cachyos-latest-x86_64-v3",
         "_repo": "uriotv"
     },
