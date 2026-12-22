@@ -252613,7 +252613,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/congee/pkgs/llmster/default.nix",
                 "line": 60
             },
-            "name": "llmster-0.1.5+1",
+            "name": "llmster-0.1.6+1",
             "nonTeamMaintainers": [
                 {
                     "email": "changshengwu@pm.me",
@@ -252640,14 +252640,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "llmster-0.1.5+1",
+        "name": "llmster-0.1.6+1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "llmster",
         "system": "x86_64-linux",
-        "version": "0.1.5+1",
+        "version": "0.1.6+1",
         "_attr": "llmster",
         "_repo": "congee"
     },
@@ -708210,6 +708210,87 @@
         "system": "x86_64-linux",
         "version": "3.0.0",
         "_attr": "gmpublisher",
+        "_repo": "quriosity"
+    },
+    "nur.repos.quriosity.grab": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Music player built on top of telegram and powered by electron.",
+            "homepage": "https://github.com/citruzss-sketch/grab",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "grab",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "grab",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "grab",
+            "maintainers": [],
+            "name": "grab-1.1.7",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/quriosity/pkgs/apps/grab/default.nix#L43",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "grab-1.1.7",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "grab",
+        "system": "x86_64-linux",
+        "version": "1.1.7",
+        "_attr": "grab",
         "_repo": "quriosity"
     },
     "nur.repos.quriosity.gridcraft": {
