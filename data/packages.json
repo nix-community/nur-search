@@ -48868,7 +48868,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/claude-code/default.nix",
                 "line": 56
             },
-            "name": "claude-code-2.1.353",
+            "name": "claude-code-2.1.354",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -48893,14 +48893,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "claude-code-2.1.353",
+        "name": "claude-code-2.1.354",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-code",
         "system": "x86_64-linux",
-        "version": "2.1.353",
+        "version": "2.1.354",
         "_attr": "claude-code",
         "_repo": "Sittymin"
     },
@@ -48956,7 +48956,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/claude-desktop/default.nix",
                 "line": 241
             },
-            "name": "claude-desktop-19.39161.4",
+            "name": "claude-desktop-19.39161.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -48981,14 +48981,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "claude-desktop-19.39161.4",
+        "name": "claude-desktop-19.39161.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-desktop",
         "system": "x86_64-linux",
-        "version": "19.39161.4",
+        "version": "19.39161.7",
         "_attr": "claude-desktop",
         "_repo": "Sittymin"
     },
@@ -288611,7 +288611,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.6.6",
+            "name": "opencode-2.6.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -288629,14 +288629,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.6.6",
+        "name": "opencode-2.6.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.6.6",
+        "version": "2.6.7",
         "_attr": "opencode",
         "_repo": "falconprogrammer"
     },
@@ -288689,7 +288689,7 @@
             "longDescription": "OpenCode is an AI coding agent built for the terminal.\n\nNIXOS COMPATIBILITY: OpenCode downloads TUI binaries at runtime that use\ngeneric Linux dynamic linkers (/lib64/ld-linux-x86-64.so.2) which don't\nexist on NixOS. This package includes automatic patching to fix the\ndynamic linker paths for NixOS compatibility.\n\nUSAGE OPTIONS:\n- Run 'opencode' - includes automatic NixOS patching\n- Or manually patch cache: $(nix-build -A opencode-sst)/share/opencode/patch-opencode-cache.sh\n\nThe package provides Node.js 24.22.3 to avoid downloading issues.\n",
             "mainProgram": "opencode",
             "maintainers": [],
-            "name": "opencode-2.6.6",
+            "name": "opencode-2.6.7",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -288707,14 +288707,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencode-2.6.6",
+        "name": "opencode-2.6.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencode",
         "system": "x86_64-linux",
-        "version": "2.6.6",
+        "version": "2.6.7",
         "_attr": "opencode-sst",
         "_repo": "falconprogrammer"
     },
@@ -431428,7 +431428,7 @@
             "platforms": [
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/compositor/package.nix#L138",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/co/compositor/package.nix#L139",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -450387,7 +450387,7 @@
             "platforms": [
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ma/mac-apk/package.nix#L285",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ma/mac-apk/package.nix#L289",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -529800,6 +529800,106 @@
         "system": "x86_64-linux",
         "version": "154.0.8037.49-2-unstable-2026-12-19",
         "_attr": "cronet-go-beta",
+        "_repo": "prince213"
+    },
+    "nur.repos.prince213.diegopetrucci-pi-fast": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/diegopetrucci/pi-extensions/blob/main/extensions/fast/CHANGELOG.md",
+            "description": "Pi extension that toggles Fast mode for supported OpenAI and Anthropic models",
+            "homepage": "https://github.com/diegopetrucci/pi-extensions/tree/main/extensions/fast",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "diegopetrucci-pi-fast",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "diegopetrucci-pi-fast",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [
+                {
+                    "email": "prc.zhao@outlook.com",
+                    "github": "Prince213",
+                    "githubId": 25235514,
+                    "keys": [
+                        {
+                            "fingerprint": "2589 45E5 C556 7B4D B36C  3E28 A64B 5235 356E 16D1"
+                        }
+                    ],
+                    "matrix": "@prince213:matrix.org",
+                    "name": "Sizhe Zhao"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/di/diegopetrucci-pi-fast/package.nix",
+                "line": 34
+            },
+            "name": "diegopetrucci-pi-fast-0.1.16",
+            "nonTeamMaintainers": [
+                {
+                    "email": "prc.zhao@outlook.com",
+                    "github": "Prince213",
+                    "githubId": 25235514,
+                    "keys": [
+                        {
+                            "fingerprint": "2589 45E5 C556 7B4D B36C  3E28 A64B 5235 356E 16D1"
+                        }
+                    ],
+                    "matrix": "@prince213:matrix.org",
+                    "name": "Sizhe Zhao"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/di/diegopetrucci-pi-fast/package.nix#L30",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "diegopetrucci-pi-fast-0.1.16",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "diegopetrucci-pi-fast",
+        "system": "x86_64-linux",
+        "version": "0.1.16",
+        "_attr": "diegopetrucci-pi-fast",
         "_repo": "prince213"
     },
     "nur.repos.prince213.gallant": {
@@ -943226,7 +943326,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/heartleo/zlib/releases/tag/v0.0.18",
+            "changelog": "https://github.com/heartleo/zlib/releases/tag/v0.0.19",
             "description": "Command-line client for Z-Library",
             "homepage": "https://github.com/heartleo/zlib",
             "identifiers": {
@@ -943271,7 +943371,7 @@
             },
             "mainProgram": "zlib",
             "maintainers": [],
-            "name": "zlib-cli-0.0.18",
+            "name": "zlib-cli-0.0.19",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -943368,14 +943468,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "zlib-cli-0.0.18",
+        "name": "zlib-cli-0.0.19",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "zlib-cli",
         "system": "x86_64-linux",
-        "version": "0.0.18",
+        "version": "0.0.19",
         "_attr": "zlib-cli",
         "_repo": "silicalet"
     },
