@@ -192328,14 +192328,50 @@
             },
             "insecure": false,
             "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Apache License 2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "asl20",
-                "spdxId": "Apache-2.0",
-                "url": "https://spdx.org/licenses/Apache-2.0.html"
+                "licenseType": "compound",
+                "licenses": [
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "Apache License 2.0",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "asl20",
+                        "spdxId": "Apache-2.0",
+                        "url": "https://spdx.org/licenses/Apache-2.0.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "bsd3",
+                        "spdxId": "BSD-3-Clause",
+                        "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "MIT License",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "mit",
+                        "spdxId": "MIT",
+                        "url": "https://spdx.org/licenses/MIT.html"
+                    },
+                    {
+                        "deprecated": false,
+                        "free": true,
+                        "fullName": "Unicode License v3",
+                        "licenseType": "simple",
+                        "redistributable": true,
+                        "shortName": "unicode-30",
+                        "spdxId": "Unicode-3.0",
+                        "url": "https://spdx.org/licenses/Unicode-3.0.html"
+                    }
+                ],
+                "operator": "AND"
             },
             "maintainers": [
                 {
@@ -192349,9 +192385,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/liblhdcv5/package.nix",
-                "line": 47
+                "line": 62
             },
-            "name": "liblhdcv5-0.1.1",
+            "name": "liblhdcv5-0.2.1",
             "nonTeamMaintainers": [
                 {
                     "email": "ccicnce113424@gmail.com",
@@ -192390,19 +192426,21 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/liblhdcv5/package.nix#L44",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/liblhdcv5/package.nix#L52",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "liblhdcv5-0.1.1",
+        "name": "liblhdcv5-0.2.1",
         "outputName": "out",
         "outputs": {
+            "dev": null,
+            "doc": null,
             "out": null
         },
         "pname": "liblhdcv5",
         "system": "x86_64-linux",
-        "version": "0.1.1",
+        "version": "0.2.1",
         "_attr": "liblhdcv5",
         "_repo": "ccicnce113424"
     },
@@ -259919,7 +259957,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.12.0",
+            "changelog": "https://github.com/ardia-browser/plugins/releases/tag/cli-v0.12.1",
             "description": "Command-line interface for driving Ardia browser",
             "homepage": "https://ardia.dev/cli/",
             "identifiers": {
@@ -259964,7 +260002,7 @@
             },
             "mainProgram": "ardia",
             "maintainers": [],
-            "name": "ardia-cli-0.12.0",
+            "name": "ardia-cli-0.12.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -259990,14 +260028,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ardia-cli-0.12.0",
+        "name": "ardia-cli-0.12.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ardia-cli",
         "system": "x86_64-linux",
-        "version": "0.12.0",
+        "version": "0.12.1",
         "_attr": "ardia-cli",
         "_repo": "davinci42"
     },
@@ -260333,7 +260371,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7145",
+            "name": "magpie-0.1.7173",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -260359,14 +260397,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7145",
+        "name": "magpie-0.1.7173",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7145",
+        "version": "0.1.7173",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
