@@ -206824,7 +206824,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/gpu-unlock/default.nix",
                 "line": 47
             },
-            "name": "gpu-unlock-1.1.1-unstable-2026-10-26",
+            "name": "gpu-unlock-1.1.1-unstable-2026-12-22",
             "nonTeamMaintainers": [
                 {
                     "email": "codgician@outlook.com",
@@ -206873,14 +206873,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gpu-unlock-1.1.1-unstable-2026-10-26",
+        "name": "gpu-unlock-1.1.1-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gpu-unlock",
         "system": "x86_64-linux",
-        "version": "1.1.1-unstable-2026-10-26",
+        "version": "1.1.1-unstable-2026-12-22",
         "_attr": "gpu-unlock",
         "_repo": "codgician"
     },
@@ -206953,7 +206953,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/gpu-unlock-firmware/default.nix",
                 "line": 74
             },
-            "name": "gpu-unlock-firmware-1.1.1-unstable-2026-10-26",
+            "name": "gpu-unlock-firmware-1.1.1-unstable-2026-12-22",
             "nonTeamMaintainers": [
                 {
                     "email": "codgician@outlook.com",
@@ -207006,14 +207006,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gpu-unlock-firmware-1.1.1-unstable-2026-10-26",
+        "name": "gpu-unlock-firmware-1.1.1-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gpu-unlock-firmware",
         "system": "x86_64-linux",
-        "version": "1.1.1-unstable-2026-10-26",
+        "version": "1.1.1-unstable-2026-12-22",
         "_attr": "gpu-unlock-firmware",
         "_repo": "codgician"
     },
@@ -207989,7 +207989,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/nvidia-linux-vbios-vix-loader/default.nix",
                 "line": 70
             },
-            "name": "nvidia-linux-vbios-vix-loader-0-unstable-2026-12-13",
+            "name": "nvidia-linux-vbios-vix-loader-0-unstable-2026-12-20",
             "nonTeamMaintainers": [
                 {
                     "email": "codgician@outlook.com",
@@ -208038,7 +208038,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nvidia-linux-vbios-vix-loader-0-unstable-2026-12-13",
+        "name": "nvidia-linux-vbios-vix-loader-0-unstable-2026-12-20",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -208046,7 +208046,7 @@
         },
         "pname": "nvidia-linux-vbios-vix-loader",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-13",
+        "version": "0-unstable-2026-12-20",
         "_attr": "nvidia-linux-vbios-vix-loader",
         "_repo": "codgician"
     },
@@ -844935,6 +844935,89 @@
         "version": "19.8.11",
         "_attr": "omp",
         "_repo": "sakuraba07"
+    },
+    "nur.repos.sarperarikan.accessimind-reader-preview": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Linux screen reader with speech, braille and TouchWiz navigation",
+            "homepage": "https://github.com/sarperarikan/AccessiMind-OS",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "accessimind-reader-preview",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "accessimind-reader-preview",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "mainProgram": "accessimind-reader-preview",
+            "maintainers": [],
+            "name": "accessimind-reader-preview-1.1.4",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sarperarikan/pkgs/accessimind-reader-preview/default.nix#L33",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "accessimind-reader-preview-1.1.4",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "accessimind-reader-preview",
+        "system": "x86_64-linux",
+        "version": "1.1.4",
+        "_attr": "accessimind-reader-preview",
+        "_repo": "sarperarikan"
     },
     "nur.repos.sebrut.autotheme": {
         "meta": {
