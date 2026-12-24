@@ -260117,7 +260117,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7469",
+            "name": "magpie-0.1.7506",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -260143,14 +260143,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7469",
+        "name": "magpie-0.1.7506",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7469",
+        "version": "0.1.7506",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -384737,6 +384737,69 @@
         "version": "0.1.12",
         "_attr": "ugdb",
         "_repo": "kuflierl"
+    },
+    "nur.repos.kugland.alpine-recovery": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Alpine recovery system in a unified kernel image",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "maintainers": [],
+            "name": "alpine-recovery-3.25.1",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/alpine-recovery/default.nix#L256",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "alpine-recovery-3.25.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "alpine-recovery",
+        "system": "x86_64-linux",
+        "version": "3.25.1",
+        "_attr": "alpine-recovery",
+        "_repo": "kugland"
     },
     "nur.repos.kugland.auditok": {
         "meta": {
