@@ -8473,7 +8473,7 @@
                 "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
             },
             "maintainers": [],
-            "name": "josm-plugin-build-env-19700-36540",
+            "name": "josm-plugin-build-env-19700-36541",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -8483,14 +8483,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "josm-plugin-build-env-19700-36540",
+        "name": "josm-plugin-build-env-19700-36541",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "josm-plugin-build-env",
         "system": "x86_64-linux",
-        "version": "19700-36540",
+        "version": "19700-36541",
         "_attr": "josm-plugin-build-env",
         "_repo": "AndrewKvalheim"
     },
@@ -261863,7 +261863,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7622",
+            "name": "magpie-0.1.7657",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -261889,14 +261889,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7622",
+        "name": "magpie-0.1.7657",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7622",
+        "version": "0.1.7657",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -595548,6 +595548,903 @@
         "system": "x86_64-linux",
         "version": "6.6",
         "_attr": "libva-v4l2-request",
+        "_repo": "nikpkgs"
+    },
+    "nur.repos.nikpkgs.linux-tvbox-sbc-patched": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [],
+            "branch": "7.4",
+            "broken": false,
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "homepage": "https://www.kernel.org/",
+            "identifiers": {
+                "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "o",
+                    "product": "linux_kernel",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*",
+                    "update": "*",
+                    "vendor": "linux",
+                    "version": "7.4"
+                },
+                "possibleCPEs": [
+                    {
+                        "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                        "cpeParts": {
+                            "edition": "*",
+                            "language": "*",
+                            "other": "*",
+                            "part": "o",
+                            "product": "linux_kernel",
+                            "sw_edition": "*",
+                            "target_hw": "*",
+                            "target_sw": "*",
+                            "update": "*",
+                            "vendor": "linux",
+                            "version": "7.4"
+                        }
+                    }
+                ],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "o",
+                        "product": "linux_kernel",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*",
+                        "update": "*",
+                        "vendor": "linux",
+                        "version": "7.4"
+                    },
+                    "possibleCPEs": [
+                        {
+                            "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                            "cpeParts": {
+                                "edition": "*",
+                                "language": "*",
+                                "other": "*",
+                                "part": "o",
+                                "product": "linux_kernel",
+                                "sw_edition": "*",
+                                "target_hw": "*",
+                                "target_sw": "*",
+                                "update": "*",
+                                "vendor": "linux",
+                                "version": "7.4"
+                            }
+                        }
+                    ],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "maintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                },
+                {
+                    "email": "maximilian@mbosch.me",
+                    "github": "Ma27",
+                    "githubId": 6025220,
+                    "matrix": "@ma27:nicht-so.sexy",
+                    "name": "Maximilian Bosch"
+                },
+                {
+                    "email": "hi@alyssa.is",
+                    "github": "alyssais",
+                    "githubId": 2768870,
+                    "keys": [
+                        {
+                            "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                        }
+                    ],
+                    "matrix": "@qyliss:fairydust.space",
+                    "name": "Alyssa Ross"
+                },
+                {
+                    "email": "me@0upti.me",
+                    "github": "K900",
+                    "githubId": 386765,
+                    "matrix": "@k900:0upti.me",
+                    "name": "Ilya K."
+                },
+                {
+                    "github": "zowoq",
+                    "githubId": 59103226,
+                    "name": "zowoq"
+                },
+                {
+                    "email": "balsoft75@gmail.com",
+                    "github": "balsoft",
+                    "githubId": 18467667,
+                    "name": "Alexander Bantyev"
+                },
+                {
+                    "email": "andreas@rammhold.de",
+                    "github": "andir",
+                    "githubId": 638836,
+                    "name": "Andreas Rammhold"
+                },
+                {
+                    "email": "pyrox@pyrox.dev",
+                    "github": "pyrox0",
+                    "githubId": 35778371,
+                    "keys": [
+                        {
+                            "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                        }
+                    ],
+                    "matrix": "@pyrox:pyrox.dev",
+                    "name": "Pyrox"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 614
+            },
+            "name": "linux-7.4",
+            "nonTeamMaintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nikp123/nur-packages/blob/HEAD/pkgs/os-specific/linux/kernel/mainline.nix#L34",
+            "problems": {},
+            "teams": [
+                {
+                    "github": "linux-kernel",
+                    "githubId": 13371617,
+                    "githubMaintainers": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        },
+                        {
+                            "email": "me@0upti.me",
+                            "github": "K900",
+                            "githubId": 386765,
+                            "matrix": "@k900:0upti.me",
+                            "name": "Ilya K."
+                        },
+                        {
+                            "github": "zowoq",
+                            "githubId": 59103226,
+                            "name": "zowoq"
+                        }
+                    ],
+                    "scope": "Maintain the Linux kernel",
+                    "shortName": "Linux kernel"
+                },
+                {
+                    "github": "security-review",
+                    "githubId": 16430758,
+                    "githubMaintainers": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        },
+                        {
+                            "email": "andreas@rammhold.de",
+                            "github": "andir",
+                            "githubId": 638836,
+                            "name": "Andreas Rammhold"
+                        },
+                        {
+                            "email": "pyrox@pyrox.dev",
+                            "github": "pyrox0",
+                            "githubId": 35778371,
+                            "keys": [
+                                {
+                                    "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                                }
+                            ],
+                            "matrix": "@pyrox:pyrox.dev",
+                            "name": "Pyrox"
+                        }
+                    ],
+                    "scope": "Reviews changes to core packages for Nixpkgs security vulnerabilities: https://github.com/NixOS/nixpkgs/issues/494349",
+                    "shortName": "Security review"
+                }
+            ],
+            "teamsPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 615
+            },
+            "timeout": 14400,
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "linux-aarch64-unknown-linux-gnu-7.4",
+        "outputName": "out",
+        "outputs": {
+            "dev": null,
+            "modules": null,
+            "out": null
+        },
+        "pname": "linux-aarch64-unknown-linux-gnu",
+        "system": "x86_64-linux",
+        "version": "7.4",
+        "_attr": "linux-tvbox-sbc-patched",
+        "_repo": "nikpkgs"
+    },
+    "nur.repos.nikpkgs.linux-tvbox-sbc-patched-dev": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [],
+            "branch": "7.4",
+            "broken": false,
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "homepage": "https://www.kernel.org/",
+            "identifiers": {
+                "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "o",
+                    "product": "linux_kernel",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*",
+                    "update": "*",
+                    "vendor": "linux",
+                    "version": "7.4"
+                },
+                "possibleCPEs": [
+                    {
+                        "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                        "cpeParts": {
+                            "edition": "*",
+                            "language": "*",
+                            "other": "*",
+                            "part": "o",
+                            "product": "linux_kernel",
+                            "sw_edition": "*",
+                            "target_hw": "*",
+                            "target_sw": "*",
+                            "update": "*",
+                            "vendor": "linux",
+                            "version": "7.4"
+                        }
+                    }
+                ],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "o",
+                        "product": "linux_kernel",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*",
+                        "update": "*",
+                        "vendor": "linux",
+                        "version": "7.4"
+                    },
+                    "possibleCPEs": [
+                        {
+                            "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                            "cpeParts": {
+                                "edition": "*",
+                                "language": "*",
+                                "other": "*",
+                                "part": "o",
+                                "product": "linux_kernel",
+                                "sw_edition": "*",
+                                "target_hw": "*",
+                                "target_sw": "*",
+                                "update": "*",
+                                "vendor": "linux",
+                                "version": "7.4"
+                            }
+                        }
+                    ],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "maintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                },
+                {
+                    "email": "maximilian@mbosch.me",
+                    "github": "Ma27",
+                    "githubId": 6025220,
+                    "matrix": "@ma27:nicht-so.sexy",
+                    "name": "Maximilian Bosch"
+                },
+                {
+                    "email": "hi@alyssa.is",
+                    "github": "alyssais",
+                    "githubId": 2768870,
+                    "keys": [
+                        {
+                            "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                        }
+                    ],
+                    "matrix": "@qyliss:fairydust.space",
+                    "name": "Alyssa Ross"
+                },
+                {
+                    "email": "me@0upti.me",
+                    "github": "K900",
+                    "githubId": 386765,
+                    "matrix": "@k900:0upti.me",
+                    "name": "Ilya K."
+                },
+                {
+                    "github": "zowoq",
+                    "githubId": 59103226,
+                    "name": "zowoq"
+                },
+                {
+                    "email": "balsoft75@gmail.com",
+                    "github": "balsoft",
+                    "githubId": 18467667,
+                    "name": "Alexander Bantyev"
+                },
+                {
+                    "email": "andreas@rammhold.de",
+                    "github": "andir",
+                    "githubId": 638836,
+                    "name": "Andreas Rammhold"
+                },
+                {
+                    "email": "pyrox@pyrox.dev",
+                    "github": "pyrox0",
+                    "githubId": 35778371,
+                    "keys": [
+                        {
+                            "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                        }
+                    ],
+                    "matrix": "@pyrox:pyrox.dev",
+                    "name": "Pyrox"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 614
+            },
+            "name": "linux-7.4",
+            "nonTeamMaintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nikp123/nur-packages/blob/HEAD/pkgs/os-specific/linux/kernel/mainline.nix#L34",
+            "problems": {},
+            "teams": [
+                {
+                    "github": "linux-kernel",
+                    "githubId": 13371617,
+                    "githubMaintainers": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        },
+                        {
+                            "email": "me@0upti.me",
+                            "github": "K900",
+                            "githubId": 386765,
+                            "matrix": "@k900:0upti.me",
+                            "name": "Ilya K."
+                        },
+                        {
+                            "github": "zowoq",
+                            "githubId": 59103226,
+                            "name": "zowoq"
+                        }
+                    ],
+                    "scope": "Maintain the Linux kernel",
+                    "shortName": "Linux kernel"
+                },
+                {
+                    "github": "security-review",
+                    "githubId": 16430758,
+                    "githubMaintainers": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        },
+                        {
+                            "email": "andreas@rammhold.de",
+                            "github": "andir",
+                            "githubId": 638836,
+                            "name": "Andreas Rammhold"
+                        },
+                        {
+                            "email": "pyrox@pyrox.dev",
+                            "github": "pyrox0",
+                            "githubId": 35778371,
+                            "keys": [
+                                {
+                                    "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                                }
+                            ],
+                            "matrix": "@pyrox:pyrox.dev",
+                            "name": "Pyrox"
+                        }
+                    ],
+                    "scope": "Reviews changes to core packages for Nixpkgs security vulnerabilities: https://github.com/NixOS/nixpkgs/issues/494349",
+                    "shortName": "Security review"
+                }
+            ],
+            "teamsPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 615
+            },
+            "timeout": 14400,
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "linux-aarch64-unknown-linux-gnu-7.4",
+        "outputName": "dev",
+        "outputs": {
+            "dev": null,
+            "modules": null,
+            "out": null
+        },
+        "pname": "linux-aarch64-unknown-linux-gnu",
+        "system": "x86_64-linux",
+        "version": "7.4",
+        "_attr": "linux-tvbox-sbc-patched-dev",
+        "_repo": "nikpkgs"
+    },
+    "nur.repos.nikpkgs.linux-tvbox-sbc-patched-modules": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [],
+            "branch": "7.4",
+            "broken": false,
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "homepage": "https://www.kernel.org/",
+            "identifiers": {
+                "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "o",
+                    "product": "linux_kernel",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*",
+                    "update": "*",
+                    "vendor": "linux",
+                    "version": "7.4"
+                },
+                "possibleCPEs": [
+                    {
+                        "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                        "cpeParts": {
+                            "edition": "*",
+                            "language": "*",
+                            "other": "*",
+                            "part": "o",
+                            "product": "linux_kernel",
+                            "sw_edition": "*",
+                            "target_hw": "*",
+                            "target_sw": "*",
+                            "update": "*",
+                            "vendor": "linux",
+                            "version": "7.4"
+                        }
+                    }
+                ],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "o",
+                        "product": "linux_kernel",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*",
+                        "update": "*",
+                        "vendor": "linux",
+                        "version": "7.4"
+                    },
+                    "possibleCPEs": [
+                        {
+                            "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
+                            "cpeParts": {
+                                "edition": "*",
+                                "language": "*",
+                                "other": "*",
+                                "part": "o",
+                                "product": "linux_kernel",
+                                "sw_edition": "*",
+                                "target_hw": "*",
+                                "target_sw": "*",
+                                "update": "*",
+                                "vendor": "linux",
+                                "version": "7.4"
+                            }
+                        }
+                    ],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "maintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                },
+                {
+                    "email": "maximilian@mbosch.me",
+                    "github": "Ma27",
+                    "githubId": 6025220,
+                    "matrix": "@ma27:nicht-so.sexy",
+                    "name": "Maximilian Bosch"
+                },
+                {
+                    "email": "hi@alyssa.is",
+                    "github": "alyssais",
+                    "githubId": 2768870,
+                    "keys": [
+                        {
+                            "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                        }
+                    ],
+                    "matrix": "@qyliss:fairydust.space",
+                    "name": "Alyssa Ross"
+                },
+                {
+                    "email": "me@0upti.me",
+                    "github": "K900",
+                    "githubId": 386765,
+                    "matrix": "@k900:0upti.me",
+                    "name": "Ilya K."
+                },
+                {
+                    "github": "zowoq",
+                    "githubId": 59103226,
+                    "name": "zowoq"
+                },
+                {
+                    "email": "balsoft75@gmail.com",
+                    "github": "balsoft",
+                    "githubId": 18467667,
+                    "name": "Alexander Bantyev"
+                },
+                {
+                    "email": "andreas@rammhold.de",
+                    "github": "andir",
+                    "githubId": 638836,
+                    "name": "Andreas Rammhold"
+                },
+                {
+                    "email": "pyrox@pyrox.dev",
+                    "github": "pyrox0",
+                    "githubId": 35778371,
+                    "keys": [
+                        {
+                            "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                        }
+                    ],
+                    "matrix": "@pyrox:pyrox.dev",
+                    "name": "Pyrox"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 614
+            },
+            "name": "linux-7.4",
+            "nonTeamMaintainers": [
+                {
+                    "email": "aseipp@pobox.com",
+                    "github": "thoughtpolice",
+                    "githubId": 3416,
+                    "name": "Austin Seipp"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nikp123/nur-packages/blob/HEAD/pkgs/os-specific/linux/kernel/mainline.nix#L34",
+            "problems": {},
+            "teams": [
+                {
+                    "github": "linux-kernel",
+                    "githubId": 13371617,
+                    "githubMaintainers": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "maximilian@mbosch.me",
+                            "github": "Ma27",
+                            "githubId": 6025220,
+                            "matrix": "@ma27:nicht-so.sexy",
+                            "name": "Maximilian Bosch"
+                        },
+                        {
+                            "email": "hi@alyssa.is",
+                            "github": "alyssais",
+                            "githubId": 2768870,
+                            "keys": [
+                                {
+                                    "fingerprint": "7573 56D7 79BB B888 773E  415E 736C CDF9 EF51 BD97"
+                                }
+                            ],
+                            "matrix": "@qyliss:fairydust.space",
+                            "name": "Alyssa Ross"
+                        },
+                        {
+                            "email": "me@0upti.me",
+                            "github": "K900",
+                            "githubId": 386765,
+                            "matrix": "@k900:0upti.me",
+                            "name": "Ilya K."
+                        },
+                        {
+                            "github": "zowoq",
+                            "githubId": 59103226,
+                            "name": "zowoq"
+                        }
+                    ],
+                    "scope": "Maintain the Linux kernel",
+                    "shortName": "Linux kernel"
+                },
+                {
+                    "github": "security-review",
+                    "githubId": 16430758,
+                    "githubMaintainers": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        },
+                        {
+                            "email": "andreas@rammhold.de",
+                            "github": "andir",
+                            "githubId": 638836,
+                            "name": "Andreas Rammhold"
+                        },
+                        {
+                            "email": "pyrox@pyrox.dev",
+                            "github": "pyrox0",
+                            "githubId": 35778371,
+                            "keys": [
+                                {
+                                    "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                                }
+                            ],
+                            "matrix": "@pyrox:pyrox.dev",
+                            "name": "Pyrox"
+                        }
+                    ],
+                    "scope": "Reviews changes to core packages for Nixpkgs security vulnerabilities: https://github.com/NixOS/nixpkgs/issues/494349",
+                    "shortName": "Security review"
+                }
+            ],
+            "teamsPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/os-specific/linux/kernel/build.nix",
+                "line": 615
+            },
+            "timeout": 14400,
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "linux-aarch64-unknown-linux-gnu-7.4",
+        "outputName": "modules",
+        "outputs": {
+            "dev": null,
+            "modules": null,
+            "out": null
+        },
+        "pname": "linux-aarch64-unknown-linux-gnu",
+        "system": "x86_64-linux",
+        "version": "7.4",
+        "_attr": "linux-tvbox-sbc-patched-modules",
         "_repo": "nikpkgs"
     },
     "nur.repos.nikpkgs.llama-cpp-vulkan-prism": {
@@ -994992,6 +995889,138 @@
         "_attr": "kvtiles",
         "_repo": "sikmir"
     },
+    "nur.repos.sikmir.l0ed": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Level0 for the terminal",
+            "homepage": "https://github.com/sikmir/l0ed",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "l0ed",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "l0ed",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "ISC License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "isc",
+                "spdxId": "ISC",
+                "url": "https://spdx.org/licenses/ISC.html"
+            },
+            "mainProgram": "l0ed",
+            "maintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/l0/l0ed/package.nix",
+                "line": 32
+            },
+            "name": "l0ed-0.1.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sikmir/pkgs/by-name/l0/l0ed/package.nix#L28",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "l0ed-0.1.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "l0ed",
+        "system": "x86_64-linux",
+        "version": "0.1.0",
+        "_attr": "l0ed",
+        "_repo": "sikmir"
+    },
     "nur.repos.sikmir.lacc": {
         "meta": {
             "available": true,
@@ -1058557,9 +1059586,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/srcres258/pkgs/pi-furry-partner-hd/default.nix",
-                "line": 143
+                "line": 153
             },
-            "name": "pi-furry-partner-hd-2.5.6",
+            "name": "pi-furry-partner-hd-2.5.7",
             "nonTeamMaintainers": [
                 {
                     "email": "xianfengting221@163.com",
@@ -1058582,12 +1059611,12 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/srcres258/pkgs/pi-furry-partner-hd/default.nix#L137",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/srcres258/pkgs/pi-furry-partner-hd/default.nix#L147",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-furry-partner-hd-2.5.6",
+        "name": "pi-furry-partner-hd-2.5.7",
         "outputName": "out",
         "outputs": {
             "bundle": null,
@@ -1058595,7 +1059624,7 @@
         },
         "pname": "pi-furry-partner-hd",
         "system": "x86_64-linux",
-        "version": "2.5.6",
+        "version": "2.5.7",
         "_attr": "pi-furry-partner-hd",
         "_repo": "srcres258"
     },
