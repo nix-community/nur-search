@@ -434518,22 +434518,11 @@
         "_attr": "tauritavern",
         "_repo": "merrkry"
     },
-    "nur.repos.merrkry.vite-plus": {
+    "nur.repos.merrkry.vite-plus-bin": {
         "meta": {
             "available": true,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
-                    },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
-                }
-            ],
             "broken": false,
-            "changelog": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.3.0",
+            "changelog": "https://github.com/voidzero-dev/vite-plus/releases/tag/v1.12.0",
             "description": "Unified toolchain and entry point for web development",
             "homepage": "https://github.com/voidzero-dev/vite-plus",
             "identifiers": {
@@ -434542,7 +434531,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "vite-plus",
+                    "product": "vite-plus-bin",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -434556,7 +434545,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "vite-plus",
+                        "product": "vite-plus-bin",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -434587,10 +434576,10 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/vite-plus/default.nix",
-                "line": 302
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/merrkry/pkgs/vite-plus-bin/default.nix",
+                "line": 96
             },
-            "name": "vite-plus-1.3.0",
+            "name": "vite-plus-bin-1.12.0",
             "nonTeamMaintainers": [
                 {
                     "email": "merrkry@tsubasa.moe",
@@ -434605,13 +434594,9 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/merrkry/pkgs/vite-plus/default.nix#L298",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/merrkry/pkgs/vite-plus-bin/default.nix#L92",
             "problems": {},
             "sourceProvenance": [
-                {
-                    "isSource": true,
-                    "shortName": "fromSource"
-                },
                 {
                     "isSource": false,
                     "shortName": "binaryNativeCode"
@@ -434620,15 +434605,15 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vite-plus-1.3.0",
+        "name": "vite-plus-bin-1.12.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "vite-plus",
+        "pname": "vite-plus-bin",
         "system": "x86_64-linux",
-        "version": "1.3.0",
-        "_attr": "vite-plus",
+        "version": "1.12.0",
+        "_attr": "vite-plus-bin",
         "_repo": "merrkry"
     },
     "nur.repos.merrkry.yaasm": {
