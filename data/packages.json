@@ -87027,7 +87027,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/af-nur/pkgs/chatgpt/default.nix",
                 "line": 106
             },
-            "name": "chatgpt-26.1212.42035",
+            "name": "chatgpt-26.1218.51550",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -87052,14 +87052,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1212.42035",
+        "name": "chatgpt-26.1218.51550",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1212.42035",
+        "version": "26.1218.51550",
         "_attr": "chatgpt",
         "_repo": "af-nur"
     },
@@ -87114,7 +87114,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/af-nur/pkgs/chatgpt/default.nix",
                 "line": 106
             },
-            "name": "chatgpt-26.1212.42035",
+            "name": "chatgpt-26.1218.51550",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -87139,14 +87139,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-wayland-26.1212.42035",
+        "name": "chatgpt-wayland-26.1218.51550",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt-wayland",
         "system": "x86_64-linux",
-        "version": "26.1212.42035",
+        "version": "26.1218.51550",
         "_attr": "chatgpt-wayland",
         "_repo": "af-nur"
     },
@@ -88370,7 +88370,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.36",
+            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.46",
             "description": "LinuxQQ Wayland fix launcher and LD_PRELOAD shims, from the upstream prebuilt release",
             "homepage": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix",
             "identifiers": {
@@ -88416,7 +88416,7 @@
             "longDescription": "The upstream prebuilt release of linuxqq-wayland-fix: launcher, the four\ncompiled LD_PRELOAD shims, the desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") and the\ndocs, extracted from the release Debian package and patched to run from\nthe Nix store. It is the prebuilt counterpart of `qq-wayland-fix-launcher`,\nwhich compiles the same launcher and shims from the tracked git revision;\nupstream publishes no release containing a patched QQ, so this package\nships no `qq` wrapper either.\n\nQQ itself is not part of the release and must be installed separately:\nQQ_WAYLAND_FIX_QQ is seeded with the packaged `qq` wrapper and can still\nbe overridden, otherwise the launcher falls back to a `linuxqq` command in\nPATH and /opt/QQ/qq. The launcher carries the same NixOS adaptations as the\nsource package: the interactive bash, the PATH of helper tools, the\npipewire/libva/opengl-driver library paths, the EGL/Vulkan hints and the\nstore-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT overrides the installed QQ\nroot used by diagnostics; newer launchers still prefer a running QQ's\nexecutable and resources. Upstream publishes no aarch64 asset, so this\npackage is x86_64-linux only.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-bin-0.2.36",
+            "name": "linuxqq-wayland-fix-bin-0.2.46",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -88440,14 +88440,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-bin-0.2.36",
+        "name": "linuxqq-wayland-fix-bin-0.2.46",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-bin",
         "system": "x86_64-linux",
-        "version": "0.2.36",
+        "version": "0.2.46",
         "_attr": "qq-wayland-fix-bin",
         "_repo": "af-nur"
     },
@@ -88500,7 +88500,7 @@
             "longDescription": "Ships the upstream launcher and desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") to\ninject the fix into a separately installed QQ -- the `qq` package, a\ndistro linuxqq or an AppImage -- instead of replacing QQ's own launcher\nas the `qq-wayland-fix` package does. QQ is located through the\ndocumented QQ_WAYLAND_FIX_QQ override (seeded with the packaged `qq`\nwrapper, still overridable), then a `linuxqq` command in PATH, then\n/opt/QQ/qq; the four LD_PRELOAD shims are shared with `qq-wayland-fix`.\n\nThe launcher keeps the upstream tools: `--doctor` checks the environment\nand whether the running QQ still matches the shims, `--version`, the\nQQ_WAYLAND_FIX_ANGLE backend switch (auto/vulkan/swiftshader/off) and the\nQQ_*_DISABLE troubleshooting switches. It logs to\n$XDG_RUNTIME_DIR/linuxqq-wayland-fix.log and preserves QQ crash records\nunder ~/.cache/linuxqq-wayland-fix/crash. The installed script carries the\nNixOS adaptations upstream's packaging needs: the interactive bash, the\nPATH of helper tools, the pipewire/libva/opengl-driver library paths, the\nEGL/Vulkan hints and the store-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT\noverrides the installed QQ root used by diagnostics; newer launchers\nstill prefer the executable and resources of a running QQ process.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-15",
+            "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-26",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -88519,14 +88519,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-15",
+        "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-launcher",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-15",
+        "version": "0-unstable-2026-12-26",
         "_attr": "qq-wayland-fix-launcher",
         "_repo": "af-nur"
     },
@@ -88714,7 +88714,7 @@
                 "fullName": "RikkaHub Segmented Dual License",
                 "redistributable": true,
                 "shortName": "rikkahub-segmented-dual",
-                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v6/LICENSE"
+                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v9/LICENSE"
             },
             "mainProgram": "rikkahub-pc",
             "maintainers": [],
@@ -88811,11 +88811,11 @@
                 "fullName": "RikkaHub Segmented Dual License",
                 "redistributable": true,
                 "shortName": "rikkahub-segmented-dual",
-                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v6/LICENSE"
+                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v9/LICENSE"
             },
             "mainProgram": "rikkahub-pc",
             "maintainers": [],
-            "name": "rikkahub-desktop-bin-2.0.0-preview-v6",
+            "name": "rikkahub-desktop-bin-2.0.0-preview-v9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -88839,14 +88839,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "rikkahub-desktop-bin-2.0.0-preview-v6",
+        "name": "rikkahub-desktop-bin-2.0.0-preview-v9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rikkahub-desktop-bin",
         "system": "x86_64-linux",
-        "version": "2.0.0-preview-v6",
+        "version": "2.0.0-preview-v9",
         "_attr": "rikkahub-desktop-bin",
         "_repo": "af-nur"
     },
@@ -88909,7 +88909,7 @@
             },
             "mainProgram": "wl-longshot",
             "maintainers": [],
-            "name": "wl-longshot-0-unstable-2026-10-23",
+            "name": "wl-longshot-0-unstable-2026-12-22",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -88945,14 +88945,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "wl-longshot-0-unstable-2026-10-23",
+        "name": "wl-longshot-0-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "wl-longshot",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-10-23",
+        "version": "0-unstable-2026-12-22",
         "_attr": "wl-longshot",
         "_repo": "af-nur"
     },
@@ -271697,7 +271697,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/dslt/pkgs/chatgpt/default.nix",
                 "line": 106
             },
-            "name": "chatgpt-26.1212.42035",
+            "name": "chatgpt-26.1218.51550",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -271722,14 +271722,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1212.42035",
+        "name": "chatgpt-26.1218.51550",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1212.42035",
+        "version": "26.1218.51550",
         "_attr": "chatgpt",
         "_repo": "dslt"
     },
@@ -271784,7 +271784,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/dslt/pkgs/chatgpt/default.nix",
                 "line": 106
             },
-            "name": "chatgpt-26.1212.42035",
+            "name": "chatgpt-26.1218.51550",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -271809,14 +271809,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-wayland-26.1212.42035",
+        "name": "chatgpt-wayland-26.1218.51550",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt-wayland",
         "system": "x86_64-linux",
-        "version": "26.1212.42035",
+        "version": "26.1218.51550",
         "_attr": "chatgpt-wayland",
         "_repo": "dslt"
     },
@@ -273040,7 +273040,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.36",
+            "changelog": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix/releases/tag/v0.2.46",
             "description": "LinuxQQ Wayland fix launcher and LD_PRELOAD shims, from the upstream prebuilt release",
             "homepage": "https://github.com/SHORiN-KiWATA/linuxqq-wayland-fix",
             "identifiers": {
@@ -273086,7 +273086,7 @@
             "longDescription": "The upstream prebuilt release of linuxqq-wayland-fix: launcher, the four\ncompiled LD_PRELOAD shims, the desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") and the\ndocs, extracted from the release Debian package and patched to run from\nthe Nix store. It is the prebuilt counterpart of `qq-wayland-fix-launcher`,\nwhich compiles the same launcher and shims from the tracked git revision;\nupstream publishes no release containing a patched QQ, so this package\nships no `qq` wrapper either.\n\nQQ itself is not part of the release and must be installed separately:\nQQ_WAYLAND_FIX_QQ is seeded with the packaged `qq` wrapper and can still\nbe overridden, otherwise the launcher falls back to a `linuxqq` command in\nPATH and /opt/QQ/qq. The launcher carries the same NixOS adaptations as the\nsource package: the interactive bash, the PATH of helper tools, the\npipewire/libva/opengl-driver library paths, the EGL/Vulkan hints and the\nstore-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT overrides the installed QQ\nroot used by diagnostics; newer launchers still prefer a running QQ's\nexecutable and resources. Upstream publishes no aarch64 asset, so this\npackage is x86_64-linux only.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-bin-0.2.36",
+            "name": "linuxqq-wayland-fix-bin-0.2.46",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -273110,14 +273110,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-bin-0.2.36",
+        "name": "linuxqq-wayland-fix-bin-0.2.46",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-bin",
         "system": "x86_64-linux",
-        "version": "0.2.36",
+        "version": "0.2.46",
         "_attr": "qq-wayland-fix-bin",
         "_repo": "dslt"
     },
@@ -273170,7 +273170,7 @@
             "longDescription": "Ships the upstream launcher and desktop entry (\"QQ\uff08Wayland\u4fee\u590d\u7248\uff09\") to\ninject the fix into a separately installed QQ -- the `qq` package, a\ndistro linuxqq or an AppImage -- instead of replacing QQ's own launcher\nas the `qq-wayland-fix` package does. QQ is located through the\ndocumented QQ_WAYLAND_FIX_QQ override (seeded with the packaged `qq`\nwrapper, still overridable), then a `linuxqq` command in PATH, then\n/opt/QQ/qq; the four LD_PRELOAD shims are shared with `qq-wayland-fix`.\n\nThe launcher keeps the upstream tools: `--doctor` checks the environment\nand whether the running QQ still matches the shims, `--version`, the\nQQ_WAYLAND_FIX_ANGLE backend switch (auto/vulkan/swiftshader/off) and the\nQQ_*_DISABLE troubleshooting switches. It logs to\n$XDG_RUNTIME_DIR/linuxqq-wayland-fix.log and preserves QQ crash records\nunder ~/.cache/linuxqq-wayland-fix/crash. The installed script carries the\nNixOS adaptations upstream's packaging needs: the interactive bash, the\nPATH of helper tools, the pipewire/libva/opengl-driver library paths, the\nEGL/Vulkan hints and the store-side QQ paths. QQ_WAYLAND_FIX_QQ_ROOT\noverrides the installed QQ root used by diagnostics; newer launchers\nstill prefer the executable and resources of a running QQ process.\n",
             "mainProgram": "linuxqq-wayland-fix",
             "maintainers": [],
-            "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-15",
+            "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-26",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -273189,14 +273189,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-15",
+        "name": "linuxqq-wayland-fix-launcher-0-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linuxqq-wayland-fix-launcher",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-15",
+        "version": "0-unstable-2026-12-26",
         "_attr": "qq-wayland-fix-launcher",
         "_repo": "dslt"
     },
@@ -273384,7 +273384,7 @@
                 "fullName": "RikkaHub Segmented Dual License",
                 "redistributable": true,
                 "shortName": "rikkahub-segmented-dual",
-                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v6/LICENSE"
+                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v9/LICENSE"
             },
             "mainProgram": "rikkahub-pc",
             "maintainers": [],
@@ -273481,11 +273481,11 @@
                 "fullName": "RikkaHub Segmented Dual License",
                 "redistributable": true,
                 "shortName": "rikkahub-segmented-dual",
-                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v6/LICENSE"
+                "url": "https://github.com/yuh-G/rikkahub-desktop/blob/v2.0.0-preview-v9/LICENSE"
             },
             "mainProgram": "rikkahub-pc",
             "maintainers": [],
-            "name": "rikkahub-desktop-bin-2.0.0-preview-v6",
+            "name": "rikkahub-desktop-bin-2.0.0-preview-v9",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -273509,14 +273509,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "rikkahub-desktop-bin-2.0.0-preview-v6",
+        "name": "rikkahub-desktop-bin-2.0.0-preview-v9",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rikkahub-desktop-bin",
         "system": "x86_64-linux",
-        "version": "2.0.0-preview-v6",
+        "version": "2.0.0-preview-v9",
         "_attr": "rikkahub-desktop-bin",
         "_repo": "dslt"
     },
@@ -273579,7 +273579,7 @@
             },
             "mainProgram": "wl-longshot",
             "maintainers": [],
-            "name": "wl-longshot-0-unstable-2026-10-23",
+            "name": "wl-longshot-0-unstable-2026-12-22",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -273615,14 +273615,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "wl-longshot-0-unstable-2026-10-23",
+        "name": "wl-longshot-0-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "wl-longshot",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-10-23",
+        "version": "0-unstable-2026-12-22",
         "_attr": "wl-longshot",
         "_repo": "dslt"
     },
@@ -575291,7 +575291,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/badrisnarayanan/antigravity-claude-proxy/releases/tag/v3.2.4",
+            "changelog": "https://github.com/badrisnarayanan/antigravity-claude-proxy/releases/tag/v3.2.5",
             "description": "Proxy server to use Antigravity's Claude models with Claude Code CLI",
             "homepage": "https://github.com/badrisnarayanan/antigravity-claude-proxy",
             "identifiers": {
@@ -575354,7 +575354,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-claude-proxy/package.nix",
                 "line": 60
             },
-            "name": "antigravity-claude-proxy-3.2.4",
+            "name": "antigravity-claude-proxy-3.2.5",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -575400,14 +575400,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "antigravity-claude-proxy-3.2.4",
+        "name": "antigravity-claude-proxy-3.2.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-claude-proxy",
         "system": "x86_64-linux",
-        "version": "3.2.4",
+        "version": "3.2.5",
         "_attr": "antigravity-claude-proxy",
         "_repo": "moraxyc"
     },
@@ -576533,7 +576533,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.38",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -576610,7 +576610,7 @@
                 "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.37",
+            "name": "cliproxyapi-8.1.38",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -576679,14 +576679,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.37",
+        "name": "cliproxyapi-8.1.38",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.37",
+        "version": "8.1.38",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -576952,7 +576952,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/342b46cb2553f6590eb89cad15288071c7fc78f2",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/bdde7f6e9fa1783beae407ab9cf8d4e00dcc6501",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -577015,7 +577015,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 308
             },
-            "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-25",
+            "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-26",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -577065,14 +577065,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-25",
+        "name": "crossdesk-1.7.13-4-20261221-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.13-4-20261221-unstable-2026-12-25",
+        "version": "1.7.13-4-20261221-unstable-2026-12-26",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -579624,7 +579624,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.168",
+            "name": "magic-context-0.49.173",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -579670,14 +579670,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.168",
+        "name": "magic-context-0.49.173",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.168",
+        "version": "0.49.173",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -580261,7 +580261,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-25",
+            "name": "meta-rules-dat-2026-12-26",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -580284,7 +580284,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-25",
+        "name": "meta-rules-dat-2026-12-26",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -580296,7 +580296,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-25",
+        "version": "2026-12-26",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -583474,7 +583474,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.168",
+            "name": "pi-magic-context-0.49.173",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -583520,14 +583520,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.168",
+        "name": "pi-magic-context-0.49.173",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.168",
+        "version": "0.49.173",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -584097,7 +584097,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-processes/package.nix",
                 "line": 58
             },
-            "name": "pi-processes-0.14.1",
+            "name": "pi-processes-0.15.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -584120,14 +584120,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-processes-0.14.1",
+        "name": "pi-processes-0.15.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-processes",
         "system": "x86_64-linux",
-        "version": "0.14.1",
+        "version": "0.15.0",
         "_attr": "pi-processes",
         "_repo": "moraxyc"
     },
@@ -584197,7 +584197,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-remote-pi/package.nix",
                 "line": 102
             },
-            "name": "pi-remote-pi-0.7.0-unstable-2026-12-21",
+            "name": "pi-remote-pi-0.7.0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -584220,14 +584220,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-remote-pi-0.7.0-unstable-2026-12-21",
+        "name": "pi-remote-pi-0.7.0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-remote-pi",
         "system": "x86_64-linux",
-        "version": "0.7.0-unstable-2026-12-21",
+        "version": "0.7.0-unstable-2026-12-25",
         "_attr": "pi-remote-pi",
         "_repo": "moraxyc"
     },
@@ -585544,7 +585544,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/re/remote-pi-relay/package.nix",
                 "line": 32
             },
-            "name": "remote-pi-relay-0.3.1-unstable-2026-12-21",
+            "name": "remote-pi-relay-0.3.1-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -585603,14 +585603,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "remote-pi-relay-0.3.1-unstable-2026-12-21",
+        "name": "remote-pi-relay-0.3.1-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "remote-pi-relay",
         "system": "x86_64-linux",
-        "version": "0.3.1-unstable-2026-12-21",
+        "version": "0.3.1-unstable-2026-12-25",
         "_attr": "remote-pi-relay",
         "_repo": "moraxyc"
     },
@@ -587116,7 +587116,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.1",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.2",
             "description": "Open source unified LLM gateway",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
             "identifiers": {
@@ -587179,7 +587179,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 66
             },
-            "name": "tokenrouter-0.10.1",
+            "name": "tokenrouter-0.10.2",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -587234,14 +587234,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.10.1",
+        "name": "tokenrouter-0.10.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.10.1",
+        "version": "0.10.2",
         "_attr": "tokenrouter",
         "_repo": "moraxyc"
     },
@@ -587886,7 +587886,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/sinamics/ztnet/releases/tag/v0.8.9",
+            "changelog": "https://github.com/sinamics/ztnet/releases/tag/v0.8.10",
             "description": "Web interface for private ZeroTier controllers with multiuser and organization support",
             "homepage": "https://ztnet.network",
             "identifiers": {
@@ -587949,7 +587949,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/zt/ztnet/package.nix",
                 "line": 128
             },
-            "name": "ztnet-0.8.9",
+            "name": "ztnet-0.8.10",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -587995,14 +587995,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ztnet-0.8.9",
+        "name": "ztnet-0.8.10",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ztnet",
         "system": "x86_64-linux",
-        "version": "0.8.9",
+        "version": "0.8.10",
         "_attr": "ztnet",
         "_repo": "moraxyc"
     },
