@@ -73138,7 +73138,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/abszero/pkgs/v2/v2ray-rules-dat/package.nix",
                 "line": 69
             },
-            "name": "v2ray-rules-dat-202612250714",
+            "name": "v2ray-rules-dat-202612252203",
             "nonTeamMaintainers": [
                 {
                     "email": "weathercold.scr@proton.me",
@@ -73244,7 +73244,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-202612250714",
+        "name": "v2ray-rules-dat-202612252203",
         "outputName": "out",
         "outputs": {
             "geoip": null,
@@ -73253,7 +73253,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "202612250714",
+        "version": "202612252203",
         "_attr": "v2ray-rules-dat",
         "_repo": "abszero"
     },
@@ -261889,7 +261889,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7683",
+            "name": "magpie-0.1.7706",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -261915,14 +261915,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7683",
+        "name": "magpie-0.1.7706",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7683",
+        "version": "0.1.7706",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -262020,7 +262020,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://github.com/mobile-next/mobilecli/releases/tag/1.0.29",
+            "changelog": "https://github.com/mobile-next/mobilecli/releases/tag/1.0.30",
             "description": "Universal CLI for controlling iOS and Android devices",
             "homepage": "https://github.com/mobile-next/mobilecli",
             "identifiers": {
@@ -262065,7 +262065,7 @@
             },
             "mainProgram": "mobilecli",
             "maintainers": [],
-            "name": "mobilecli-1.0.29",
+            "name": "mobilecli-1.0.30",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -262091,14 +262091,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "mobilecli-1.0.29",
+        "name": "mobilecli-1.0.30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mobilecli",
         "system": "x86_64-linux",
-        "version": "1.0.29",
+        "version": "1.0.30",
         "_attr": "mobilecli",
         "_repo": "davinci42"
     },
@@ -433477,7 +433477,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/merrkry/pkgs/determinate-nix/default.nix#L98",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/merrkry/pkgs/determinate-nix/default.nix#L105",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -525539,6 +525539,154 @@
         "system": "x86_64-linux",
         "version": "8",
         "_attr": "guitar-pro",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.handbrake_patched": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Tool for converting video files and ripping DVDs",
+            "homepage": "https://handbrake.fr/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "handbrake",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "handbrake",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Only",
+                "spdxId": "GPL-2.0-only",
+                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
+            },
+            "longDescription": "Tool for converting and remuxing video files\ninto selection of modern and widely supported codecs\nand containers. Very versatile and customizable.\nPackage provides:\nCLI - `HandbrakeCLI`\nGTK GUI - `ghb`\n",
+            "mainProgram": "HandBrakeCLI",
+            "maintainers": [
+                {
+                    "email": "anton.latuka+nixpkgs@gmail.com",
+                    "github": "Anton-Latukha",
+                    "githubId": 20933385,
+                    "name": "Anton Latukha"
+                },
+                {
+                    "email": "Wout.Mertens@gmail.com",
+                    "github": "wmertens",
+                    "githubId": 54934,
+                    "name": "Wout Mertens"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/by-name/ha/handbrake/package.nix",
+                "line": 383
+            },
+            "name": "handbrake-1.11.2",
+            "nonTeamMaintainers": [
+                {
+                    "email": "anton.latuka+nixpkgs@gmail.com",
+                    "github": "Anton-Latukha",
+                    "githubId": 20933385,
+                    "name": "Anton Latukha"
+                },
+                {
+                    "email": "Wout.Mertens@gmail.com",
+                    "github": "wmertens",
+                    "githubId": 54934,
+                    "name": "Wout Mertens"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "x86_64-solaris",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/by-name/ha/handbrake/package.nix#L373",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "handbrake-1.11.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "handbrake",
+        "system": "x86_64-linux",
+        "version": "1.11.2",
+        "_attr": "handbrake_patched",
         "_repo": "mio"
     },
     "nur.repos.mio.hanga": {
@@ -1122277,7 +1122425,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.38",
             "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1122342,7 +1122490,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/cliproxyapi/default.nix",
                 "line": 32
             },
-            "name": "cliproxyapi-8.1.37",
+            "name": "cliproxyapi-8.1.38",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1122393,14 +1122541,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.37",
+        "name": "cliproxyapi-8.1.38",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.37",
+        "version": "8.1.38",
         "_attr": "cliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1128136,7 +1128284,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/geolite2/default.nix",
                 "line": 45
             },
-            "name": "geolite2-2026.12.22",
+            "name": "geolite2-2026.12.25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1128161,14 +1128309,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "geolite2-2026.12.22",
+        "name": "geolite2-2026.12.25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.22",
+        "version": "2026.12.25",
         "_attr": "geolite2",
         "_repo": "xddxdd"
     },
@@ -1130415,7 +1130563,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1130487,14 +1130635,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1130566,7 +1130714,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1130638,14 +1130786,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1130717,7 +1130865,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1130789,14 +1130937,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1130871,7 +1131019,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1130943,14 +1131091,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1131549,7 +1131697,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/nginx-modules/ja4-nginx-module/default.nix",
                 "line": 30
             },
-            "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-11-06",
+            "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1131574,14 +1131722,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-11-06",
+        "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nginx-mod-ja4-nginx-module",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-06",
+        "version": "0-unstable-2026-12-25",
         "_attr": "ja4-nginx-module",
         "_repo": "xddxdd"
     },
@@ -1137228,7 +1137376,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/lightpanda/default.nix",
                 "line": 50
             },
-            "name": "lightpanda-1.0.10",
+            "name": "lightpanda-1.0.11",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1137257,14 +1137405,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lightpanda-1.0.10",
+        "name": "lightpanda-1.0.11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lightpanda",
         "system": "x86_64-linux",
-        "version": "1.0.10",
+        "version": "1.0.11",
         "_attr": "lightpanda",
         "_repo": "xddxdd"
     },
@@ -1138132,7 +1138280,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mages-bin/default.nix",
                 "line": 41
             },
-            "name": "mages-bin-5.6.2",
+            "name": "mages-bin-5.6.3",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1138167,14 +1138315,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mages-bin-5.6.2",
+        "name": "mages-bin-5.6.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mages-bin",
         "system": "x86_64-linux",
-        "version": "5.6.2",
+        "version": "5.6.3",
         "_attr": "mages-bin",
         "_repo": "xddxdd"
     },
@@ -1138426,7 +1138574,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/cita-777/metapi/releases/tag/v2.0.0-dev.1",
+            "changelog": "https://github.com/cita-777/metapi/releases/tag/v2.0.0-dev.2",
             "description": "Meta-layer management and unified proxy for AI API aggregation platforms",
             "homepage": "https://github.com/cita-777/metapi",
             "identifiers": {
@@ -1138491,7 +1138639,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/metapi/default.nix",
                 "line": 44
             },
-            "name": "metapi-2.0.0-dev.1",
+            "name": "metapi-2.0.0-dev.2",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1138539,14 +1138687,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "metapi-2.0.0-dev.1",
+        "name": "metapi-2.0.0-dev.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "metapi",
         "system": "x86_64-linux",
-        "version": "2.0.0-dev.1",
+        "version": "2.0.0-dev.2",
         "_attr": "metapi",
         "_repo": "xddxdd"
     },
@@ -1140536,7 +1140684,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/nginx-modules/ja4-nginx-module/default.nix",
                 "line": 30
             },
-            "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-11-06",
+            "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1140561,14 +1140709,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-11-06",
+        "name": "nginx-mod-ja4-nginx-module-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nginx-mod-ja4-nginx-module",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-06",
+        "version": "0-unstable-2026-12-25",
         "_attr": "nginx-modules.ja4-nginx-module",
         "_repo": "xddxdd"
     },
@@ -1183099,7 +1183247,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.39",
+            "name": "project-maya-1.2.42",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1183150,14 +1183298,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.39",
+        "name": "project-maya-1.2.42",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.39",
+        "version": "1.2.42",
         "_attr": "project-maya",
         "_repo": "xddxdd"
     },
@@ -1193768,7 +1193916,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.42",
+            "name": "strata-0.2.44",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1193819,14 +1193967,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.42",
+        "name": "strata-runtime-0.2.44",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.42",
+        "version": "0.2.44",
         "_attr": "strata",
         "_repo": "xddxdd"
     },
@@ -1198915,7 +1199063,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.37",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.38",
             "description": "Wrap Gemini CLI, Antigravity, ChatGPT Codex, Claude Code, Qwen Code, iFlow as an OpenAI/Gemini/Claude/Codex compatible API service",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1198980,7 +1199128,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/cliproxyapi/default.nix",
                 "line": 32
             },
-            "name": "cliproxyapi-8.1.37",
+            "name": "cliproxyapi-8.1.38",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1199031,14 +1199179,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.37",
+        "name": "cliproxyapi-8.1.38",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.37",
+        "version": "8.1.38",
         "_attr": "uncategorized.cliproxyapi",
         "_repo": "xddxdd"
     },
@@ -1202710,7 +1202858,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/geolite2/default.nix",
                 "line": 45
             },
-            "name": "geolite2-2026.12.22",
+            "name": "geolite2-2026.12.25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1202735,14 +1202883,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "geolite2-2026.12.22",
+        "name": "geolite2-2026.12.25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.22",
+        "version": "2026.12.25",
         "_attr": "uncategorized.geolite2",
         "_repo": "xddxdd"
     },
@@ -1204654,7 +1204802,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1204726,14 +1204874,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "uncategorized.ik-llama-cpp",
         "_repo": "xddxdd"
     },
@@ -1204805,7 +1204953,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1204877,14 +1205025,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "uncategorized.ik-llama-cpp-avx",
         "_repo": "xddxdd"
     },
@@ -1204956,7 +1205104,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1205028,14 +1205176,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "uncategorized.ik-llama-cpp-avx2",
         "_repo": "xddxdd"
     },
@@ -1205110,7 +1205258,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/ik-llama-cpp/default.nix",
                 "line": 86
             },
-            "name": "ik-llama-cpp-0-unstable-2026-12-24",
+            "name": "ik-llama-cpp-0-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1205182,14 +1205330,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ik-llama-cpp-0-unstable-2026-12-24",
+        "name": "ik-llama-cpp-0-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ik-llama-cpp",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-24",
+        "version": "0-unstable-2026-12-25",
         "_attr": "uncategorized.ik-llama-cpp-cuda",
         "_repo": "xddxdd"
     },
@@ -1206960,7 +1207108,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/lightpanda/default.nix",
                 "line": 50
             },
-            "name": "lightpanda-1.0.10",
+            "name": "lightpanda-1.0.11",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1206989,14 +1207137,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lightpanda-1.0.10",
+        "name": "lightpanda-1.0.11",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lightpanda",
         "system": "x86_64-linux",
-        "version": "1.0.10",
+        "version": "1.0.11",
         "_attr": "uncategorized.lightpanda",
         "_repo": "xddxdd"
     },
@@ -1207690,7 +1207838,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mages-bin/default.nix",
                 "line": 41
             },
-            "name": "mages-bin-5.6.2",
+            "name": "mages-bin-5.6.3",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1207725,14 +1207873,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mages-bin-5.6.2",
+        "name": "mages-bin-5.6.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mages-bin",
         "system": "x86_64-linux",
-        "version": "5.6.2",
+        "version": "5.6.3",
         "_attr": "uncategorized.mages-bin",
         "_repo": "xddxdd"
     },
@@ -1207984,7 +1208132,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/cita-777/metapi/releases/tag/v2.0.0-dev.1",
+            "changelog": "https://github.com/cita-777/metapi/releases/tag/v2.0.0-dev.2",
             "description": "Meta-layer management and unified proxy for AI API aggregation platforms",
             "homepage": "https://github.com/cita-777/metapi",
             "identifiers": {
@@ -1208049,7 +1208197,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/metapi/default.nix",
                 "line": 44
             },
-            "name": "metapi-2.0.0-dev.1",
+            "name": "metapi-2.0.0-dev.2",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1208097,14 +1208245,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "metapi-2.0.0-dev.1",
+        "name": "metapi-2.0.0-dev.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "metapi",
         "system": "x86_64-linux",
-        "version": "2.0.0-dev.1",
+        "version": "2.0.0-dev.2",
         "_attr": "uncategorized.metapi",
         "_repo": "xddxdd"
     },
@@ -1212037,7 +1212185,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/project-maya/default.nix",
                 "line": 201
             },
-            "name": "project-maya-1.2.39",
+            "name": "project-maya-1.2.42",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1212088,14 +1212236,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "project-maya-1.2.39",
+        "name": "project-maya-1.2.42",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "project-maya",
         "system": "x86_64-linux",
-        "version": "1.2.39",
+        "version": "1.2.42",
         "_attr": "uncategorized.project-maya",
         "_repo": "xddxdd"
     },
@@ -1215184,7 +1215332,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/strata/default.nix",
                 "line": 240
             },
-            "name": "strata-0.2.42",
+            "name": "strata-0.2.44",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1215235,14 +1215383,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "strata-runtime-0.2.42",
+        "name": "strata-runtime-0.2.44",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "strata-runtime",
         "system": "x86_64-linux",
-        "version": "0.2.42",
+        "version": "0.2.44",
         "_attr": "uncategorized.strata",
         "_repo": "xddxdd"
     },
@@ -1216799,7 +1216947,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/uni-api/default.nix",
                 "line": 37
             },
-            "name": "uni-api-1.7.276-unstable-2026-12-24",
+            "name": "uni-api-1.7.276-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1216865,14 +1217013,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "uni-api-1.7.276-unstable-2026-12-24",
+        "name": "uni-api-1.7.276-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uni-api",
         "system": "x86_64-linux",
-        "version": "1.7.276-unstable-2026-12-24",
+        "version": "1.7.276-unstable-2026-12-25",
         "_attr": "uncategorized.uni-api",
         "_repo": "xddxdd"
     },
@@ -1219003,7 +1219151,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/uni-api/default.nix",
                 "line": 37
             },
-            "name": "uni-api-1.7.276-unstable-2026-12-24",
+            "name": "uni-api-1.7.276-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1219069,14 +1219217,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "uni-api-1.7.276-unstable-2026-12-24",
+        "name": "uni-api-1.7.276-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uni-api",
         "system": "x86_64-linux",
-        "version": "1.7.276-unstable-2026-12-24",
+        "version": "1.7.276-unstable-2026-12-25",
         "_attr": "uni-api",
         "_repo": "xddxdd"
     },
@@ -1241604,7 +1241752,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.62.0",
+            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.63.0",
             "description": "Multi-provider AI plan usage widget, CLI and TUI",
             "homepage": "https://github.com/akitaonrails/ai-usagebar",
             "identifiers": {
@@ -1241659,7 +1241807,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/ai-usagebar/default.nix",
                 "line": 56
             },
-            "name": "ai-usagebar-1.62.0",
+            "name": "ai-usagebar-1.63.0",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1241678,14 +1241826,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ai-usagebar-1.62.0",
+        "name": "ai-usagebar-1.63.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ai-usagebar",
         "system": "x86_64-linux",
-        "version": "1.62.0",
+        "version": "1.63.0",
         "_attr": "ai-usagebar",
         "_repo": "zhyiheihei"
     },
@@ -1242353,7 +1242501,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/vastsa/FileCodeBox/releases/tag/v2.10.0",
+            "changelog": "https://github.com/vastsa/FileCodeBox/releases/tag/v2.10.2",
             "description": "Lightweight anonymous file sharing server with a FastAPI backend and Vue 3 theme",
             "homepage": "https://github.com/vastsa/FileCodeBox",
             "identifiers": {
@@ -1242408,7 +1242556,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/filecodebox/default.nix",
                 "line": 110
             },
-            "name": "filecodebox-2.10.0",
+            "name": "filecodebox-2.10.2",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1242449,14 +1242597,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "filecodebox-2.10.0",
+        "name": "filecodebox-2.10.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "filecodebox",
         "system": "x86_64-linux",
-        "version": "2.10.0",
+        "version": "2.10.2",
         "_attr": "filecodebox",
         "_repo": "zhyiheihei"
     },
@@ -1243050,7 +1243198,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/JunieXD/NextTodo/releases/tag/v1.4.1304",
+            "changelog": "https://github.com/JunieXD/NextTodo/releases/tag/v1.5.1342",
             "description": "Dependency-aware todo client: shows what can be done right now",
             "homepage": "https://github.com/JunieXD/NextTodo",
             "identifiers": {
@@ -1243105,7 +1243253,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/nexttodo/default.nix",
                 "line": 41
             },
-            "name": "nexttodo-1.4.1304",
+            "name": "nexttodo-1.5.1342",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1243130,14 +1243278,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nexttodo-1.4.1304",
+        "name": "nexttodo-1.5.1342",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nexttodo",
         "system": "x86_64-linux",
-        "version": "1.4.1304",
+        "version": "1.5.1342",
         "_attr": "nexttodo",
         "_repo": "zhyiheihei"
     },
@@ -1246860,7 +1247008,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.62.0",
+            "changelog": "https://github.com/akitaonrails/ai-usagebar/releases/tag/1.63.0",
             "description": "Multi-provider AI plan usage widget, CLI and TUI",
             "homepage": "https://github.com/akitaonrails/ai-usagebar",
             "identifiers": {
@@ -1246915,7 +1247063,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/ai-usagebar/default.nix",
                 "line": 56
             },
-            "name": "ai-usagebar-1.62.0",
+            "name": "ai-usagebar-1.63.0",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1246934,14 +1247082,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ai-usagebar-1.62.0",
+        "name": "ai-usagebar-1.63.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ai-usagebar",
         "system": "x86_64-linux",
-        "version": "1.62.0",
+        "version": "1.63.0",
         "_attr": "uncategorized.ai-usagebar",
         "_repo": "zhyiheihei"
     },
@@ -1247279,7 +1247427,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/vastsa/FileCodeBox/releases/tag/v2.10.0",
+            "changelog": "https://github.com/vastsa/FileCodeBox/releases/tag/v2.10.2",
             "description": "Lightweight anonymous file sharing server with a FastAPI backend and Vue 3 theme",
             "homepage": "https://github.com/vastsa/FileCodeBox",
             "identifiers": {
@@ -1247334,7 +1247482,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/filecodebox/default.nix",
                 "line": 110
             },
-            "name": "filecodebox-2.10.0",
+            "name": "filecodebox-2.10.2",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1247375,14 +1247523,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "filecodebox-2.10.0",
+        "name": "filecodebox-2.10.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "filecodebox",
         "system": "x86_64-linux",
-        "version": "2.10.0",
+        "version": "2.10.2",
         "_attr": "uncategorized.filecodebox",
         "_repo": "zhyiheihei"
     },
@@ -1247811,7 +1247959,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/JunieXD/NextTodo/releases/tag/v1.4.1304",
+            "changelog": "https://github.com/JunieXD/NextTodo/releases/tag/v1.5.1342",
             "description": "Dependency-aware todo client: shows what can be done right now",
             "homepage": "https://github.com/JunieXD/NextTodo",
             "identifiers": {
@@ -1247866,7 +1248014,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/zhyiheihei/pkgs/uncategorized/nexttodo/default.nix",
                 "line": 41
             },
-            "name": "nexttodo-1.4.1304",
+            "name": "nexttodo-1.5.1342",
             "nonTeamMaintainers": [
                 {
                     "github": "zhyiheihei",
@@ -1247891,14 +1248039,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nexttodo-1.4.1304",
+        "name": "nexttodo-1.5.1342",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nexttodo",
         "system": "x86_64-linux",
-        "version": "1.4.1304",
+        "version": "1.5.1342",
         "_attr": "uncategorized.nexttodo",
         "_repo": "zhyiheihei"
     },
