@@ -204679,6 +204679,128 @@
         "_attr": "twintaillauncher-unwrapped",
         "_repo": "claymorwan"
     },
+    "nur.repos.claymorwan.umoupen": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "An app for drawing and animation",
+            "homepage": "https://umoupen.app",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "umoupen",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "umoupen",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "umoupen",
+            "maintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/claymorwan/pkgs/umoupen/default.nix",
+                "line": 104
+            },
+            "name": "umoupen-0.9.67",
+            "nonTeamMaintainers": [
+                {
+                    "email": "claymorwan@fembois.dev",
+                    "github": "claymorwan",
+                    "githubId": 86072589,
+                    "keys": [
+                        {
+                            "fingerprint": "AA7C 29C3 A26A DB2F 80E5  294D CC5E 1DF0 6FB7 8249"
+                        }
+                    ],
+                    "name": "claymorwan"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/claymorwan/pkgs/umoupen/default.nix#L101",
+            "problems": {},
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "umoupen-0.9.67",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "umoupen",
+        "system": "x86_64-linux",
+        "version": "0.9.67",
+        "_attr": "umoupen",
+        "_repo": "claymorwan"
+    },
     "nur.repos.claymorwan.uppies": {
         "meta": {
             "available": true,
@@ -208349,7 +208471,7 @@
             "available": true,
             "broken": false,
             "description": "Redrix coreboot UEFI firmware with codgician's EC firmware",
-            "homepage": "https://github.com/codgician/coreboot",
+            "homepage": "https://github.com/MrChromebox/coreboot",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -208421,9 +208543,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/redrix-coreboot/default.nix",
-                "line": 177
+                "line": 178
             },
-            "name": "redrix-coreboot-26.09-unstable.376-gc1e24163cbad",
+            "name": "redrix-coreboot-26.12-unstable.62-g53987e624aeb",
             "nonTeamMaintainers": [
                 {
                     "email": "codgician@outlook.com",
@@ -208439,7 +208561,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/redrix-coreboot/default.nix#L162",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/redrix-coreboot/default.nix#L163",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -208454,14 +208576,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "redrix-coreboot-26.09-unstable.376-gc1e24163cbad",
+        "name": "redrix-coreboot-26.12-unstable.62-g53987e624aeb",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "redrix-coreboot",
         "system": "x86_64-linux",
-        "version": "26.09-unstable.376-gc1e24163cbad",
+        "version": "26.12-unstable.62-g53987e624aeb",
         "_attr": "redrix-coreboot",
         "_repo": "codgician"
     },
@@ -208524,7 +208646,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/redrix-ec/default.nix",
                 "line": 126
             },
-            "name": "redrix-ec-2.0.30299-gdf4b066b",
+            "name": "redrix-ec-2.0.30307-ga406cd8e",
             "nonTeamMaintainers": [
                 {
                     "email": "codgician@outlook.com",
@@ -208551,14 +208673,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "redrix-ec-2.0.30299-gdf4b066b",
+        "name": "redrix-ec-2.0.30307-ga406cd8e",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "redrix-ec",
         "system": "x86_64-linux",
-        "version": "2.0.30299-gdf4b066b",
+        "version": "2.0.30307-ga406cd8e",
         "_attr": "redrix-ec",
         "_repo": "codgician"
     },
@@ -552706,6 +552828,125 @@
         "system": "x86_64-linux",
         "version": "1.0.5",
         "_attr": "pdf2pptx",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.pdf2pptx_patched": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Utility to convert a PDF slideshow to PowerPoint PPTX (patched pymupdf)",
+            "homepage": "https://github.com/kevinmcguinness/pdf2pptx",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pdf2pptx",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pdf2pptx",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "pdf2pptx",
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/pd/pdf2pptx_patched/package.nix",
+                "line": 67
+            },
+            "name": "pdf2pptx-1.0.5",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/pd/pdf2pptx_patched/package.nix#L64",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pdf2pptx-1.0.5",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "pdf2pptx",
+        "system": "x86_64-linux",
+        "version": "1.0.5",
+        "_attr": "pdf2pptx_patched",
         "_repo": "mio"
     },
     "nur.repos.mio.pear-desktop_patched": {
@@ -1054040,6 +1054281,117 @@
         "system": "x86_64-linux",
         "version": "0.5.2",
         "_attr": "tempesta",
+        "_repo": "x71c9"
+    },
+    "nur.repos.x71c9.tymaat": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Develops software with an AI agent from a hand-written, sectioned specification",
+            "homepage": "https://github.com/x71c9/tymaat",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tymaat",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tymaat",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/x71c9/pkgs/tymaat/default.nix",
+                "line": 38
+            },
+            "name": "tymaat-0.2.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/x71c9/pkgs/tymaat/default.nix#L35",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "tymaat-0.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "tymaat",
+        "system": "x86_64-linux",
+        "version": "0.2.0",
+        "_attr": "tymaat",
         "_repo": "x71c9"
     },
     "nur.repos.xddxdd._meta.howto": {
