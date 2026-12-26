@@ -29301,7 +29301,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-14.0.6",
+            "name": "ps5upload-14.0.10",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -29326,14 +29326,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-14.0.6",
+        "name": "ps5upload-14.0.10",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "14.0.6",
+        "version": "14.0.10",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
@@ -552429,6 +552429,166 @@
         "_attr": "pcportastrobot",
         "_repo": "mio"
     },
+    "nur.repos.mio.pdf2docx_patched": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/ArtifexSoftware/pdf2docx/releases/tag/v0.5.13",
+            "description": "Convert PDF to DOCX",
+            "homepage": "https://github.com/ArtifexSoftware/pdf2docx",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pdf2docx",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pdf2docx",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "pdf2docx",
+            "maintainers": [
+                {
+                    "email": "raphael@megzari.com",
+                    "github": "happysalada",
+                    "githubId": 5317234,
+                    "matrix": "@happysalada:matrix.org",
+                    "name": "Raphael Megzari"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/development/python-modules/pdf2docx/default.nix",
+                "line": 66
+            },
+            "name": "python3.14-pdf2docx-0.5.13",
+            "nonTeamMaintainers": [
+                {
+                    "email": "raphael@megzari.com",
+                    "github": "happysalada",
+                    "githubId": 5317234,
+                    "matrix": "@happysalada:matrix.org",
+                    "name": "Raphael Megzari"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/development/python-modules/pdf2docx/default.nix#L61",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "python3.14-pdf2docx-0.5.13",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "python3.14-pdf2docx",
+        "system": "x86_64-linux",
+        "version": "0.5.13",
+        "_attr": "pdf2docx_patched",
+        "_repo": "mio"
+    },
     "nur.repos.mio.pdf2pptx": {
         "meta": {
             "available": true,
@@ -623192,7 +623352,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/agentgateway/agentgateway/releases/tag/v1.7.0",
+            "changelog": "https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1",
             "description": "Proxy for AI agents and MCP servers",
             "downloadPage": "https://github.com/agentgateway/agentgateway/releases",
             "homepage": "https://agentgateway.dev/",
@@ -623256,7 +623416,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ag/agentgateway/package.nix",
                 "line": 116
             },
-            "name": "agentgateway-1.7.0",
+            "name": "agentgateway-1.8.1",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -623320,14 +623480,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "agentgateway-1.7.0",
+        "name": "agentgateway-1.8.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "agentgateway",
         "system": "x86_64-linux",
-        "version": "1.7.0",
+        "version": "1.8.1",
         "_attr": "agentgateway",
         "_repo": "prince213"
     },
@@ -623851,7 +624011,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ch/chimera/package.nix",
                 "line": 94
             },
-            "name": "chimera-0-unstable-2026-12-21",
+            "name": "chimera-0-unstable-2026-12-26",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -623897,14 +624057,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "chimera-0-unstable-2026-12-21",
+        "name": "chimera-0-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chimera",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-21",
+        "version": "0-unstable-2026-12-26",
         "_attr": "chimera",
         "_repo": "prince213"
     },
@@ -624368,7 +624528,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v58.0.0/packages/pi-permission-system/CHANGELOG.md",
+            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v58.1.0/packages/pi-permission-system/CHANGELOG.md",
             "description": "Permission enforcement extension for the Pi coding agent",
             "downloadPage": "https://github.com/gotgenes/pi-packages/releases",
             "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system",
@@ -624431,7 +624591,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/go/gotgenes-pi-permission-system/package.nix",
                 "line": 65
             },
-            "name": "gotgenes-pi-permission-system-58.0.0",
+            "name": "gotgenes-pi-permission-system-58.1.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -624477,14 +624637,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gotgenes-pi-permission-system-58.0.0",
+        "name": "gotgenes-pi-permission-system-58.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gotgenes-pi-permission-system",
         "system": "x86_64-linux",
-        "version": "58.0.0",
+        "version": "58.1.0",
         "_attr": "gotgenes-pi-permission-system",
         "_repo": "prince213"
     },
@@ -625185,7 +625345,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/teras/Jubler/blob/v11.0.0-alpha3/Changelog.md",
+            "changelog": "https://github.com/teras/Jubler/blob/v11.0.0/Changelog.md",
             "description": "Subtitle editor for text-based subtitles",
             "downloadPage": "https://github.com/teras/Jubler/releases",
             "homepage": "https://jubler.org/",
@@ -625249,7 +625409,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ju/jubler/package.nix",
                 "line": 80
             },
-            "name": "jubler-11.0.0-alpha3",
+            "name": "jubler-11.0.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -625299,14 +625459,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "jubler-11.0.0-alpha3",
+        "name": "jubler-11.0.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "jubler",
         "system": "x86_64-linux",
-        "version": "11.0.0-alpha3",
+        "version": "11.0.0",
         "_attr": "jubler",
         "_repo": "prince213"
     },
@@ -625558,7 +625718,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ks/ksh93/package.nix",
                 "line": 84
             },
-            "name": "ksh93-1.0.10-unstable-2026-12-24",
+            "name": "ksh93-1.0.10-unstable-2026-12-26",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -625628,14 +625788,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ksh93-1.0.10-unstable-2026-12-24",
+        "name": "ksh93-1.0.10-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ksh93",
         "system": "x86_64-linux",
-        "version": "1.0.10-unstable-2026-12-24",
+        "version": "1.0.10-unstable-2026-12-26",
         "_attr": "ksh93",
         "_repo": "prince213"
     },
@@ -811641,7 +811801,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.72.0/packages/pi-usage/CHANGELOG.md",
+            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.73.0/packages/pi-usage/CHANGELOG.md",
             "description": "Pi extension that shows current-account usage and DeepSeek API balance for supported providers",
             "downloadPage": "https://github.com/narumiruna/pi-extensions/releases",
             "homepage": "https://github.com/narumiruna/pi-extensions/tree/main/packages/pi-usage",
@@ -811704,7 +811864,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/na/narumitw-pi-usage/package.nix",
                 "line": 48
             },
-            "name": "narumitw-pi-usage-0.72.0",
+            "name": "narumitw-pi-usage-0.73.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -811750,14 +811910,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "narumitw-pi-usage-0.72.0",
+        "name": "narumitw-pi-usage-0.73.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "narumitw-pi-usage",
         "system": "x86_64-linux",
-        "version": "0.72.0",
+        "version": "0.73.0",
         "_attr": "narumitw-pi-usage",
         "_repo": "prince213"
     },
@@ -813202,7 +813362,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/weirongxu/pi-notify/releases/tag/v0.12.0",
+            "changelog": "https://github.com/weirongxu/pi-notify/releases/tag/v0.13.0",
             "description": "Notification extension for the Pi coding agent",
             "downloadPage": "https://github.com/weirongxu/pi-notify/releases",
             "homepage": "https://github.com/weirongxu/pi-notify",
@@ -813265,7 +813425,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ra/raidou-pi-notify/package.nix",
                 "line": 59
             },
-            "name": "raidou-pi-notify-0.12.0",
+            "name": "raidou-pi-notify-0.13.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -813311,14 +813471,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "raidou-pi-notify-0.12.0",
+        "name": "raidou-pi-notify-0.13.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "raidou-pi-notify",
         "system": "x86_64-linux",
-        "version": "0.12.0",
+        "version": "0.13.0",
         "_attr": "raidou-pi-notify",
         "_repo": "prince213"
     },
@@ -814928,7 +815088,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.0",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.3",
             "description": "LLM gateway",
             "downloadPage": "https://github.com/TokenFlux/TokenRouter/releases",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
@@ -815002,9 +815162,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix",
-                "line": 130
+                "line": 122
             },
-            "name": "tokenrouter-0.10.0",
+            "name": "tokenrouter-0.10.3",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -815054,19 +815214,19 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix#L122",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix#L114",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.10.0",
+        "name": "tokenrouter-0.10.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.10.0",
+        "version": "0.10.3",
         "_attr": "tokenrouter",
         "_repo": "prince213"
     },
@@ -1001327,6 +1001487,120 @@
         "_attr": "knime",
         "_repo": "szanko"
     },
+    "nur.repos.szanko.mkxp-z": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Open-source cross-platform player for RPG Maker XP, VX and VX Ace (RGSS1/2/3) games",
+            "homepage": "https://github.com/mkxp-z/mkxp-z",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "mkxp-z",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "mkxp-z",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "mainProgram": "mkxp-z",
+            "maintainers": [
+                {
+                    "email": "szanko_dev@proton.me",
+                    "github": "SZanko",
+                    "githubId": 38001059,
+                    "name": "Stefan Zanko"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/szanko/pkgs/mkxp-z/default.nix",
+                "line": 169
+            },
+            "name": "mkxp-z-2.4.2-unstable-2026-11-22",
+            "nonTeamMaintainers": [
+                {
+                    "email": "szanko_dev@proton.me",
+                    "github": "SZanko",
+                    "githubId": 38001059,
+                    "name": "Stefan Zanko"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/szanko/pkgs/mkxp-z/default.nix#L166",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "mkxp-z-2.4.2-unstable-2026-11-22",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "mkxp-z",
+        "system": "x86_64-linux",
+        "version": "2.4.2-unstable-2026-11-22",
+        "_attr": "mkxp-z",
+        "_repo": "szanko"
+    },
     "nur.repos.szanko.mmio": {
         "meta": {
             "available": true,
@@ -1002978,7 +1003252,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/szanko/pkgs/stardrop/default.nix",
-                "line": 80
+                "line": 85
             },
             "name": "stardrop-1.9.0",
             "nonTeamMaintainers": [
@@ -1002997,7 +1003271,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/szanko/pkgs/stardrop/default.nix#L76",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/szanko/pkgs/stardrop/default.nix#L81",
             "problems": {},
             "unfree": false,
             "unsupported": false
