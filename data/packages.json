@@ -216870,6 +216870,66 @@
         "_attr": "htpasswd",
         "_repo": "colinsane"
     },
+    "nur.repos.colinsane.ifconfig": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "inetutils",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "inetutils",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "ifconfig",
+            "maintainers": [],
+            "name": "inetutils-bin-ifconfig-2.8",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "inetutils-bin-ifconfig-2.8",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "inetutils-bin-ifconfig",
+        "system": "x86_64-linux",
+        "version": "2.8",
+        "_attr": "ifconfig",
+        "_repo": "colinsane"
+    },
     "nur.repos.colinsane.kagi": {
         "meta": {
             "available": true,
@@ -228250,7 +228310,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-claude-usage/package.nix",
-                "line": 17
+                "line": 19
             },
             "name": "pi-claude-usage-0.1.0",
             "nonTeamMaintainers": [
@@ -228265,7 +228325,30 @@
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-claude-usage/package.nix#L16",
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "sh4-linux",
+                "microblazeel-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-claude-usage/package.nix#L18",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -229201,7 +229284,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix",
-                "line": 30
+                "line": 32
             },
             "name": "pi-offline-provider-0.1.0",
             "nonTeamMaintainers": [
@@ -229239,7 +229322,7 @@
                 "riscv64-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix#L29",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix#L31",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -229302,7 +229385,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-sane/package.nix",
-                "line": 17
+                "line": 19
             },
             "name": "pi-sane-0.1.0",
             "nonTeamMaintainers": [
@@ -229317,7 +229400,30 @@
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-sane/package.nix#L16",
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "sh4-linux",
+                "microblazeel-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-sane/package.nix#L18",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -535929,6 +536035,164 @@
         "system": "x86_64-linux",
         "version": "5.9.9",
         "_attr": "insta360-studio",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.interactive-html-bom_patched": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/tag/v2.13.0",
+            "description": "Interactive HTML BOM generation for KiCad, EasyEDA, Eagle, Fusion360 and Allegro PCB designer",
+            "homepage": "https://github.com/openscopeproject/InteractiveHtmlBom/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "interactive-html-bom",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "interactive-html-bom",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "generate_interactive_bom",
+            "maintainers": [
+                {
+                    "email": "wuyoli@tilde.team",
+                    "github": "wuyoli",
+                    "githubId": 104238274,
+                    "name": "wuyoli"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/yjyzlba60d73wrg63794s7d9x4pxhm1k-source/pkgs/by-name/in/interactive-html-bom/package.nix",
+                "line": 47
+            },
+            "name": "interactive-html-bom-2.13.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "wuyoli@tilde.team",
+                    "github": "wuyoli",
+                    "githubId": 104238274,
+                    "name": "wuyoli"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/by-name/in/interactive-html-bom/package.nix#L43",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "interactive-html-bom-2.13.0",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "interactive-html-bom",
+        "system": "x86_64-linux",
+        "version": "2.13.0",
+        "_attr": "interactive-html-bom_patched",
         "_repo": "mio"
     },
     "nur.repos.mio.isabelle": {
@@ -1236685,7 +1236949,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.7734",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.7749",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1236742,7 +1237006,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 163
             },
-            "name": "magpie-0.1.7734",
+            "name": "magpie-0.1.7749",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1236786,14 +1237050,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7734",
+        "name": "magpie-0.1.7749",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7734",
+        "version": "0.1.7749",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
