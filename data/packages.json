@@ -22726,6 +22726,175 @@
         "_attr": "nuclear",
         "_repo": "Ex-32"
     },
+    "nur.repos.Freed-Wu.autotools-language-server": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "autoconf language server",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/autotools-language-server/README.html",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "autotools-language-server",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "autotools-language-server",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "isBuildPythonPackage": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-darwin",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "license": {
+                "deprecated": true,
+                "free": true,
+                "fullName": "GNU General Public License v3.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3",
+                "spdxId": "GPL-3.0",
+                "url": "https://spdx.org/licenses/GPL-3.0.html"
+            },
+            "maintainers": [
+                {
+                    "email": "wuzhenyu@ustc.edu",
+                    "github": "Freed-Wu",
+                    "githubId": 32936898,
+                    "name": "Wu Zhenyu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/autotools-language-server/default.nix",
+                "line": 30
+            },
+            "name": "python3.14-autotools-language-server-0.1.4",
+            "nonTeamMaintainers": [
+                {
+                    "email": "wuzhenyu@ustc.edu",
+                    "github": "Freed-Wu",
+                    "githubId": 32936898,
+                    "name": "Wu Zhenyu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "x86_64-solaris",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Freed-Wu/pkgs/development/python-modules/autotools-language-server/default.nix#L28",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "python3.14-autotools-language-server-0.1.4",
+        "outputName": "out",
+        "outputs": {
+            "dist": null,
+            "out": null
+        },
+        "pname": "python3.14-autotools-language-server",
+        "system": "x86_64-linux",
+        "version": "0.1.4",
+        "_attr": "autotools-language-server",
+        "_repo": "Freed-Wu"
+    },
     "nur.repos.Freed-Wu.bash-prompt": {
         "meta": {
             "available": true,
@@ -23351,7 +23520,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/lsp-tree-sitter/default.nix",
                 "line": 30
             },
-            "name": "python3.14-lsp-tree-sitter-0.2.20",
+            "name": "python3.14-lsp-tree-sitter-0.2.21",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -23415,7 +23584,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-lsp-tree-sitter-0.2.20",
+        "name": "python3.14-lsp-tree-sitter-0.2.21",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -23423,7 +23592,7 @@
         },
         "pname": "python3.14-lsp-tree-sitter",
         "system": "x86_64-linux",
-        "version": "0.2.20",
+        "version": "0.2.21",
         "_attr": "lsp-tree-sitter",
         "_repo": "Freed-Wu"
     },
@@ -23735,7 +23904,7 @@
             "available": true,
             "broken": false,
             "description": "mutt/neomutt's language server",
-            "homepage": "https://mutt-language-server.readthedocs.io",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/mutt-language-server/README.html",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -23823,7 +23992,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/mutt-language-server/default.nix",
                 "line": 30
             },
-            "name": "python3.14-mutt-language-server-0.1.2",
+            "name": "python3.14-mutt-language-server-0.1.4",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -23887,7 +24056,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-mutt-language-server-0.1.2",
+        "name": "python3.14-mutt-language-server-0.1.4",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -23895,7 +24064,7 @@
         },
         "pname": "python3.14-mutt-language-server",
         "system": "x86_64-linux",
-        "version": "0.1.2",
+        "version": "0.1.4",
         "_attr": "mutt-language-server",
         "_repo": "Freed-Wu"
     },
@@ -24205,7 +24374,7 @@
             "available": true,
             "broken": false,
             "description": "requirements.txt language server",
-            "homepage": "https://requirements-language-server.readthedocs.io",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/requirements-language-server/README.html",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -24293,7 +24462,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/requirements-language-server/default.nix",
                 "line": 35
             },
-            "name": "python3.14-requirements-language-server-0.1.5",
+            "name": "python3.14-requirements-language-server-0.1.6",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -24357,7 +24526,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-requirements-language-server-0.1.5",
+        "name": "python3.14-requirements-language-server-0.1.6",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -24365,7 +24534,7 @@
         },
         "pname": "python3.14-requirements-language-server",
         "system": "x86_64-linux",
-        "version": "0.1.5",
+        "version": "0.1.6",
         "_attr": "requirements-language-server",
         "_repo": "Freed-Wu"
     },
@@ -24374,7 +24543,7 @@
             "available": true,
             "broken": false,
             "description": "Kaomoji support for rime",
-            "homepage": "https://github.com/Freed-Wu/rime-kaomoji",
+            "homepage": "https://github.com/rimeinn/rime-kaomoji",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -25477,7 +25646,7 @@
             "available": true,
             "broken": false,
             "description": "termux build.sh language server",
-            "homepage": "https://termux-language-server.readthedocs.io",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/termux-language-server/README.html",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -25565,7 +25734,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/termux-language-server/default.nix",
                 "line": 31
             },
-            "name": "python3.14-termux-language-server-0.1.18",
+            "name": "python3.14-termux-language-server-0.1.19",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -25629,7 +25798,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-termux-language-server-0.1.18",
+        "name": "python3.14-termux-language-server-0.1.19",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -25637,7 +25806,7 @@
         },
         "pname": "python3.14-termux-language-server",
         "system": "x86_64-linux",
-        "version": "0.1.18",
+        "version": "0.1.19",
         "_attr": "termux-language-server",
         "_repo": "Freed-Wu"
     },
@@ -25646,7 +25815,7 @@
             "available": true,
             "broken": false,
             "description": "tmux's language server",
-            "homepage": "https://tmux-language-server.readthedocs.io",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/tmux-language-server/README.html",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -25815,7 +25984,7 @@
             "available": true,
             "broken": false,
             "description": "rime for tmux",
-            "homepage": "https://github.com/Freed-Wu/tmux-rime",
+            "homepage": "https://github.com/rimeinn/tmux-rime",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -25869,7 +26038,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/by-name/tm/tmux-rime/package.nix",
                 "line": 68
             },
-            "name": "tmux-rime-0.0.5",
+            "name": "tmux-rime-0.0.6",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -25933,30 +26102,30 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tmux-rime-0.0.5",
+        "name": "tmux-rime-0.0.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tmux-rime",
         "system": "x86_64-linux",
-        "version": "0.0.5",
+        "version": "0.0.6",
         "_attr": "tmux-rime",
         "_repo": "Freed-Wu"
     },
-    "nur.repos.Freed-Wu.translate-shell": {
+    "nur.repos.Freed-Wu.tree-sitter-autoconf": {
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Translate text by google, bing, youdaozhiyun, haici, stardict, etc at same time from CLI, GUI (GNU/Linux, Android, macOS and Windows), REPL, python, shell and vim",
-            "homepage": "https://translate-shell.readthedocs.io",
+            "description": "autoconf grammar for tree-sitter",
+            "homepage": "https://tree-sitter-autoconf.readthedocs.io",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "translate-shell",
+                    "product": "tree-sitter-autoconf",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -25970,7 +26139,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "translate-shell",
+                        "product": "tree-sitter-autoconf",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -26024,7 +26193,6 @@
                 "spdxId": "GPL-3.0",
                 "url": "https://spdx.org/licenses/GPL-3.0.html"
             },
-            "mainProgram": "trans",
             "maintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -26035,10 +26203,10 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/translate-shell/default.nix",
-                "line": 40
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/tree-sitter-autoconf/default.nix",
+                "line": 25
             },
-            "name": "python3.14-translate-shell-0.0.59",
+            "name": "python3.14-tree-sitter-autoconf-0.0.4",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -26097,21 +26265,21 @@
                 "x86_64-openbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Freed-Wu/pkgs/development/python-modules/translate-shell/default.nix#L38",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Freed-Wu/pkgs/development/python-modules/tree-sitter-autoconf/default.nix#L23",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-translate-shell-0.0.59",
+        "name": "python3.14-tree-sitter-autoconf-0.0.4",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "python3.14-translate-shell",
+        "pname": "python3.14-tree-sitter-autoconf",
         "system": "x86_64-linux",
-        "version": "0.0.59",
-        "_attr": "translate-shell",
+        "version": "0.0.4",
+        "_attr": "tree-sitter-autoconf",
         "_repo": "Freed-Wu"
     },
     "nur.repos.Freed-Wu.tree-sitter-muttrc": {
@@ -27063,7 +27231,7 @@
             "available": true,
             "broken": false,
             "description": "zathura's language server",
-            "homepage": "https://zathura-language-server.readthedocs.io",
+            "homepage": "https://lsp-tree-sitter.readthedocs.io/en/latest/examples/zathura-language-server/README.html",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -27151,7 +27319,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Freed-Wu/pkgs/development/python-modules/zathura-language-server/default.nix",
                 "line": 31
             },
-            "name": "python3.14-zathura-language-server-0.1.4",
+            "name": "python3.14-zathura-language-server-0.1.5",
             "nonTeamMaintainers": [
                 {
                     "email": "wuzhenyu@ustc.edu",
@@ -27215,7 +27383,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-zathura-language-server-0.1.4",
+        "name": "python3.14-zathura-language-server-0.1.5",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -27223,7 +27391,7 @@
         },
         "pname": "python3.14-zathura-language-server",
         "system": "x86_64-linux",
-        "version": "0.1.4",
+        "version": "0.1.5",
         "_attr": "zathura-language-server",
         "_repo": "Freed-Wu"
     },
@@ -310807,7 +310975,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/beeper-nightly/default.nix",
                 "line": 26
             },
-            "name": "beeper-nightly-4.3.471",
+            "name": "beeper-nightly-4.3.474",
             "nonTeamMaintainers": [
                 {
                     "email": "me@joshuadcampbell.com",
@@ -310866,14 +311034,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "beeper-nightly-4.3.471",
+        "name": "beeper-nightly-4.3.474",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "beeper-nightly",
         "system": "x86_64-linux",
-        "version": "4.3.471",
+        "version": "4.3.474",
         "_attr": "beeper-nightly",
         "_repo": "forkprince"
     },
@@ -312152,7 +312320,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/cordial/default.nix",
                 "line": 90
             },
-            "name": "cordial-0.37.3",
+            "name": "cordial-0.37.4",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -312200,14 +312368,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cordial-0.37.3",
+        "name": "cordial-0.37.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cordial",
         "system": "x86_64-linux",
-        "version": "0.37.3",
+        "version": "0.37.4",
         "_attr": "cordial",
         "_repo": "forkprince"
     },
@@ -314285,7 +314453,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/folio-studio/default.nix",
                 "line": 17
             },
-            "name": "folio-studio-0.1.27",
+            "name": "folio-studio-0.1.28",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -314334,14 +314502,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "folio-studio-0.1.27",
+        "name": "folio-studio-0.1.28",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "folio-studio",
         "system": "x86_64-linux",
-        "version": "0.1.27",
+        "version": "0.1.28",
         "_attr": "folio-studio",
         "_repo": "forkprince"
     },
@@ -314525,7 +314693,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/freesmlauncher/default.nix",
                 "line": 43
             },
-            "name": "freesmlauncher-3.0.0",
+            "name": "freesmlauncher-3.1.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -314574,14 +314742,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "freesmlauncher-3.0.0",
+        "name": "freesmlauncher-3.1.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "freesmlauncher",
         "system": "x86_64-linux",
-        "version": "3.0.0",
+        "version": "3.1.0",
         "_attr": "freesmlauncher",
         "_repo": "forkprince"
     },
@@ -314845,7 +315013,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/genoffice/default.nix",
                 "line": 16
             },
-            "name": "genoffice-0.15.549",
+            "name": "genoffice-0.15.893",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -314871,14 +315039,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "genoffice-0.15.549",
+        "name": "genoffice-0.15.893",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "genoffice",
         "system": "x86_64-linux",
-        "version": "0.15.549",
+        "version": "0.15.893",
         "_attr": "genoffice",
         "_repo": "forkprince"
     },
@@ -316130,7 +316298,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/horizon/default.nix",
                 "line": 43
             },
-            "name": "horizon-launcher-0.2.130",
+            "name": "horizon-launcher-0.2.137",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -316156,14 +316324,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "horizon-launcher-0.2.130",
+        "name": "horizon-launcher-0.2.137",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "horizon-launcher",
         "system": "x86_64-linux",
-        "version": "0.2.130",
+        "version": "0.2.137",
         "_attr": "horizon",
         "_repo": "forkprince"
     },
@@ -317173,7 +317341,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/light-studio/default.nix",
                 "line": 17
             },
-            "name": "light-studio-0.1.50",
+            "name": "light-studio-0.1.51",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -317222,14 +317390,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "light-studio-0.1.50",
+        "name": "light-studio-0.1.51",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "light-studio",
         "system": "x86_64-linux",
-        "version": "0.1.50",
+        "version": "0.1.51",
         "_attr": "light-studio",
         "_repo": "forkprince"
     },
@@ -321049,7 +321217,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/orca/default.nix",
                 "line": 20
             },
-            "name": "orca-1.4.322",
+            "name": "orca-1.4.323",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -321074,14 +321242,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "orca-1.4.322",
+        "name": "orca-1.4.323",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "orca",
         "system": "x86_64-linux",
-        "version": "1.4.322",
+        "version": "1.4.323",
         "_attr": "orca",
         "_repo": "forkprince"
     },
@@ -321763,7 +321931,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/passepartout/default.nix",
                 "line": 21
             },
-            "name": "passepartout-3.12.11",
+            "name": "passepartout-3.12.12",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -321788,14 +321956,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "passepartout-3.12.11",
+        "name": "passepartout-3.12.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "passepartout",
         "system": "x86_64-linux",
-        "version": "3.12.11",
+        "version": "3.12.12",
         "_attr": "passepartout",
         "_repo": "forkprince"
     },
@@ -322324,7 +322492,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/photon-studio/default.nix",
                 "line": 17
             },
-            "name": "photon-studio-0.1.96",
+            "name": "photon-studio-0.1.98",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -322373,14 +322541,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "photon-studio-0.1.96",
+        "name": "photon-studio-0.1.98",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "photon-studio",
         "system": "x86_64-linux",
-        "version": "0.1.96",
+        "version": "0.1.98",
         "_attr": "photon-studio",
         "_repo": "forkprince"
     },
@@ -324437,7 +324605,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261225.144",
+            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261226.145",
             "description": "Tiny, performant & 100% native client for Discord made in Rust",
             "homepage": "https://github.com/ViceVerse-cz/Serein",
             "identifiers": {
@@ -324505,7 +324673,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/serein/default.nix",
                 "line": 36
             },
-            "name": "serein-1.0.0-nightly.20261225.144",
+            "name": "serein-1.0.0-nightly.20261226.145",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -324531,14 +324699,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "serein-1.0.0-nightly.20261225.144",
+        "name": "serein-1.0.0-nightly.20261226.145",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "serein",
         "system": "x86_64-linux",
-        "version": "1.0.0-nightly.20261225.144",
+        "version": "1.0.0-nightly.20261226.145",
         "_attr": "serein",
         "_repo": "forkprince"
     },
@@ -324718,7 +324886,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/skykeep/default.nix",
                 "line": 64
             },
-            "name": "skykeep-0.3.0",
+            "name": "skykeep-0.4.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -324743,14 +324911,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "skykeep-0.3.0",
+        "name": "skykeep-0.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "skykeep",
         "system": "x86_64-linux",
-        "version": "0.3.0",
+        "version": "0.4.0",
         "_attr": "skykeep",
         "_repo": "forkprince"
     },
@@ -326849,7 +327017,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/vector-studio/default.nix",
                 "line": 17
             },
-            "name": "vector-studio-0.1.48",
+            "name": "vector-studio-0.1.49",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -326898,14 +327066,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "vector-studio-0.1.48",
+        "name": "vector-studio-0.1.49",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vector-studio",
         "system": "x86_64-linux",
-        "version": "0.1.48",
+        "version": "0.1.49",
         "_attr": "vector-studio",
         "_repo": "forkprince"
     },
@@ -326968,7 +327136,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/venture/default.nix",
                 "line": 27
             },
-            "name": "venture-0.3.2.4",
+            "name": "venture-0.3.3",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -326993,14 +327161,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "venture-0.3.2.4",
+        "name": "venture-0.3.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "venture",
         "system": "x86_64-linux",
-        "version": "0.3.2.4",
+        "version": "0.3.3",
         "_attr": "venture",
         "_repo": "forkprince"
     },
