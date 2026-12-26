@@ -400659,6 +400659,183 @@
         "_attr": "alpine-recovery",
         "_repo": "kugland"
     },
+    "nur.repos.kugland.apple-fonts": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Apple's San Francisco and New York font families",
+            "homepage": "https://developer.apple.com/fonts/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "apple-fonts",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "apple-fonts",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "maintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kugland/pkgs/apple-fonts/default.nix",
+                "line": 67
+            },
+            "name": "apple-fonts-0-2026-12-15",
+            "nonTeamMaintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/apple-fonts/default.nix#L64",
+            "problems": {},
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "apple-fonts-0-2026-12-15",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "apple-fonts",
+        "system": "x86_64-linux",
+        "version": "0-2026-12-15",
+        "_attr": "apple-fonts",
+        "_repo": "kugland"
+    },
     "nur.repos.kugland.auditok": {
         "meta": {
             "available": true,
@@ -421429,6 +421606,85 @@
         "_attr": "magpie",
         "_repo": "lonerOrz"
     },
+    "nur.repos.lonerOrz.meiro": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/elianiva/meiro/releases/tag/desktop-v0.9.8",
+            "description": "Lightweight desktop music player for YouTube Music",
+            "homepage": "https://github.com/elianiva/meiro",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "meiro",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "meiro",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "meiro",
+            "maintainers": [],
+            "name": "meiro-0.9.8",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/meiro/default.nix#L193",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "meiro-0.9.8",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "meiro",
+        "system": "x86_64-linux",
+        "version": "0.9.8",
+        "_attr": "meiro",
+        "_repo": "lonerOrz"
+    },
     "nur.repos.lonerOrz.minegrub-theme": {
         "meta": {
             "available": true,
@@ -423118,7 +423374,7 @@
             "maintainersPosition": {
                 "column": 7,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/qq/default.nix",
-                "line": 70
+                "line": 71
             },
             "name": "qq-3.2.36-2026-12-16",
             "nonTeamMaintainers": [
@@ -423137,7 +423393,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/qq/default.nix#L66",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/qq/default.nix#L67",
             "problems": {},
             "sourceProvenance": [
                 {
