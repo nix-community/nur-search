@@ -83182,7 +83182,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/adam0/pkgs/ioskeley-mono-custom-term-nl-nf/default.nix#L101",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/adam0/pkgs/ioskeley-mono-custom-term-nl-nf/default.nix#L111",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -314793,6 +314793,102 @@
         "system": "x86_64-linux",
         "version": "1.66.973",
         "_attr": "flux-markdown",
+        "_repo": "forkprince"
+    },
+    "nur.repos.forkprince.fluxdown": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "GPU-rendered download manager with a Rust engine",
+            "homepage": "https://fluxdown.zerx.dev/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "fluxdown",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "fluxdown",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Only",
+                "spdxId": "AGPL-3.0-only",
+                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
+            },
+            "mainProgram": "fluxdown",
+            "maintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/fluxdown/default.nix",
+                "line": 17
+            },
+            "name": "fluxdown-0.6.14",
+            "nonTeamMaintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/forkprince/pkgs/fluxdown/default.nix#L14",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "fluxdown-0.6.14",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "fluxdown",
+        "system": "x86_64-linux",
+        "version": "0.6.14",
+        "_attr": "fluxdown",
         "_repo": "forkprince"
     },
     "nur.repos.forkprince.fluxer-canary-bin": {
@@ -1014226,7 +1014322,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/mb/mbtiles2osmand/package.nix",
-                "line": 41
+                "line": 42
             },
             "name": "mbtiles2osmand-0-unstable-2021-01-01",
             "nonTeamMaintainers": [
@@ -1014280,7 +1014376,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sikmir/pkgs/by-name/mb/mbtiles2osmand/package.nix#L38",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sikmir/pkgs/by-name/mb/mbtiles2osmand/package.nix#L39",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -1053997,7 +1054093,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "yt-cli",
+                    "product": "youtrack-cli",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -1054011,7 +1054107,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "yt-cli",
+                        "product": "youtrack-cli",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -1054085,7 +1054181,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/yt/yt-cli/package.nix",
                 "line": 55
             },
-            "name": "yt-cli-0.27.0",
+            "name": "youtrack-cli-0.27.0",
             "nonTeamMaintainers": [
                 {
                     "email": "sikmir@disroot.org",
@@ -1054142,13 +1054238,13 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "yt-cli-0.27.0",
+        "name": "youtrack-cli-0.27.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "yt-cli",
+        "pname": "youtrack-cli",
         "system": "x86_64-linux",
         "version": "0.27.0",
         "_attr": "yt-cli",
