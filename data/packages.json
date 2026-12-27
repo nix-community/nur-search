@@ -263137,7 +263137,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7821",
+            "name": "magpie-0.1.7836",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -263163,14 +263163,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7821",
+        "name": "magpie-0.1.7836",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7821",
+        "version": "0.1.7836",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -402163,6 +402163,129 @@
         "_attr": "ffsubsync",
         "_repo": "kugland"
     },
+    "nur.repos.kugland.locale-en-xx": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Mixed international English locale with ISO and POSIX formats",
+            "homepage": "https://xyne.dev/projects/locale-en_xx/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "locale-en-xx",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "locale-en-xx",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "maintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kugland/pkgs/locale-en-xx/default.nix",
+                "line": 33
+            },
+            "name": "locale-en-xx-2017",
+            "nonTeamMaintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/locale-en-xx/default.nix#L30",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "locale-en-xx-2017",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "locale-en-xx",
+        "system": "x86_64-linux",
+        "version": "2017",
+        "_attr": "locale-en-xx",
+        "_repo": "kugland"
+    },
     "nur.repos.kugland.musescore": {
         "meta": {
             "available": true,
@@ -421737,6 +421860,133 @@
         "_attr": "kazumi",
         "_repo": "lonerOrz"
     },
+    "nur.repos.lonerOrz.kitab": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/t21dev/kitab/releases/tag/v1.70.2",
+            "description": "Fast, native reader for PDF, ebooks, comics and Markdown",
+            "homepage": "https://github.com/t21dev/kitab",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "kitab",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "kitab",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Plus",
+                "spdxId": "AGPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/AGPL-3.0-or-later.html"
+            },
+            "mainProgram": "kitab",
+            "maintainers": [
+                {
+                    "email": "2788892716@qq.com",
+                    "github": "lonerOrz",
+                    "githubId": 68736947,
+                    "name": "lonerOrz"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/kitab/default.nix",
+                "line": 178
+            },
+            "name": "kitab-1.70.2",
+            "nonTeamMaintainers": [
+                {
+                    "email": "2788892716@qq.com",
+                    "github": "lonerOrz",
+                    "githubId": 68736947,
+                    "name": "lonerOrz"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/kitab/default.nix#L172",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "kitab-1.70.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "kitab",
+        "system": "x86_64-linux",
+        "version": "1.70.2",
+        "_attr": "kitab",
+        "_repo": "lonerOrz"
+    },
     "nur.repos.lonerOrz.linux-wallpaperengine": {
         "meta": {
             "available": true,
@@ -422464,6 +422714,103 @@
         "system": "x86_64-linux",
         "version": "0.6.1",
         "_attr": "misterdownloadmanager",
+        "_repo": "lonerOrz"
+    },
+    "nur.repos.lonerOrz.mydouyin": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Open-source native multi-platform client for Douyin and other video, live and audio platforms",
+            "homepage": "https://github.com/margbug01/MyDouyin",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "mydouyin",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "mydouyin",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "mydouyin",
+            "maintainers": [
+                {
+                    "email": "2788892716@qq.com",
+                    "github": "lonerOrz",
+                    "githubId": 68736947,
+                    "name": "lonerOrz"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/mydouyin/default.nix",
+                "line": 128
+            },
+            "name": "mydouyin-0.3.40",
+            "nonTeamMaintainers": [
+                {
+                    "email": "2788892716@qq.com",
+                    "github": "lonerOrz",
+                    "githubId": 68736947,
+                    "name": "lonerOrz"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/mydouyin/default.nix#L123",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "mydouyin-0.3.40",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "mydouyin",
+        "system": "x86_64-linux",
+        "version": "0.3.40",
+        "_attr": "mydouyin",
         "_repo": "lonerOrz"
     },
     "nur.repos.lonerOrz.niri-git": {
@@ -1107982,7 +1108329,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/anomalyco/blood/releases/tag/v0.0.22",
+            "changelog": "https://github.com/anomalyco/blood/releases/tag/v0.0.23",
             "description": "Fast systems programming language that compiles to native code and WebAssembly",
             "homepage": "https://github.com/anomalyco/blood",
             "identifiers": {
@@ -1108027,7 +1108374,7 @@
             },
             "mainProgram": "blood",
             "maintainers": [],
-            "name": "blood-0.0.22",
+            "name": "blood-0.0.23",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1108053,14 +1108400,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "blood-0.0.22",
+        "name": "blood-0.0.23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "blood",
         "system": "x86_64-linux",
-        "version": "0.0.22",
+        "version": "0.0.23",
         "_attr": "blood",
         "_repo": "trev"
     },
@@ -1111484,7 +1111831,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/trev/packages/kagimcp/default.nix#L60",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/trev/packages/kagimcp/default.nix#L66",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
