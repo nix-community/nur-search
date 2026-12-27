@@ -29548,7 +29548,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-14.0.10",
+            "name": "ps5upload-14.0.12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -29573,14 +29573,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-14.0.10",
+        "name": "ps5upload-14.0.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "14.0.10",
+        "version": "14.0.12",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
@@ -210791,7 +210791,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/seppia-bin/default.nix",
-                "line": 81
+                "line": 89
             },
             "name": "seppia-bin-0.8.5",
             "nonTeamMaintainers": [
@@ -210808,7 +210808,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/seppia-bin/default.nix#L72",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/seppia-bin/default.nix#L80",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -294054,8 +294054,8 @@
     },
     "nur.repos.falconprogrammer.hyuga": {
         "meta": {
-            "available": true,
-            "broken": false,
+            "available": false,
+            "broken": true,
             "description": "Hyuga - Yet Another Hy Language Server",
             "homepage": "https://github.com/sakuraiyuta/hyuga",
             "identifiers": {
@@ -294137,7 +294137,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/falconprogrammer/pkgs/hyuga/default.nix",
-                "line": 57
+                "line": 59
             },
             "name": "hyuga-1.0.0-unstable-2025-01-26",
             "nonTeamMaintainers": [],
@@ -294178,8 +294178,12 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/hyuga/default.nix#L54",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/hyuga/default.nix#L56",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
@@ -294358,8 +294362,8 @@
     },
     "nur.repos.falconprogrammer.python-jwt_312": {
         "meta": {
-            "available": true,
-            "broken": false,
+            "available": false,
+            "broken": true,
             "description": "Module for generating and verifying JSON Web Tokens",
             "homepage": "https://pypi.org/project/python-jwt/",
             "identifiers": {
@@ -294440,7 +294444,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/falconprogrammer/pkgs/python-jwt/default.nix",
-                "line": 33
+                "line": 35
             },
             "name": "python3.12-python-jwt-4.2.0",
             "nonTeamMaintainers": [],
@@ -294481,8 +294485,12 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/python-jwt/default.nix#L30",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/python-jwt/default.nix#L32",
             "problems": {
+                "broken": {
+                    "kind": "broken",
+                    "message": "This package is broken."
+                },
                 "maintainerless": {
                     "kind": "maintainerless",
                     "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
@@ -294587,7 +294595,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/falconprogrammer/pkgs/python-jwt/default.nix",
-                "line": 33
+                "line": 35
             },
             "name": "python3.13-python-jwt-4.2.0",
             "nonTeamMaintainers": [],
@@ -294628,7 +294636,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/python-jwt/default.nix#L30",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/falconprogrammer/pkgs/python-jwt/default.nix#L32",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
