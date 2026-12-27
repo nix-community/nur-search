@@ -401268,9 +401268,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kugland/pkgs/bip39/default.nix",
-                "line": 37
+                "line": 41
             },
-            "name": "bip39-0.3.1",
+            "name": "bip39-0.4.0",
             "nonTeamMaintainers": [
                 {
                     "email": "kugland@gmail.com",
@@ -401334,19 +401334,19 @@
                 "x86_64-openbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/bip39/default.nix#L33",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/bip39/default.nix#L37",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "bip39-0.3.1",
+        "name": "bip39-0.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bip39",
         "system": "x86_64-linux",
-        "version": "0.3.1",
+        "version": "0.4.0",
         "_attr": "bip39",
         "_repo": "kugland"
     },
@@ -517451,7 +517451,7 @@
                 "s390x-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ba/balena-etcher/package.nix#L162",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/ba/balena-etcher/package.nix#L163",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -606465,7 +606465,7 @@
             "badPlatforms": [],
             "branch": "7.4",
             "broken": false,
-            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-prcm-ppu-ana-always-on, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
             "homepage": "https://www.kernel.org/",
             "identifiers": {
                 "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
@@ -606764,7 +606764,7 @@
             "badPlatforms": [],
             "branch": "7.4",
             "broken": false,
-            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-prcm-ppu-ana-always-on, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
             "homepage": "https://www.kernel.org/",
             "identifiers": {
                 "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
@@ -607063,7 +607063,7 @@
             "badPlatforms": [],
             "branch": "7.4",
             "broken": false,
-            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
+            "description": "The Linux kernel (with patches: bridge-stp-helper, request-key-helper, brcmfmac-bcm43342, h616-prcm-ppu-ana-always-on, h616-hdmi-01-clk-sunxi-ng-de2-fix-display-engine-3-3-definitions.patch, h616-hdmi-02-clk-sunxi-ng-de2-export-register-regmap-for-de33.patch, h616-hdmi-03-drm-sun4i-add-support-for-de33-csc.patch, h616-hdmi-04-drm-sun4i-vi-layer-limit-formats-for-de33.patch, h616-hdmi-05-drm-sun4i-reject-fractional-source-coordinates.patch, h616-hdmi-06-dt-bindings-display-allwinner-add-de33-planes.patch, h616-hdmi-07-drm-sun4i-add-de33-shared-plane-driver.patch, h616-hdmi-08-dt-bindings-display-allwinner-split-h616-de33-layer-reg-space.patch, h616-hdmi-09-drm-sun4i-switch-de33-to-split-plane-bindings.patch, h616-hdmi-10-dt-bindings-display-sun4i-tcon-add-r40-tcon-lcd.patch, h616-hdmi-11-dt-bindings-display-add-h616-display-engine-compatibles.patch, h616-hdmi-12-drm-sun4i-add-support-for-h616-tcon-top.patch, h616-hdmi-13-drm-sun4i-tcon-request-lvds-reset-as-shared.patch, h616-hdmi-14-drm-sun4i-tcon-top-route-lcd-tcons-to-the-lcd-pins.patch, h616-hdmi-15-drm-sun4i-tcon-add-support-for-r40-lcd.patch, h616-hdmi-16-drm-sun4i-add-h616-tcon-tv-support.patch, h616-hdmi-17-drm-sun4i-add-support-for-h616-hdmi-phy.patch, h616-hdmi-18-drm-sun4i-add-compatible-for-h616-display-engine.patch, h616-hdmi-19-arm64-dts-allwinner-h616-add-display-pipeline.patch, h616-hdmi-20-arm64-dts-allwinner-h616-enable-hdmi-on-several-boards.patch)",
             "homepage": "https://www.kernel.org/",
             "identifiers": {
                 "cpe": "cpe:2.3:o:linux:linux_kernel:7.4:*:*:*:*:*:*:*",
