@@ -6307,6 +6307,132 @@
         "_attr": "apex",
         "_repo": "AndrewKvalheim"
     },
+    "nur.repos.AndrewKvalheim.atomdrift-scan": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "ML-based malware scanner designed to detect 0-day attacks against the software supply-chain",
+            "homepage": "https://atomdrift.org/scan/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "atomdrift-scan",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "atomdrift-scan",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "atomscan",
+            "maintainers": [],
+            "name": "atomdrift-scan-3.4.2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/AndrewKvalheim/library/atomdrift-scan.pkg.nix#L33",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "atomdrift-scan-3.4.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "atomdrift-scan",
+        "system": "x86_64-linux",
+        "version": "3.4.2",
+        "_attr": "atomdrift-scan",
+        "_repo": "AndrewKvalheim"
+    },
     "nur.repos.AndrewKvalheim.blocky-ui": {
         "meta": {
             "available": false,
@@ -534833,7 +534959,7 @@
                 "file": "/nix/store/wyximwiwh176k5f5h49rwj9w3475bf19-source/pkgs/stdenv/generic/check-meta.nix",
                 "line": 527
             },
-            "name": "gt3-revisited-0.10.0",
+            "name": "gt3-revisited-0.11.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -534853,14 +534979,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gt3-revisited-0.10.0",
+        "name": "gt3-revisited-0.11.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gt3-revisited",
         "system": "x86_64-linux",
-        "version": "0.10.0",
+        "version": "0.11.1",
         "_attr": "gt3-revisited",
         "_repo": "mio"
     },
@@ -534913,7 +535039,7 @@
             "longDescription": "GT3 Revisited reimplements the Gran Turismo 3 A-Spec engine for modern\nplatforms. It contains no game data: the disc image you made from your\nown copy is read at run time (`gt3r /path/to/image.iso`).\n",
             "mainProgram": "gt3r",
             "maintainers": [],
-            "name": "gt3-revisited-0.10.0",
+            "name": "gt3-revisited-0.11.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -534933,14 +535059,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gt3-revisited-0.10.0",
+        "name": "gt3-revisited-0.11.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gt3-revisited",
         "system": "x86_64-linux",
-        "version": "0.10.0",
+        "version": "0.11.1",
         "_attr": "gt3-revisited-unwrapped",
         "_repo": "mio"
     },
@@ -1119375,7 +1119501,7 @@
             },
             "mainProgram": "deckcraft",
             "maintainers": [],
-            "name": "deckcraft-0.20.0",
+            "name": "deckcraft-0.21.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1119393,14 +1119519,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "deckcraft-0.20.0",
+        "name": "deckcraft-0.21.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "deckcraft",
         "system": "x86_64-linux",
-        "version": "0.20.0",
+        "version": "0.21.0",
         "_attr": "deckcraft",
         "_repo": "uriotv"
     },
