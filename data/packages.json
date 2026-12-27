@@ -3591,7 +3591,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/alvr-org/ALVR/commits/master/",
+            "changelog": "https://github.com/alvr-org/ALVR/commits/main/",
             "description": "Stream VR games from your PC to your headset via Wi-Fi",
             "homepage": "https://github.com/alvr-org/ALVR/",
             "identifiers": {
@@ -3666,9 +3666,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Adamekka/pkgs/alvr-git/default.nix",
-                "line": 65
+                "line": 66
             },
-            "name": "alvr-git-20.14.1-unstable-2026-11-08",
+            "name": "alvr-git-20.14.1-unstable-2026-12-22",
             "nonTeamMaintainers": [
                 {
                     "email": "luana@luana.dev.br",
@@ -3726,14 +3726,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "alvr-git-20.14.1-unstable-2026-11-08",
+        "name": "alvr-git-20.14.1-unstable-2026-12-22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "alvr-git",
         "system": "x86_64-linux",
-        "version": "20.14.1-unstable-2026-11-08",
+        "version": "20.14.1-unstable-2026-12-22",
         "_attr": "alvr-git",
         "_repo": "Adamekka"
     },
@@ -30763,9 +30763,9 @@
     },
     "nur.repos.MCSeekeri.alma": {
         "meta": {
-            "available": false,
+            "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/alma-releases/releases/tag/v0.4.2950",
+            "changelog": "https://github.com/yetone/alma-releases/releases/tag/v0.4.3134",
             "description": "GUI client for herdr and AI agent harness",
             "homepage": "https://alma.now",
             "identifiers": {
@@ -30800,11 +30800,13 @@
             "insecure": false,
             "license": {
                 "deprecated": false,
-                "free": false,
-                "fullName": "Unfree",
+                "free": true,
+                "fullName": "MIT License",
                 "licenseType": "simple",
-                "redistributable": false,
-                "shortName": "unfree"
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
             },
             "longDescription": "Alma is an AI agent harness and the desktop/mobile GUI client for herdr.\nIt runs Claude Code, Codex and pi agents as clean conversations, bundles\nits own browser, skills, MCP support and local-first storage.\n",
             "mainProgram": "alma",
@@ -30827,9 +30829,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/alma/default.nix",
-                "line": 154
+                "line": 155
             },
-            "name": "alma-0.4.2950",
+            "name": "alma-0.4.3134",
             "nonTeamMaintainers": [
                 {
                     "email": "mcseekeri@outlook.com",
@@ -30853,7 +30855,7 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/alma/default.nix#L139",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/alma/default.nix#L140",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -30861,17 +30863,17 @@
                     "shortName": "binaryNativeCode"
                 }
             ],
-            "unfree": true,
+            "unfree": false,
             "unsupported": false
         },
-        "name": "alma-0.4.2950",
+        "name": "alma-0.4.3134",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "alma",
         "system": "x86_64-linux",
-        "version": "0.4.2950",
+        "version": "0.4.3134",
         "_attr": "alma",
         "_repo": "MCSeekeri"
     },
@@ -31028,7 +31030,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.73",
+            "changelog": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.77",
             "description": "Native Linux desktop control for AI agents over MCP, Pi and CLI",
             "homepage": "https://github.com/agent-sh/computer-use-linux",
             "identifiers": {
@@ -31093,7 +31095,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/computer-use-linux/default.nix",
                 "line": 58
             },
-            "name": "computer-use-linux-0.7.73",
+            "name": "computer-use-linux-0.7.77",
             "nonTeamMaintainers": [
                 {
                     "email": "mcseekeri@outlook.com",
@@ -31145,14 +31147,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "computer-use-linux-0.7.73",
+        "name": "computer-use-linux-0.7.77",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "computer-use-linux",
         "system": "x86_64-linux",
-        "version": "0.7.73",
+        "version": "0.7.77",
         "_attr": "computer-use-linux",
         "_repo": "MCSeekeri"
     },
@@ -32684,7 +32686,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/rime-frost/default.nix",
                 "line": 56
             },
-            "name": "rime-frost-nightly-unstable-2026-12-22",
+            "name": "rime-frost-nightly-unstable-2026-12-27",
             "nonTeamMaintainers": [
                 {
                     "email": "mcseekeri@outlook.com",
@@ -32791,14 +32793,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rime-frost-nightly-unstable-2026-12-22",
+        "name": "rime-frost-nightly-unstable-2026-12-27",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rime-frost-nightly-unstable",
         "system": "x86_64-linux",
-        "version": "2026-12-22",
+        "version": "2026-12-27",
         "_attr": "rime-frost",
         "_repo": "MCSeekeri"
     },
@@ -33338,6 +33340,123 @@
         "system": "x86_64-linux",
         "version": "20.4.0",
         "_attr": "super-productivity",
+        "_repo": "MCSeekeri"
+    },
+    "nur.repos.MCSeekeri.tern": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/stencil-hq/tern/releases/tag/v1.0.5",
+            "description": "Native multiplexing terminal with the workspace wired in",
+            "downloadPage": "https://github.com/stencil-hq/tern/releases",
+            "homepage": "https://stencil.so/tern",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tern",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tern",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "longDescription": "Tern is a Rust-native terminal emulator built on StencilKit. Its panes\nrun in a per-user session daemon, so sessions survive closing the window\nor rebooting, and it brings git, editor, browser, notebook and agent panes\nbeside the shell. This package installs the Linux release together with\nits desktop entry, icons, file handlers and XFCE helper.\n",
+            "mainProgram": "tern",
+            "maintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/MCSeekeri/pkgs/tern/default.nix",
+                "line": 330
+            },
+            "name": "tern-1.0.5",
+            "nonTeamMaintainers": [
+                {
+                    "email": "mcseekeri@outlook.com",
+                    "github": "mcseekeri",
+                    "githubId": 20928094,
+                    "keys": [
+                        {
+                            "fingerprint": "5922 79AB D9D6 85EB 9D16  754C ECDC AD89 5A38 4A12"
+                        },
+                        {
+                            "fingerprint": "0762 A387 F160 76F1 116C  BF13 3276 6666 6666 6666"
+                        }
+                    ],
+                    "name": "MCSeekeri"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/MCSeekeri/pkgs/tern/default.nix#L312",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "tern-1.0.5",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "tern",
+        "system": "x86_64-linux",
+        "version": "1.0.5",
+        "_attr": "tern",
         "_repo": "MCSeekeri"
     },
     "nur.repos.MCSeekeri.unreal-gold": {
@@ -513442,7 +513561,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/tools/bigpemu/default.nix#L79",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/minegameYTB/pkgs/tools/bigpemu/default.nix#L83",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -526884,7 +527003,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/da/darling/package.nix",
-                "line": 395
+                "line": 401
             },
             "name": "darling-0.1.20260608-unstable-2026-12-26",
             "nonTeamMaintainers": [
@@ -526902,7 +527021,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/da/darling/package.nix#L391",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/da/darling/package.nix#L397",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -527093,7 +527212,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mio/by-name/da/darling/package.nix",
-                "line": 395
+                "line": 401
             },
             "name": "darling_patched-0.1.20260608-unstable-2026-12-26",
             "nonTeamMaintainers": [
@@ -607986,9 +608105,9 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/fenrig/libva-v4l2-request/commits/fix-kernel-6.6",
-            "description": "LibVA implementation for the Linux Video4Linux2 Request API",
-            "homepage": "https://github.com/fenrig/libva-v4l2-request/tree/fix-kernel-6.6",
+            "changelog": "https://xff.cz/git/libva-v4l2_request/log/",
+            "description": "LibVA backend for V4L2 stateless video decoders using the Media Request API",
+            "homepage": "https://xff.cz/git/libva-v4l2_request",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -608019,31 +608138,19 @@
                 }
             },
             "insecure": false,
-            "license": [
-                {
-                    "deprecated": true,
-                    "free": true,
-                    "fullName": "GNU Lesser General Public License v2.1",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "lgpl21",
-                    "spdxId": "LGPL-2.1",
-                    "url": "https://spdx.org/licenses/LGPL-2.1.html"
-                },
-                {
-                    "deprecated": false,
-                    "free": true,
-                    "fullName": "MIT License",
-                    "licenseType": "simple",
-                    "redistributable": true,
-                    "shortName": "mit",
-                    "spdxId": "MIT",
-                    "url": "https://spdx.org/licenses/MIT.html"
-                }
-            ],
-            "longDescription": "This is a fork that fixes the original bootlin's repository so that it actually compiles on modern Linux machines.\n\nIn order to use this you'll have to use the folllowing nixOS configuration:\n{\n  hardware.opengl = {\n    enable = true;\n    extraPackages = [ this_package ];\n  };\n  environment.sessionVariables = {\n    LIBVA_DRIVER_NAME = \"v4l2_request\";\n    LIBVA_V4L2_REQUEST_MEDIA_PATH = \"/dev/video0\"; # change this to point to your actual V4L2 decode/encode device\n  };\n}\n",
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "A VA-API (libva) backend driver for V4L2 stateless video decoders.\nSupports MPEG-2, H.264, HEVC, VP8, VP9 and AV1 when provided by the\nkernel driver.\n\nTo use it, enable hardware.graphics and add this package to\nhardware.graphics.extraPackages, then set:\n  LIBVA_DRIVER_NAME = \"v4l2_request\";\n  # Optional: restrict probing to one media controller\n  LIBVA_V4L2_REQUEST_MEDIA_PATH = \"/dev/media0\";\n",
             "maintainers": [],
-            "name": "libva-v4l2-request-fix-kernel-6.6",
+            "name": "libva-v4l2-request-1.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -608074,7 +608181,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nikpkgs/pkgs/libva-v4l2-request/default.nix#L47",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/nikpkgs/pkgs/libva-v4l2-request/default.nix#L38",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -608084,15 +608191,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "libva-v4l2-request-fix-kernel-6.6",
+        "name": "libva-v4l2-request-1.2",
         "outputName": "out",
         "outputs": {
-            "dev": null,
             "out": null
         },
-        "pname": "libva-v4l2-request-fix-kernel",
+        "pname": "libva-v4l2-request",
         "system": "x86_64-linux",
-        "version": "6.6",
+        "version": "1.2",
         "_attr": "libva-v4l2-request",
         "_repo": "nikpkgs"
     },
@@ -1252241,7 +1252347,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "description": "A cross-platform Python C extension for image/video super-resolution and multi-format image conversion powered by ncnn (Vulkan GPU & CPU), integrating four engines",
+            "description": "This is modified waifu2x-ncnn-vulkan, realsr-ncnn-vulkan realcugan-ncnn-vulkan, Export pyd and so files to Python",
             "homepage": "https://github.com/tonquer/waifu2x-vulkan",
             "identifiers": {
                 "cpeParts": {
@@ -1252318,7 +1252424,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "python3.13-sr-vulkan-3.2.0",
+            "name": "python3.13-sr-vulkan-2.2.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1252326,7 +1252432,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zerozawa/pkgs/sr-vulkan.nix#L62",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/zerozawa/pkgs/sr-vulkan.nix#L47",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1252342,7 +1252448,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.13-sr-vulkan-3.2.0",
+        "name": "python3.13-sr-vulkan-2.2.1",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -1252350,7 +1252456,7 @@
         },
         "pname": "python3.13-sr-vulkan",
         "system": "x86_64-linux",
-        "version": "3.2.0",
+        "version": "2.2.1",
         "_attr": "sr-vulkan",
         "_repo": "zerozawa"
     },
