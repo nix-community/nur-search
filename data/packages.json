@@ -1498005,7 +1498005,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix",
-                "line": 136
+                "line": 142
             },
             "name": "python3.14-coqui-tts-0.22.0",
             "nonTeamMaintainers": [
@@ -1498061,7 +1498061,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix#L137",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix#L143",
             "problems": {
                 "broken": {
                     "kind": "broken",
@@ -1503081,7 +1503081,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/funasr/default.nix",
-                "line": 91
+                "line": 97
             },
             "name": "python3.14-funasr-1.5.0-unstable-2026-12-28",
             "nonTeamMaintainers": [
@@ -1503137,7 +1503137,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/funasr/default.nix#L92",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/funasr/default.nix#L98",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -1506147,160 +1506147,6 @@
         "system": "x86_64-linux",
         "version": "3.8.0",
         "_attr": "imewlconverter",
-        "_repo": "xddxdd"
-    },
-    "nur.repos.xddxdd.invisible-firefox-unwrapped": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Firefox with anti fingerprinting modifications",
-            "homepage": "https://github.com/feder-cr/invisible-firefox",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "invisible-firefox-unwrapped",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "invisible-firefox-unwrapped",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Mozilla Public License 2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mpl20",
-                "spdxId": "MPL-2.0",
-                "url": "https://spdx.org/licenses/MPL-2.0.html"
-            },
-            "mainProgram": "firefox",
-            "maintainers": [
-                {
-                    "email": "b980120@hotmail.com",
-                    "github": "xddxdd",
-                    "githubId": 5778879,
-                    "keys": [
-                        {
-                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
-                        },
-                        {
-                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
-                        }
-                    ],
-                    "name": "Yuhui Xu"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 11,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/invisible-firefox-unwrapped/default.nix",
-                "line": 27
-            },
-            "maxSilent": 14400,
-            "name": "invisible-firefox-unwrapped-151.0",
-            "nonTeamMaintainers": [
-                {
-                    "email": "b980120@hotmail.com",
-                    "github": "xddxdd",
-                    "githubId": 5778879,
-                    "keys": [
-                        {
-                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
-                        },
-                        {
-                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
-                        }
-                    ],
-                    "name": "Yuhui Xu"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/invisible-firefox-unwrapped/default.nix#L24",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "invisible-firefox-unwrapped-151.0",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "out": null,
-            "symbols": null
-        },
-        "pname": "invisible-firefox-unwrapped",
-        "system": "x86_64-linux",
-        "version": "151.0",
-        "_attr": "invisible-firefox-unwrapped",
         "_repo": "xddxdd"
     },
     "nur.repos.xddxdd.invisible-firefox-unwrapped-bin": {
@@ -1513778,7 +1513624,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "mlat-client",
+                    "product": "mlatclient",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -1513792,7 +1513638,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "mlat-client",
+                        "product": "mlatclient",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -1513868,7 +1513714,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mlat-client/default.nix",
                 "line": 35
             },
-            "name": "mlat-client-0.4.2",
+            "name": "mlatclient-0.4.2",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1513927,13 +1513773,13 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mlat-client-0.4.2",
+        "name": "mlatclient-0.4.2",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "mlat-client",
+        "pname": "mlatclient",
         "system": "x86_64-linux",
         "version": "0.4.2",
         "_attr": "mlat-client",
@@ -1514652,7 +1514498,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix",
-                "line": 41
+                "line": 43
             },
             "name": "n8n-openai-bridge-0.0.17",
             "nonTeamMaintainers": [
@@ -1514700,7 +1514546,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix#L37",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix#L39",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -1559590,7 +1559436,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix",
-                "line": 136
+                "line": 142
             },
             "name": "python3.14-coqui-tts-0.22.0",
             "nonTeamMaintainers": [
@@ -1559646,7 +1559492,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix#L137",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/coqui-tts/default.nix#L143",
             "problems": {
                 "broken": {
                     "kind": "broken",
@@ -1560814,7 +1560660,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/python-packages/funasr/default.nix",
-                "line": 91
+                "line": 97
             },
             "name": "python3.14-funasr-1.5.0-unstable-2026-12-28",
             "nonTeamMaintainers": [
@@ -1560870,7 +1560716,7 @@
                 "x86_64-freebsd",
                 "aarch64-freebsd"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/funasr/default.nix#L92",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/python-packages/funasr/default.nix#L98",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -1580252,160 +1580098,6 @@
         "_attr": "uncategorized.imewlconverter",
         "_repo": "xddxdd"
     },
-    "nur.repos.xddxdd.uncategorized.invisible-firefox-unwrapped": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Firefox with anti fingerprinting modifications",
-            "homepage": "https://github.com/feder-cr/invisible-firefox",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "invisible-firefox-unwrapped",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "invisible-firefox-unwrapped",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Mozilla Public License 2.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mpl20",
-                "spdxId": "MPL-2.0",
-                "url": "https://spdx.org/licenses/MPL-2.0.html"
-            },
-            "mainProgram": "firefox",
-            "maintainers": [
-                {
-                    "email": "b980120@hotmail.com",
-                    "github": "xddxdd",
-                    "githubId": 5778879,
-                    "keys": [
-                        {
-                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
-                        },
-                        {
-                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
-                        }
-                    ],
-                    "name": "Yuhui Xu"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 11,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/invisible-firefox-unwrapped/default.nix",
-                "line": 27
-            },
-            "maxSilent": 14400,
-            "name": "invisible-firefox-unwrapped-151.0",
-            "nonTeamMaintainers": [
-                {
-                    "email": "b980120@hotmail.com",
-                    "github": "xddxdd",
-                    "githubId": 5778879,
-                    "keys": [
-                        {
-                            "fingerprint": "2306 7C13 B6AE BDD7 C0BB  5673 27F3 1700 E751 EC22"
-                        },
-                        {
-                            "fingerprint": "B195 E8FB 873E 6020 DCD1  C0C6 B50E C319 385F CB0D"
-                        }
-                    ],
-                    "name": "Yuhui Xu"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/invisible-firefox-unwrapped/default.nix#L24",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "invisible-firefox-unwrapped-151.0",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "out": null,
-            "symbols": null
-        },
-        "pname": "invisible-firefox-unwrapped",
-        "system": "x86_64-linux",
-        "version": "151.0",
-        "_attr": "uncategorized.invisible-firefox-unwrapped",
-        "_repo": "xddxdd"
-    },
     "nur.repos.xddxdd.uncategorized.invisible-firefox-unwrapped-bin": {
         "meta": {
             "available": false,
@@ -1583200,7 +1582892,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "mlat-client",
+                    "product": "mlatclient",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -1583214,7 +1582906,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "mlat-client",
+                        "product": "mlatclient",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -1583290,7 +1582982,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/mlat-client/default.nix",
                 "line": 35
             },
-            "name": "mlat-client-0.4.2",
+            "name": "mlatclient-0.4.2",
             "nonTeamMaintainers": [
                 {
                     "email": "b980120@hotmail.com",
@@ -1583349,13 +1583041,13 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mlat-client-0.4.2",
+        "name": "mlatclient-0.4.2",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "mlat-client",
+        "pname": "mlatclient",
         "system": "x86_64-linux",
         "version": "0.4.2",
         "_attr": "uncategorized.mlat-client",
@@ -1583546,7 +1583238,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix",
-                "line": 41
+                "line": 43
             },
             "name": "n8n-openai-bridge-0.0.17",
             "nonTeamMaintainers": [
@@ -1583594,7 +1583286,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix#L37",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/xddxdd/pkgs/uncategorized/n8n-openai-bridge/default.nix#L39",
             "problems": {},
             "unfree": false,
             "unsupported": false
