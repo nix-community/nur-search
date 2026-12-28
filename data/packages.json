@@ -5029,7 +5029,7 @@
             },
             "mainProgram": "dagger",
             "maintainers": [],
-            "name": "dagger-0.21.12",
+            "name": "dagger-1.0.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -5048,14 +5048,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dagger-0.21.12",
+        "name": "dagger-1.0.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dagger",
         "system": "x86_64-linux",
-        "version": "0.21.12",
+        "version": "1.0.0",
         "_attr": "dagger",
         "_repo": "Alxandr"
     },
@@ -747592,7 +747592,7 @@
         "meta": {
             "available": false,
             "broken": false,
-            "changelog": "https://gitlab.com/UniQMG/tetrio-plus/-/releases/electron-v0.28.0-tetrio-v11",
+            "changelog": "https://gitlab.com/UniQMG/tetrio-plus/-/releases/electron-0.28.5-tetrio-v11",
             "description": "Modified TETR.IO desktop app.asar with many customization tools",
             "downloadPage": "https://gitlab.com/UniQMG/tetrio-plus/-/releases",
             "homepage": "https://gitlab.com/UniQMG/tetrio-plus",
@@ -747670,9 +747670,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/juxgd/pkgs/tetrio-plus/default.nix",
-                "line": 103
+                "line": 108
             },
-            "name": "tetrio-plus-0.28.0",
+            "name": "tetrio-plus-0.28.5",
             "nonTeamMaintainers": [
                 {
                     "email": "davidtianli@gmail.com",
@@ -747722,19 +747722,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/juxgd/pkgs/tetrio-plus/default.nix#L90",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/juxgd/pkgs/tetrio-plus/default.nix#L95",
             "problems": {},
             "unfree": true,
             "unsupported": false
         },
-        "name": "tetrio-plus-0.28.0",
+        "name": "tetrio-plus-0.28.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tetrio-plus",
         "system": "x86_64-linux",
-        "version": "0.28.0",
+        "version": "0.28.5",
         "_attr": "tetrio-plus",
         "_repo": "juxgd"
     },
@@ -986848,6 +986848,216 @@
         "_attr": "error-pages",
         "_repo": "pedorich-n"
     },
+    "nur.repos.pedorich-n.otto-light-theme": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Otto Light theme for KDE Plasma",
+            "homepage": "https://gitlab.com/jomada/otto-light",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "otto-light-theme",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "otto-light-theme",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "maintainers": [],
+            "name": "otto-light-theme-unstable-2025-01-17",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/pedorich-n/pkgs/otto-light-theme/package.nix#L42",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "otto-light-theme-unstable-2025-01-17",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "otto-light-theme-unstable",
+        "system": "x86_64-linux",
+        "version": "2025-01-17",
+        "_attr": "otto-light-theme",
+        "_repo": "pedorich-n"
+    },
+    "nur.repos.pedorich-n.otto-theme": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Otto theme for KDE Plasma",
+            "homepage": "https://gitlab.com/jomada/otto",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "otto-theme",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "otto-theme",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "maintainers": [],
+            "name": "otto-theme-unstable-2025-01-17",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/pedorich-n/pkgs/otto-theme/package.nix#L42",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "otto-theme-unstable-2025-01-17",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "otto-theme-unstable",
+        "system": "x86_64-linux",
+        "version": "2025-01-17",
+        "_attr": "otto-theme",
+        "_repo": "pedorich-n"
+    },
     "nur.repos.pedorich-n.rustic-exporter": {
         "meta": {
             "available": true,
@@ -987128,6 +987338,293 @@
         "system": "x86_64-linux",
         "version": "",
         "_attr": "sievectl",
+        "_repo": "pedorich-n"
+    },
+    "nur.repos.pedorich-n.vim-tomorrow-theme": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Tomorrow theme for Vim",
+            "homepage": "https://github.com/chriskempson/tomorrow-theme",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "tomorrow-theme",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "tomorrow-theme",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [],
+            "name": "vimplugin-tomorrow-theme-unstable-2022-07-09",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/pedorich-n/pkgs/vim-tomorrow-theme/package.nix#L22",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "vimplugin-tomorrow-theme-unstable-2022-07-09",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "vimplugin-tomorrow-theme-unstable",
+        "system": "x86_64-linux",
+        "version": "2022-07-09",
+        "_attr": "vim-tomorrow-theme",
+        "_repo": "pedorich-n"
+    },
+    "nur.repos.pedorich-n.zsh-tab-title": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Zsh plugin to set the terminal tab title according to current directory or running process",
+            "homepage": "https://github.com/trystan2k/zsh-tab-title",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "zsh-tab-title",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "zsh-tab-title",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [],
+            "name": "zsh-tab-title-3.4.0-unstable-2026-05-28",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "x86_64-solaris",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/pedorich-n/pkgs/zsh-tab-title/package.nix#L36",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "zsh-tab-title-3.4.0-unstable-2026-05-28",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "zsh-tab-title",
+        "system": "x86_64-linux",
+        "version": "3.4.0-unstable-2026-05-28",
+        "_attr": "zsh-tab-title",
         "_repo": "pedorich-n"
     },
     "nur.repos.petrichor.dart-sass": {
