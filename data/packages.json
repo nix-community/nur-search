@@ -194942,7 +194942,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
+            "changelog": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2",
             "description": "Third-party Bilibili client developed in Flutter",
             "homepage": "https://github.com/bggRGjQaUbCoE/PiliPlus",
             "identifiers": {
@@ -195007,7 +195007,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/piliplus/default.nix",
                 "line": 33
             },
-            "name": "piliplus-2.2.2-pre",
+            "name": "piliplus-2.2.2-pre2",
             "nonTeamMaintainers": [
                 {
                     "email": "ulysseszhan@gmail.com",
@@ -195058,7 +195058,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "piliplus-2.2.2-pre",
+        "name": "piliplus-2.2.2-pre2",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -195067,7 +195067,7 @@
         },
         "pname": "piliplus",
         "system": "x86_64-linux",
-        "version": "2.2.2-pre",
+        "version": "2.2.2-pre2",
         "_attr": "piliplus",
         "_repo": "ccicnce113424"
     },
@@ -196684,7 +196684,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/svt-av1-hdr/package.nix",
-                "line": 85
+                "line": 79
             },
             "name": "svt-av1-hdr-4.3.2",
             "nonTeamMaintainers": [
@@ -196751,7 +196751,7 @@
                 "x86_64-openbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/svt-av1-hdr/package.nix#L71",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ccicnce113424/pkgs/svt-av1-hdr/package.nix#L65",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -784101,7 +784101,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/lyren/default.nix",
-                "line": 210
+                "line": 217
             },
             "name": "lyren-0.1.14",
             "nonTeamMaintainers": [
@@ -784118,7 +784118,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/lyren/default.nix#L204",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lonerOrz/pkgs/lyren/default.nix#L211",
             "problems": {},
             "sourceProvenance": [
                 {
@@ -897885,7 +897885,7 @@
                 "x86_64-darwin",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L318",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/gt/gt5-recomp/package.nix#L320",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -899747,6 +899747,215 @@
         "system": "x86_64-linux",
         "version": "0.8.2",
         "_attr": "inhale-launcher",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.inkscape-with-extensions_patched": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Vector graphics editor",
+            "homepage": "https://www.inkscape.org",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "inkscape",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "inkscape",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "longDescription": "Inkscape is a feature-rich vector graphics editor that edits\nfiles in the W3C SVG (Scalable Vector Graphics) file format.\n\nIf you want to import .eps files install ps2edit.\n",
+            "mainProgram": "inkscape",
+            "maintainers": [
+                {
+                    "email": "jtojnar@gmail.com",
+                    "github": "jtojnar",
+                    "githubId": 705123,
+                    "matrix": "@jtojnar:matrix.org",
+                    "name": "Jan Tojnar"
+                },
+                {
+                    "email": "nix@nixlink.net",
+                    "github": "x123",
+                    "githubId": 5481629,
+                    "name": "x123"
+                },
+                {
+                    "email": "luflosi@luflosi.de",
+                    "github": "Luflosi",
+                    "githubId": 15217907,
+                    "keys": [
+                        {
+                            "fingerprint": "66D1 3048 2B5F 2069 81A6  6B83 6F98 7CCF 224D 20B9"
+                        }
+                    ],
+                    "name": "Luflosi"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/wyximwiwh176k5f5h49rwj9w3475bf19-source/pkgs/applications/graphics/inkscape/default.nix",
+                "line": 225
+            },
+            "name": "inkscape-1.4.4",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jtojnar@gmail.com",
+                    "github": "jtojnar",
+                    "githubId": 705123,
+                    "matrix": "@jtojnar:matrix.org",
+                    "name": "Jan Tojnar"
+                },
+                {
+                    "email": "nix@nixlink.net",
+                    "github": "x123",
+                    "githubId": 5481629,
+                    "name": "x123"
+                },
+                {
+                    "email": "luflosi@luflosi.de",
+                    "github": "Luflosi",
+                    "githubId": 15217907,
+                    "keys": [
+                        {
+                            "fingerprint": "66D1 3048 2B5F 2069 81A6  6B83 6F98 7CCF 224D 20B9"
+                        }
+                    ],
+                    "name": "Luflosi"
+                }
+            ],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/mio-aotearoa/nurpkgs/blob/HEAD/pkgs/applications/graphics/inkscape/default.nix#L222",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "inkscape-with-extensions-1.4.4",
+        "outputName": "out",
+        "outputs": {
+            "man": null,
+            "out": null
+        },
+        "pname": "inkscape-with-extensions",
+        "system": "x86_64-linux",
+        "version": "1.4.4",
+        "_attr": "inkscape-with-extensions_patched",
         "_repo": "mio"
     },
     "nur.repos.mio.insta360-studio": {
@@ -1204708,7 +1204917,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.72",
+            "changelog": "https://github.com/agent-sh/computer-use-linux/releases/tag/v0.7.77",
             "description": "MCP server and CLI to control a Linux desktop",
             "homepage": "https://github.com/agent-sh/computer-use-linux",
             "identifiers": {
@@ -1204753,7 +1204962,7 @@
             },
             "mainProgram": "computer-use-linux",
             "maintainers": [],
-            "name": "computer-use-linux-0.7.72",
+            "name": "computer-use-linux-0.7.77",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1204772,14 +1204981,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "computer-use-linux-0.7.72",
+        "name": "computer-use-linux-0.7.77",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "computer-use-linux",
         "system": "x86_64-linux",
-        "version": "0.7.72",
+        "version": "0.7.77",
         "_attr": "computer-use-linux",
         "_repo": "ryan4yin"
     },
@@ -1204787,7 +1204996,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.8",
+            "changelog": "https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.86.0",
             "description": "Desktop-automation driver for computer-use agents (MCP/CLI)",
             "homepage": "https://github.com/trycua/cua",
             "identifiers": {
@@ -1204832,7 +1205041,7 @@
             },
             "mainProgram": "cua-driver",
             "maintainers": [],
-            "name": "cua-driver-0.76.8",
+            "name": "cua-driver-0.86.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1204850,14 +1205059,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cua-driver-0.76.8",
+        "name": "cua-driver-0.86.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cua-driver",
         "system": "x86_64-linux",
-        "version": "0.76.8",
+        "version": "0.86.0",
         "_attr": "cua-driver",
         "_repo": "ryan4yin"
     },
@@ -1204865,7 +1205074,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+            "changelog": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
             "description": "Open-source agent harness developed by DeepSeek AI",
             "downloadPage": "https://www.npmjs.com/package/@deepseek-ai/dsh",
             "homepage": "https://github.com/deepseek-ai/deepseek-harness",
@@ -1204911,7 +1205120,7 @@
             },
             "mainProgram": "dsh",
             "maintainers": [],
-            "name": "dsh-0.3.0-rc.4",
+            "name": "dsh-0.4.0-rc.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1205018,14 +1205227,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dsh-0.3.0-rc.4",
+        "name": "dsh-0.4.0-rc.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dsh",
         "system": "x86_64-linux",
-        "version": "0.3.0-rc.4",
+        "version": "0.4.0-rc.1",
         "_attr": "dsh",
         "_repo": "ryan4yin"
     },
