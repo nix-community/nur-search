@@ -265872,7 +265872,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/definfo/pkgs/dnsmasq-china-list_smartdns/default.nix",
                 "line": 42
             },
-            "name": "dnsmasq-china-list-0-unstable-2026-12-20",
+            "name": "dnsmasq-china-list-0-unstable-2026-12-24",
             "nonTeamMaintainers": [
                 {
                     "email": "hjsdbb1@gmail.com",
@@ -265971,14 +265971,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dnsmasq-china-list-0-unstable-2026-12-20",
+        "name": "dnsmasq-china-list-0-unstable-2026-12-24",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dnsmasq-china-list",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-20",
+        "version": "0-unstable-2026-12-24",
         "_attr": "dnsmasq-china-list_smartdns",
         "_repo": "definfo"
     },
@@ -345182,7 +345182,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/hhr2020/pkgs/celechron/default.nix",
-                "line": 109
+                "line": 124
             },
             "name": "celechron-1.3.1",
             "nonTeamMaintainers": [
@@ -345277,7 +345277,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/celechron/default.nix#L106",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/celechron/default.nix#L121",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -345463,145 +345463,6 @@
         "_attr": "ez4connect",
         "_repo": "hhr2020"
     },
-    "nur.repos.hhr2020.fiz": {
-        "meta": {
-            "available": true,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
-                    },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
-                }
-            ],
-            "broken": false,
-            "changelog": "https://github.com/CrazySpottedDove/fiz/releases/tag/app-v0.3.9",
-            "description": "\u9ad8\u901f\u7b80\u6d01\u7684\u5b66\u5728\u6d59\u5927\u7b2c\u4e09\u65b9",
-            "homepage": "https://github.com/CrazySpottedDove/fiz",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "fiz",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "fiz",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "fiz",
-            "maintainers": [
-                {
-                    "github": "HHR2020",
-                    "githubId": 76608828,
-                    "name": "hhr2020"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/hhr2020/pkgs/fiz/default.nix",
-                "line": 75
-            },
-            "name": "fiz-0.3.9",
-            "nonTeamMaintainers": [
-                {
-                    "github": "HHR2020",
-                    "githubId": 76608828,
-                    "name": "hhr2020"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "aarch64-darwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "x86_64-solaris",
-                "aarch64-linux",
-                "armv6l-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv64-linux",
-                "s390x-linux",
-                "x86_64-linux",
-                "aarch64-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "powerpc-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "i686-windows",
-                "x86_64-windows",
-                "armv5tel-linux",
-                "armv7a-linux",
-                "m68k-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mipsel-linux",
-                "mips64el-linux",
-                "riscv32-linux",
-                "armv6l-netbsd",
-                "mipsel-netbsd",
-                "riscv64-netbsd",
-                "riscv32-none",
-                "x86_64-redox",
-                "wasm32-wasip1",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/fiz/default.nix#L73",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "fiz-0.3.9",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "fiz",
-        "system": "x86_64-linux",
-        "version": "0.3.9",
-        "_attr": "fiz",
-        "_repo": "hhr2020"
-    },
     "nur.repos.hhr2020.loko": {
         "meta": {
             "available": true,
@@ -345774,7 +345635,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/HMBSbige/NatTypeTester/releases/tag/10.0.10",
+            "changelog": "https://github.com/HMBSbige/NatTypeTester/releases/tag/11.0.0",
             "description": "\u6d4b\u8bd5\u5f53\u524d\u7f51\u7edc\u7684 NAT \u7c7b\u578b\uff08STUN\uff09",
             "homepage": "https://github.com/HMBSbige/NatTypeTester",
             "identifiers": {
@@ -345828,9 +345689,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/hhr2020/pkgs/nattypetester/default.nix",
-                "line": 116
+                "line": 119
             },
-            "name": "nattypetester-10.0.10",
+            "name": "nattypetester-11.0.0",
             "nonTeamMaintainers": [
                 {
                     "github": "HHR2020",
@@ -345845,19 +345706,19 @@
                 "x86_64-linux",
                 "aarch64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/nattypetester/default.nix#L112",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/nattypetester/default.nix#L115",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "nattypetester-10.0.10",
+        "name": "nattypetester-11.0.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nattypetester",
         "system": "x86_64-linux",
-        "version": "10.0.10",
+        "version": "11.0.0",
         "_attr": "nattypetester",
         "_repo": "hhr2020"
     },
@@ -345909,12 +345770,12 @@
             },
             "mainProgram": "q5go",
             "maintainers": [],
-            "name": "q5go-2.1.3-unstable-2023-05-01",
+            "name": "q5go-2.1.3-unstable-2026-08-09",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/q5go/default.nix#L85",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/q5go/default.nix#L86",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -345924,131 +345785,15 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "q5go-2.1.3-unstable-2023-05-01",
+        "name": "q5go-2.1.3-unstable-2026-08-09",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "q5go",
         "system": "x86_64-linux",
-        "version": "2.1.3-unstable-2023-05-01",
+        "version": "2.1.3-unstable-2026-08-09",
         "_attr": "q5go",
-        "_repo": "hhr2020"
-    },
-    "nur.repos.hhr2020.qbittorrent-dual-boot": {
-        "meta": {
-            "available": false,
-            "broken": false,
-            "description": "Sync qBittorrent data between Linux and Windows dual boot",
-            "homepage": "https://github.com/Ovenoboyo/qbittorrent_dual_boot",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "qbittorrent-dual-boot",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "qbittorrent-dual-boot",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": false,
-                "fullName": "Unfree",
-                "licenseType": "simple",
-                "redistributable": false,
-                "shortName": "unfree"
-            },
-            "mainProgram": "qbittorrent-dual-boot",
-            "maintainers": [
-                {
-                    "github": "HHR2020",
-                    "githubId": 76608828,
-                    "name": "hhr2020"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/hhr2020/pkgs/qbittorrent-dual-boot/default.nix",
-                "line": 30
-            },
-            "name": "qbittorrent-dual-boot-1.0.0",
-            "nonTeamMaintainers": [
-                {
-                    "github": "HHR2020",
-                    "githubId": 76608828,
-                    "name": "hhr2020"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "aarch64-darwin",
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/qbittorrent-dual-boot/default.nix#L27",
-            "problems": {},
-            "unfree": true,
-            "unsupported": false
-        },
-        "name": "qbittorrent-dual-boot-1.0.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "qbittorrent-dual-boot",
-        "system": "x86_64-linux",
-        "version": "1.0.0",
-        "_attr": "qbittorrent-dual-boot",
         "_repo": "hhr2020"
     },
     "nur.repos.hhr2020.qbittorrent-dual-boot-py": {
@@ -346233,7 +345978,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/pkgforge/soar/blob/v0.14.2/CHANGELOG.md",
+            "changelog": "https://github.com/pkgforge/soar/blob/v0.15.0/CHANGELOG.md",
             "description": "Package manager for Static Binaries and Portable Formats",
             "homepage": "https://github.com/pkgforge/soar",
             "identifiers": {
@@ -346287,9 +346032,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/hhr2020/pkgs/soar/default.nix",
-                "line": 42
+                "line": 68
             },
-            "name": "soar-0.14.2",
+            "name": "soar-0.15.0",
             "nonTeamMaintainers": [
                 {
                     "github": "HHR2020",
@@ -346321,19 +346066,19 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/soar/default.nix#L37",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/hhr2020/pkgs/soar/default.nix#L63",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "soar-0.14.2",
+        "name": "soar-0.15.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "soar",
         "system": "x86_64-linux",
-        "version": "0.14.2",
+        "version": "0.15.0",
         "_attr": "soar",
         "_repo": "hhr2020"
     },
@@ -748036,6 +747781,128 @@
         "_attr": "brb",
         "_repo": "jz"
     },
+    "nur.repos.jz.dcr-wim": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/jzbz/dcr-wim/releases/tag/v0.1.0",
+            "description": "Decred \u2014 Was It Mixed: lightweight SPV compliance CLI for detecting StakeShuffle CoinJoin deposits",
+            "homepage": "https://github.com/jzbz/dcr-wim",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "dcr-wim",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "dcr-wim",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "ISC License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "isc",
+                "spdxId": "ISC",
+                "url": "https://spdx.org/licenses/ISC.html"
+            },
+            "mainProgram": "dcr-wim",
+            "maintainers": [],
+            "name": "dcr-wim-0.1.0",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/jz/pkgs/dcr-wim/default.nix#L39",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "dcr-wim-0.1.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "dcr-wim",
+        "system": "x86_64-linux",
+        "version": "0.1.0",
+        "_attr": "dcr-wim",
+        "_repo": "jz"
+    },
     "nur.repos.jz.gflex": {
         "meta": {
             "available": true,
@@ -894007,6 +893874,113 @@
         "system": "x86_64-linux",
         "version": "5.15.0",
         "_attr": "floccus-firefox",
+        "_repo": "mio"
+    },
+    "nur.repos.mio.fm1-emu": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Emulator for the M-VAVE FM-1 pocket synth",
+            "homepage": "https://github.com/joakimeriksson/fm1-emu",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "fm1-emu",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "fm1-emu",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "fm1-live",
+            "maintainers": [],
+            "name": "fm1-emu-0.6.1-unstable-2026-12-23",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/fm/fm1-emu/package.nix#L47",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "fm1-emu-0.6.1-unstable-2026-12-23",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "fm1-emu",
+        "system": "x86_64-linux",
+        "version": "0.6.1-unstable-2026-12-23",
+        "_attr": "fm1-emu",
         "_repo": "mio"
     },
     "nur.repos.mio.forester": {
