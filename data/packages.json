@@ -82359,6 +82359,90 @@
         "_attr": "bibata.original.cursors.rosepine-moon",
         "_repo": "adam0"
     },
+    "nur.repos.adam0.camoucat": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Anti-detect Firefox build for web automation, formerly Camoufox (binary package)",
+            "homepage": "https://github.com/daijro/camoucat",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "camoucat",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "camoucat",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Mozilla Public License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mpl20",
+                "spdxId": "MPL-2.0",
+                "url": "https://spdx.org/licenses/MPL-2.0.html"
+            },
+            "mainProgram": "camoufox",
+            "maintainers": [],
+            "name": "camoucat-159.0-beta.43",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/adam0/pkgs/camoucat/default.nix#L100",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "camoucat-159.0-beta.43",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "camoucat",
+        "system": "x86_64-linux",
+        "version": "159.0-beta.43",
+        "_attr": "camoucat",
+        "_repo": "adam0"
+    },
     "nur.repos.adam0.canvas-api-mcp": {
         "meta": {
             "available": true,
@@ -82988,6 +83072,106 @@
         "_attr": "excalidash-mcp",
         "_repo": "adam0"
     },
+    "nur.repos.adam0.goandbypasscloudflare": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "FlareSolverr-compatible Cloudflare challenge solver using a Camoufox browser pool",
+            "homepage": "https://github.com/athuld/GoAndBypassCloudflare",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "goandbypasscloudflare",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "goandbypasscloudflare",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "goandbypasscloudflare",
+            "maintainers": [],
+            "name": "goandbypasscloudflare-3.0.11",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/adam0/pkgs/goandbypasscloudflare/default.nix#L55",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "goandbypasscloudflare-3.0.11",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "goandbypasscloudflare",
+        "system": "x86_64-linux",
+        "version": "3.0.11",
+        "_attr": "goandbypasscloudflare",
+        "_repo": "adam0"
+    },
     "nur.repos.adam0.gotifyPlugins.authentik": {
         "meta": {
             "available": true,
@@ -83134,7 +83318,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-25",
+            "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-28",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -83175,14 +83359,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-25",
+        "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-28",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gruvbox-plus-icons",
         "system": "x86_64-linux",
-        "version": "6.7.0-unstable-2026-12-25",
+        "version": "6.7.0-unstable-2026-12-28",
         "_attr": "gruvbox-plus-icons",
         "_repo": "adam0"
     },
@@ -83467,7 +83651,7 @@
             },
             "mainProgram": "hypruse",
             "maintainers": [],
-            "name": "hypruse-0.17.0",
+            "name": "hypruse-0.17.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -83508,7 +83692,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hypruse-0.17.0",
+        "name": "hypruse-0.17.1",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -83516,7 +83700,7 @@
         },
         "pname": "hypruse",
         "system": "x86_64-linux",
-        "version": "0.17.0",
+        "version": "0.17.1",
         "_attr": "hypruse",
         "_repo": "adam0"
     },
