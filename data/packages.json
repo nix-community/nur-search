@@ -29548,7 +29548,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-14.0.12",
+            "name": "ps5upload-14.0.14",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -29573,14 +29573,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-14.0.12",
+        "name": "ps5upload-14.0.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "14.0.12",
+        "version": "14.0.14",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
@@ -69965,7 +69965,7 @@
             },
             "mainProgram": "ghost-downloader-3",
             "maintainers": [],
-            "name": "ghost-downloader-3-4.7.1",
+            "name": "ghost-downloader-3-4.7.3",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -70014,14 +70014,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ghost-downloader-3-4.7.1",
+        "name": "ghost-downloader-3-4.7.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ghost-downloader",
         "system": "x86_64-linux",
-        "version": "3-4.7.1",
+        "version": "3-4.7.3",
         "_attr": "ghost-downloader-3",
         "_repo": "XiaoXioe"
     },
@@ -183517,7 +183517,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "description": "A red and white high-contrast GRUB theme for accessibility.",
+            "description": "Dark ocean access-OS GRUB theme with bundled fonts and branding.",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
@@ -183559,7 +183559,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "access-grub-1.0",
+            "name": "access-grub-1.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -183656,14 +183656,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "access-grub-1.0",
+        "name": "access-grub-1.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "access-grub",
         "system": "x86_64-linux",
-        "version": "1.0",
+        "version": "1.1",
         "_attr": "access-grub",
         "_repo": "boo15mario"
     },
@@ -348841,7 +348841,7 @@
             },
             "mainProgram": "nix-reaper",
             "maintainers": [],
-            "name": "nix-reaper-74e8874",
+            "name": "nix-reaper-d307e36",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -348872,7 +348872,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ibuysausage/pkgs/nix-reaper/default.nix#L26",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ibuysausage/pkgs/nix-reaper/default.nix#L22",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -348882,15 +348882,105 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nix-reaper-74e8874",
+        "name": "nix-reaper-d307e36",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "nix-reaper",
+        "pname": "nix-reaper-d307e36",
         "system": "x86_64-linux",
-        "version": "74e8874",
+        "version": "",
         "_attr": "nix-reaper",
+        "_repo": "ibuysausage"
+    },
+    "nur.repos.ibuysausage.snix": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Nix system manager tool",
+            "homepage": "https://github.com/ibuysausage/snix",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "snix",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "snix",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "snix",
+            "maintainers": [],
+            "name": "snix-622b1d2",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/ibuysausage/pkgs/snix/default.nix#L31",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "snix-622b1d2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "snix",
+        "system": "x86_64-linux",
+        "version": "622b1d2",
+        "_attr": "snix",
         "_repo": "ibuysausage"
     },
     "nur.repos.ibuysausage.waifufetch": {
@@ -955690,7 +955780,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/esaio/esa-cli/releases/tag/v0.5.1",
+            "changelog": "https://github.com/esaio/esa-cli/releases/tag/v0.5.2",
             "description": "Official CLI for esa.io",
             "homepage": "https://github.com/esaio/esa-cli",
             "identifiers": {
@@ -955735,7 +955825,7 @@
             },
             "mainProgram": "esa",
             "maintainers": [],
-            "name": "esa-cli-0.5.1",
+            "name": "esa-cli-0.5.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -955773,14 +955863,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "esa-cli-0.5.1",
+        "name": "esa-cli-0.5.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "esa-cli",
         "system": "x86_64-linux",
-        "version": "0.5.1",
+        "version": "0.5.2",
         "_attr": "esa-cli",
         "_repo": "mst-mkt"
     },
