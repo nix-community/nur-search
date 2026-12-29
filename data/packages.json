@@ -748004,6 +748004,104 @@
         "_attr": "plasma-xdg-menu-schemas",
         "_repo": "johnrtitor"
     },
+    "nur.repos.johnrtitor.rscode": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "VSCode rebuilt in Rust",
+            "homepage": "https://github.com/rokartur/rscode",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "rscode",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "rscode",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "rscode",
+            "maintainers": [
+                {
+                    "email": "masumrezarock100@gmail.com",
+                    "github": "johnrtitor",
+                    "githubId": 50095635,
+                    "name": "Masum Reza"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/johnrtitor/pkgs/rscode/default.nix",
+                "line": 67
+            },
+            "name": "rscode-1.151.0.6",
+            "nonTeamMaintainers": [
+                {
+                    "email": "masumrezarock100@gmail.com",
+                    "github": "johnrtitor",
+                    "githubId": 50095635,
+                    "name": "Masum Reza"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/johnrtitor/pkgs/rscode/default.nix#L62",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "rscode-1.151.0.6",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "rscode",
+        "system": "x86_64-linux",
+        "version": "1.151.0.6",
+        "_attr": "rscode",
+        "_repo": "johnrtitor"
+    },
     "nur.repos.johnrtitor.rust-anything": {
         "meta": {
             "available": true,
@@ -910127,9 +910225,14 @@
                     "url": "https://spdx.org/licenses/MIT.html"
                 }
             ],
-            "longDescription": "MeshChatX is an all-in-one Reticulum client built with a Python backend\nand a web frontend. This package provides the headless web application:\nrun `meshchatx --headless --host 127.0.0.1` and open the printed URL in\na browser. The desktop Wails shell and Android app are not included.\n\nThe source is fetched from the canonical rngit repository over Reticulum\nusing this repository's fetchrns fetcher.\n",
+            "longDescription": "MeshChatX is an all-in-one Reticulum client built with a Python backend\nand a web frontend. This package provides the headless web application\n(`meshchatx --headless --host 127.0.0.1`) and the Wails v3 Linux\ndesktop application (`meshchatx-desktop`). The Android app is not\nincluded.\n\nThe source is fetched from the canonical rngit repository over Reticulum\nusing this repository's fetchrns fetcher.\n",
             "mainProgram": "meshchatx",
             "maintainers": [],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/nix/store/gzgxd1c17w7qrprnv9mgf9d2d0bbq6fz-source/pkgs/stdenv/generic/check-meta.nix",
+                "line": 527
+            },
             "name": "reticulum-meshchatx-4.13.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
@@ -910161,7 +910264,7 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/me/meshchatx/package.nix#L246",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/me/meshchatx/package.nix#L249",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -910180,7 +910283,6 @@
         "name": "reticulum-meshchatx-4.13.0",
         "outputName": "out",
         "outputs": {
-            "dist": null,
             "out": null
         },
         "pname": "reticulum-meshchatx",
@@ -1478976,7 +1479078,7 @@
             },
             "mainProgram": "niks3",
             "maintainers": [],
-            "name": "niks3-1.20.0-unstable-2026-12-25",
+            "name": "niks3-1.20.0-unstable-2026-12-29",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1479038,14 +1479140,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "niks3-1.20.0-unstable-2026-12-25",
+        "name": "niks3-1.20.0-unstable-2026-12-29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "niks3",
         "system": "x86_64-linux",
-        "version": "1.20.0-unstable-2026-12-25",
+        "version": "1.20.0-unstable-2026-12-29",
         "_attr": "niks3-latest",
         "_repo": "trev"
     },
