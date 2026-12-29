@@ -133436,6 +133436,104 @@
         "_attr": "radium",
         "_repo": "bandithedoge"
     },
+    "nur.repos.bandithedoge.reaper-wayland": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Digital audio workstation",
+            "homepage": "https://www.reaper.fm/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "reaper-wayland",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "reaper-wayland",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "maintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/reaper-wayland/package.nix",
+                "line": 14
+            },
+            "name": "reaper-wayland-7.86",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/bandithedoge/nur-packages/blob/HEAD/pkgs/by-name/re/reaper/package.nix#L143",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "reaper-wayland-7.86",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "reaper-wayland",
+        "system": "x86_64-linux",
+        "version": "7.86",
+        "_attr": "reaper-wayland",
+        "_repo": "bandithedoge"
+    },
     "nur.repos.bandithedoge.reev-r": {
         "meta": {
             "available": true,
@@ -136787,6 +136885,121 @@
         "system": "x86_64-linux",
         "version": "2.2.3",
         "_attr": "subhoofer",
+        "_repo": "bandithedoge"
+    },
+    "nur.repos.bandithedoge.swell-wayland": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Port of WDL's SWELL to Wayland, for use in REAPER",
+            "homepage": "https://git.zx2c4.com/WDL-wayland/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "swell-wayland",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "swell-wayland",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "zlib License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "zlib",
+                "spdxId": "Zlib",
+                "url": "https://spdx.org/licenses/Zlib.html"
+            },
+            "maintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/swell-wayland/package.nix",
+                "line": 101
+            },
+            "name": "swell-wayland-0-unstable-2026-12-24",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/swell-wayland/package.nix#L97",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "swell-wayland-0-unstable-2026-12-24",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "swell-wayland",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2026-12-24",
+        "_attr": "swell-wayland",
         "_repo": "bandithedoge"
     },
     "nur.repos.bandithedoge.symbols-nerd-font": {
@@ -165689,6 +165902,128 @@
         "system": "x86_64-linux",
         "version": "5.0.0",
         "_attr": "winegui",
+        "_repo": "bandithedoge"
+    },
+    "nur.repos.bandithedoge.xdg-desktop-portal-gtk4": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "GTK4 implementation of xdg-desktop-portal in Rust",
+            "homepage": "https://github.com/JohnRTitor/xdg-desktop-portal-gtk4",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "xdg-desktop-portal-gtk4",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "xdg-desktop-portal-gtk4",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Lesser General Public License v2.1 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "lgpl21Plus",
+                "spdxId": "LGPL-2.1-or-later",
+                "url": "https://spdx.org/licenses/LGPL-2.1-or-later.html"
+            },
+            "mainProgram": "xdg-desktop-portal-gtk4",
+            "maintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/xdg-desktop-portal-gtk4/package.nix",
+                "line": 38
+            },
+            "name": "xdg-desktop-portal-gtk4-1.7.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/xdg-desktop-portal-gtk4/package.nix#L33",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "xdg-desktop-portal-gtk4-1.7.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "xdg-desktop-portal-gtk4",
+        "system": "x86_64-linux",
+        "version": "1.7.1",
+        "_attr": "xdg-desktop-portal-gtk4",
         "_repo": "bandithedoge"
     },
     "nur.repos.bandithedoge.xplrPlugins.alacritty": {
@@ -341857,7 +342192,7 @@
             },
             "mainProgram": "skunkcrafts-updater",
             "maintainers": [],
-            "name": "skunkcrafts-updater-4.2.23",
+            "name": "skunkcrafts-updater-4.3.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -341881,14 +342216,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "skunkcrafts-updater-4.2.23",
+        "name": "skunkcrafts-updater-4.3.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "skunkcrafts-updater",
         "system": "x86_64-linux",
-        "version": "4.2.23",
+        "version": "4.3.1",
         "_attr": "skunkcrafts-updater",
         "_repo": "herver"
     },
@@ -736804,7 +737139,7 @@
             },
             "mainProgram": "dsh",
             "maintainers": [],
-            "name": "dsh-0.4.0-rc.1",
+            "name": "dsh-0.4.0-rc.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -736866,14 +737201,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dsh-0.4.0-rc.1",
+        "name": "dsh-0.4.0-rc.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dsh",
         "system": "x86_64-linux",
-        "version": "0.4.0-rc.1",
+        "version": "0.4.0-rc.2",
         "_attr": "dsh",
         "_repo": "jeffguorg"
     },
@@ -736925,7 +737260,7 @@
             },
             "mainProgram": "dsh-tui",
             "maintainers": [],
-            "name": "dsh-tui-0.22.1",
+            "name": "dsh-tui-0.22.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -736987,14 +737322,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dsh-tui-0.22.1",
+        "name": "dsh-tui-0.22.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dsh-tui",
         "system": "x86_64-linux",
-        "version": "0.22.1",
+        "version": "0.22.2",
         "_attr": "dsh-tui",
         "_repo": "jeffguorg"
     },
@@ -737467,7 +737802,7 @@
             },
             "mainProgram": "omp",
             "maintainers": [],
-            "name": "oh-my-pi-bin-19.8.15",
+            "name": "oh-my-pi-bin-19.8.16",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -737488,14 +737823,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oh-my-pi-bin-19.8.15",
+        "name": "oh-my-pi-bin-19.8.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oh-my-pi-bin",
         "system": "x86_64-linux",
-        "version": "19.8.15",
+        "version": "19.8.16",
         "_attr": "oh-my-pi-bin",
         "_repo": "jeffguorg"
     },
@@ -791188,7 +791523,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/akirco/pigma/releases/tag/v0.2.16",
+            "changelog": "https://github.com/akirco/pigma/releases/tag/v0.3.0",
             "description": "A NetEase Cloud Music (\u7f51\u6613\u4e91\u97f3\u4e50) or local audio playback TUI client built with Ratatui",
             "homepage": "https://github.com/akirco/pigma",
             "identifiers": {
@@ -791244,7 +791579,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lorlike/pkgs/pigma.nix",
                 "line": 47
             },
-            "name": "pigma-0.2.16",
+            "name": "pigma-0.3.0",
             "nonTeamMaintainers": [
                 {
                     "github": "lorlike",
@@ -791270,14 +791605,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pigma-0.2.16",
+        "name": "pigma-0.3.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pigma",
         "system": "x86_64-linux",
-        "version": "0.2.16",
+        "version": "0.3.0",
         "_attr": "pigma",
         "_repo": "lorlike"
     },
@@ -964350,7 +964685,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/instabox/default.nix",
                 "line": 71
             },
-            "name": "instabox-0.8.949",
+            "name": "instabox-0.8.955",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -964375,14 +964710,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "instabox-0.8.949",
+        "name": "instabox-0.8.955",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "instabox",
         "system": "x86_64-linux",
-        "version": "0.8.949",
+        "version": "0.8.955",
         "_attr": "instabox",
         "_repo": "mzwing"
     },
@@ -1323782,7 +1324117,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sakuraba07/pkgs/omp/default.nix",
                 "line": 68
             },
-            "name": "omp-19.8.15",
+            "name": "omp-19.8.16",
             "nonTeamMaintainers": [
                 {
                     "github": "sakuraba07",
@@ -1323810,14 +1324145,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "omp-19.8.15",
+        "name": "omp-19.8.16",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "omp",
         "system": "x86_64-linux",
-        "version": "19.8.15",
+        "version": "19.8.16",
         "_attr": "omp",
         "_repo": "sakuraba07"
     },
@@ -1605085,7 +1605420,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.7951",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.7985",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1605142,7 +1605477,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 163
             },
-            "name": "magpie-0.1.7951",
+            "name": "magpie-0.1.7985",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1605186,14 +1605521,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7951",
+        "name": "magpie-0.1.7985",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7951",
+        "version": "0.1.7985",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
