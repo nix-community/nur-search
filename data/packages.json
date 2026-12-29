@@ -212387,6 +212387,116 @@
         "_attr": "oh-my-pi-bin",
         "_repo": "codgician"
     },
+    "nur.repos.codgician.pippin": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "changelog": "https://github.com/jonesy827/pippin/releases/tag/v0.2.0",
+            "description": "Native Linux client for macOS high-performance Screen Sharing",
+            "homepage": "https://getpippin.dev",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pippin",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pippin",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU Affero General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "agpl3Plus",
+                "spdxId": "AGPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/AGPL-3.0-or-later.html"
+            },
+            "mainProgram": "pippin",
+            "maintainers": [
+                {
+                    "email": "codgician@outlook.com",
+                    "github": "codgician",
+                    "githubId": 15964984,
+                    "name": "codgician"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/codgician/pkgs/pippin/default.nix",
+                "line": 84
+            },
+            "name": "pippin-0.2.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "codgician@outlook.com",
+                    "github": "codgician",
+                    "githubId": 15964984,
+                    "name": "codgician"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/codgician/pkgs/pippin/default.nix#L75",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pippin-0.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "pippin",
+        "system": "x86_64-linux",
+        "version": "0.2.0",
+        "_attr": "pippin",
+        "_repo": "codgician"
+    },
     "nur.repos.codgician.redrix-coreboot": {
         "meta": {
             "available": true,
@@ -1451019,7 +1451129,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.60",
+            "changelog": "https://github.com/backnotprop/plannotator/releases/tag/v0.29.62",
             "description": "Interactive plan and code review tool for AI coding agents",
             "homepage": "https://github.com/backnotprop/plannotator",
             "identifiers": {
@@ -1451076,7 +1451186,7 @@
             ],
             "mainProgram": "plannotator",
             "maintainers": [],
-            "name": "plannotator-0.29.60",
+            "name": "plannotator-0.29.62",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1451103,14 +1451213,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "plannotator-0.29.60",
+        "name": "plannotator-0.29.62",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "plannotator",
         "system": "x86_64-linux",
-        "version": "0.29.60",
+        "version": "0.29.62",
         "_attr": "plannotator",
         "_repo": "tnmt"
     },
@@ -1451454,7 +1451564,7 @@
             ],
             "mainProgram": "sozoro-bridge",
             "maintainers": [],
-            "name": "sozoro-bridge-1.164.0",
+            "name": "sozoro-bridge-1.167.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1451495,14 +1451605,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sozoro-bridge-1.164.0",
+        "name": "sozoro-bridge-1.167.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sozoro-bridge",
         "system": "x86_64-linux",
-        "version": "1.164.0",
+        "version": "1.167.0",
         "_attr": "sozoro-bridge",
         "_repo": "tnmt"
     },
