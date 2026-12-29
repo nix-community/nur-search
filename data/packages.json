@@ -29742,7 +29742,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/throne/default.nix",
                 "line": 165
             },
-            "name": "throne-1.4.7",
+            "name": "throne-1.5.0",
             "nonTeamMaintainers": [
                 {
                     "github": "TomaSajt",
@@ -29796,14 +29796,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "throne-1.4.7",
+        "name": "throne-1.5.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "throne",
         "system": "x86_64-linux",
-        "version": "1.4.7",
+        "version": "1.5.0",
         "_attr": "throne",
         "_repo": "GriefNorth"
     },
@@ -117384,7 +117384,7 @@
             },
             "mainProgram": "now",
             "maintainers": [],
-            "name": "nowplaying-0.1.0",
+            "name": "nowplaying-0.1.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -117411,14 +117411,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nowplaying-0.1.0",
+        "name": "nowplaying-0.1.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nowplaying",
         "system": "x86_64-linux",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "_attr": "nowplaying",
         "_repo": "aymanbagabas"
     },
@@ -791682,7 +791682,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lorlike/pkgs/arcana-world/default.nix",
                 "line": 76
             },
-            "name": "arcana-world-0.4.4",
+            "name": "arcana-world-0.4.8",
             "nonTeamMaintainers": [
                 {
                     "github": "lorlike",
@@ -791704,14 +791704,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "arcana-world-0.4.4",
+        "name": "arcana-world-0.4.8",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "arcana-world",
         "system": "x86_64-linux",
-        "version": "0.4.4",
+        "version": "0.4.8",
         "_attr": "arcana-world",
         "_repo": "lorlike"
     },
@@ -791810,140 +791810,6 @@
         "system": "x86_64-linux",
         "version": "0.3.0",
         "_attr": "pigma",
-        "_repo": "lorlike"
-    },
-    "nur.repos.lorlike.sqlmux": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/kackerx/sqlmux/releases/tag/v0.10.0",
-            "description": "A tmux-like TUI database client for PostgreSQL, MySQL, SQLite, SQL Server and Redis",
-            "homepage": "https://github.com/kackerx/sqlmux",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "sqlmux",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "sqlmux",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "sqlmux",
-            "maintainers": [
-                {
-                    "github": "lorlike",
-                    "githubId": 47685593,
-                    "name": "lorlike"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lorlike/pkgs/sqlmux/default.nix",
-                "line": 64
-            },
-            "name": "sqlmux-0.10.0",
-            "nonTeamMaintainers": [
-                {
-                    "github": "lorlike",
-                    "githubId": 47685593,
-                    "name": "lorlike"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lorlike/pkgs/sqlmux/default.nix#L58",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "sqlmux-0.10.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "sqlmux",
-        "system": "x86_64-linux",
-        "version": "0.10.0",
-        "_attr": "sqlmux",
         "_repo": "lorlike"
     },
     "nur.repos.lschuermann.vivado-2020_1": {
