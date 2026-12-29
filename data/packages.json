@@ -119275,7 +119275,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/cade/package.nix",
                 "line": 39
             },
-            "name": "cade-0.1.3-unstable-2026-12-16",
+            "name": "cade-0.1.3-unstable-2026-12-23",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -119329,14 +119329,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cade-0.1.3-unstable-2026-12-16",
+        "name": "cade-0.1.3-unstable-2026-12-23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cade",
         "system": "x86_64-linux",
-        "version": "0.1.3-unstable-2026-12-16",
+        "version": "0.1.3-unstable-2026-12-23",
         "_attr": "cade",
         "_repo": "bandithedoge"
     },
@@ -119541,7 +119541,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/cardinal/package.nix",
                 "line": 138
             },
-            "name": "cardinal-26.02-unstable-2026-07-28",
+            "name": "cardinal-26.02-unstable-2026-12-26",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -119585,14 +119585,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cardinal-26.02-unstable-2026-07-28",
+        "name": "cardinal-26.02-unstable-2026-12-26",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cardinal",
         "system": "x86_64-linux",
-        "version": "26.02-unstable-2026-07-28",
+        "version": "26.02-unstable-2026-12-26",
         "_attr": "cardinal",
         "_repo": "bandithedoge"
     },
@@ -120907,9 +120907,12 @@
         "meta": {
             "available": true,
             "broken": false,
-            "description": "libcurl with libcurl3 symbols",
-            "homepage": "https://curl.se",
+            "changelog": "https://curl.se/ch/8.24.0.html",
+            "description": "Command line tool for transferring files with URL syntax",
+            "donationPage": "https://curl.se/donation.html",
+            "homepage": "https://curl.se/",
             "identifiers": {
+                "cpe": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*",
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
@@ -120918,12 +120921,33 @@
                     "product": "curl",
                     "sw_edition": "*",
                     "target_hw": "*",
-                    "target_sw": "*"
+                    "target_sw": "*",
+                    "update": "*",
+                    "vendor": "haxx",
+                    "version": "8.24.0"
                 },
-                "possibleCPEs": [],
+                "possibleCPEs": [
+                    {
+                        "cpe": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*",
+                        "cpeParts": {
+                            "edition": "*",
+                            "language": "*",
+                            "other": "*",
+                            "part": "a",
+                            "product": "curl",
+                            "sw_edition": "*",
+                            "target_hw": "*",
+                            "target_sw": "*",
+                            "update": "*",
+                            "vendor": "haxx",
+                            "version": "8.24.0"
+                        }
+                    }
+                ],
                 "purlParts": {},
                 "purls": [],
                 "v1": {
+                    "cpe": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*",
                     "cpeParts": {
                         "edition": "*",
                         "language": "*",
@@ -120932,9 +120956,29 @@
                         "product": "curl",
                         "sw_edition": "*",
                         "target_hw": "*",
-                        "target_sw": "*"
+                        "target_sw": "*",
+                        "update": "*",
+                        "vendor": "haxx",
+                        "version": "8.24.0"
                     },
-                    "possibleCPEs": [],
+                    "possibleCPEs": [
+                        {
+                            "cpe": "cpe:2.3:a:haxx:curl:8.24.0:*:*:*:*:*:*:*",
+                            "cpeParts": {
+                                "edition": "*",
+                                "language": "*",
+                                "other": "*",
+                                "part": "a",
+                                "product": "curl",
+                                "sw_edition": "*",
+                                "target_hw": "*",
+                                "target_sw": "*",
+                                "update": "*",
+                                "vendor": "haxx",
+                                "version": "8.24.0"
+                            }
+                        }
+                    ],
                     "purls": []
                 }
             },
@@ -120952,34 +120996,95 @@
             "mainProgram": "curl",
             "maintainers": [
                 {
-                    "email": "bandithedoge@protonmail.com",
-                    "github": "bandithedoge",
-                    "githubId": 26331682,
-                    "matrix": "@bandithedoge:matrix.org",
-                    "name": "Miko\u0142aj Lercher"
+                    "email": "contact@scrumplex.net",
+                    "github": "Scrumplex",
+                    "githubId": 11587657,
+                    "keys": [
+                        {
+                            "fingerprint": "E173 237A C782 296D 98F5  ADAC E13D FD4B 4712 7951"
+                        }
+                    ],
+                    "matrix": "@Scrumplex:duckhub.io",
+                    "name": "Sefa Eyeoglu"
+                },
+                {
+                    "email": "git@miglix.eu",
+                    "github": "hesiod",
+                    "githubId": 3159881,
+                    "name": "Franziska Nord"
+                },
+                {
+                    "email": "balsoft75@gmail.com",
+                    "github": "balsoft",
+                    "githubId": 18467667,
+                    "name": "Alexander Bantyev"
+                },
+                {
+                    "email": "andreas@rammhold.de",
+                    "github": "andir",
+                    "githubId": 638836,
+                    "name": "Andreas Rammhold"
+                },
+                {
+                    "email": "pyrox@pyrox.dev",
+                    "github": "pyrox0",
+                    "githubId": 35778371,
+                    "keys": [
+                        {
+                            "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                        }
+                    ],
+                    "matrix": "@pyrox:pyrox.dev",
+                    "name": "Pyrox"
                 }
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/curl-gnutls3/package.nix",
-                "line": 60
+                "file": "/nix/store/gzgxd1c17w7qrprnv9mgf9d2d0bbq6fz-source/pkgs/by-name/cu/curlMinimal/package.nix",
+                "line": 317
             },
-            "name": "curl-8.4.0",
+            "name": "curl-8.24.0",
             "nonTeamMaintainers": [
                 {
-                    "email": "bandithedoge@protonmail.com",
-                    "github": "bandithedoge",
-                    "githubId": 26331682,
-                    "matrix": "@bandithedoge:matrix.org",
-                    "name": "Miko\u0142aj Lercher"
+                    "email": "contact@scrumplex.net",
+                    "github": "Scrumplex",
+                    "githubId": 11587657,
+                    "keys": [
+                        {
+                            "fingerprint": "E173 237A C782 296D 98F5  ADAC E13D FD4B 4712 7951"
+                        }
+                    ],
+                    "matrix": "@Scrumplex:duckhub.io",
+                    "name": "Sefa Eyeoglu"
+                },
+                {
+                    "email": "git@miglix.eu",
+                    "github": "hesiod",
+                    "githubId": 3159881,
+                    "name": "Franziska Nord"
                 }
             ],
             "outputsToInstall": [
-                "out"
+                "bin",
+                "man"
+            ],
+            "pkgConfigModules": [
+                "libcurl"
             ],
             "platforms": [
                 "x86_64-linux",
+                "aarch64-darwin",
                 "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
                 "arc-linux",
                 "armv5tel-linux",
                 "armv6l-linux",
@@ -121001,21 +121106,118 @@
                 "riscv32-linux",
                 "riscv64-linux",
                 "s390-linux",
-                "s390x-linux"
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/curl-gnutls3/package.nix#L55",
+            "position": "https://github.com/bandithedoge/nur-packages/blob/HEAD/pkgs/by-name/cu/curlMinimal/package.nix#L313",
             "problems": {},
+            "teams": [
+                {
+                    "github": "security-review",
+                    "githubId": 16430758,
+                    "githubMaintainers": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "balsoft75@gmail.com",
+                            "github": "balsoft",
+                            "githubId": 18467667,
+                            "name": "Alexander Bantyev"
+                        },
+                        {
+                            "email": "andreas@rammhold.de",
+                            "github": "andir",
+                            "githubId": 638836,
+                            "name": "Andreas Rammhold"
+                        },
+                        {
+                            "email": "pyrox@pyrox.dev",
+                            "github": "pyrox0",
+                            "githubId": 35778371,
+                            "keys": [
+                                {
+                                    "fingerprint": "4CA9 72FB ADC8 1416 0F10  3138 FE1D 8A7D 620C 611F"
+                                }
+                            ],
+                            "matrix": "@pyrox:pyrox.dev",
+                            "name": "Pyrox"
+                        }
+                    ],
+                    "scope": "Reviews changes to core packages for Nixpkgs security vulnerabilities: https://github.com/NixOS/nixpkgs/issues/494349",
+                    "shortName": "Security review"
+                }
+            ],
+            "teamsPosition": {
+                "column": 5,
+                "file": "/nix/store/gzgxd1c17w7qrprnv9mgf9d2d0bbq6fz-source/pkgs/by-name/cu/curlMinimal/package.nix",
+                "line": 321
+            },
             "unfree": false,
             "unsupported": false
         },
-        "name": "curl-8.4.0",
-        "outputName": "out",
+        "name": "curl-8.24.0",
+        "outputName": "bin",
         "outputs": {
+            "bin": null,
+            "debug": null,
+            "dev": null,
+            "devdoc": null,
+            "man": null,
             "out": null
         },
         "pname": "curl",
         "system": "x86_64-linux",
-        "version": "8.4.0",
+        "version": "8.24.0",
         "_attr": "curl-gnutls3",
         "_repo": "bandithedoge"
     },
@@ -121701,9 +121903,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/dsp56300/package.nix",
-                "line": 83
+                "line": 87
             },
-            "name": "dsp56300-2.2.30",
+            "name": "dsp56300-2.2.32",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -121742,19 +121944,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/dsp56300/package.nix#L79",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/dsp56300/package.nix#L83",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "dsp56300-2.2.30",
+        "name": "dsp56300-2.2.32",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dsp56300",
         "system": "x86_64-linux",
-        "version": "2.2.30",
+        "version": "2.2.32",
         "_attr": "dsp56300",
         "_repo": "bandithedoge"
     },
@@ -124251,7 +124453,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/ghidra-mcp/package.nix",
                 "line": 69
             },
-            "name": "ghidra-mcp-7.2.0-unstable-2026-12-15",
+            "name": "ghidra-mcp-7.3.0-unstable-2026-12-27",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -124274,14 +124476,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ghidra-mcp-7.2.0-unstable-2026-12-15",
+        "name": "ghidra-mcp-7.3.0-unstable-2026-12-27",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ghidra-mcp",
         "system": "x86_64-linux",
-        "version": "7.2.0-unstable-2026-12-15",
+        "version": "7.3.0-unstable-2026-12-27",
         "_attr": "ghidra-mcp",
         "_repo": "bandithedoge"
     },
@@ -126690,7 +126892,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/ildaeil/package.nix",
                 "line": 57
             },
-            "name": "ildaeil-1.3-unstable-2026-11-13",
+            "name": "ildaeil-1.3-unstable-2026-12-25",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -126734,14 +126936,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ildaeil-1.3-unstable-2026-11-13",
+        "name": "ildaeil-1.3-unstable-2026-12-25",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ildaeil",
         "system": "x86_64-linux",
-        "version": "1.3-unstable-2026-11-13",
+        "version": "1.3-unstable-2026-12-25",
         "_attr": "ildaeil",
         "_repo": "bandithedoge"
     },
@@ -128190,9 +128392,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/maki/package.nix",
-                "line": 48
+                "line": 49
             },
-            "name": "maki-0.8.2",
+            "name": "maki-0.8.3",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -128241,19 +128443,19 @@
                 "riscv64-netbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/maki/package.nix#L43",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/maki/package.nix#L44",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "maki-0.8.2",
+        "name": "maki-0.8.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "maki",
         "system": "x86_64-linux",
-        "version": "0.8.2",
+        "version": "0.8.3",
         "_attr": "maki",
         "_repo": "bandithedoge"
     },
@@ -129568,9 +129770,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/ncro/package.nix",
-                "line": 45
+                "line": 47
             },
-            "name": "ncro-2.4.0",
+            "name": "ncro-2.5.0",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -129619,19 +129821,19 @@
                 "riscv64-netbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/ncro/package.nix#L40",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/ncro/package.nix#L42",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "ncro-2.4.0",
+        "name": "ncro-2.5.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ncro",
         "system": "x86_64-linux",
-        "version": "2.4.0",
+        "version": "2.5.0",
         "_attr": "ncro",
         "_repo": "bandithedoge"
     },
@@ -130342,7 +130544,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/nyan-doom/package.nix",
                 "line": 67
             },
-            "name": "nyan-doom-1.6.5",
+            "name": "nyan-doom-1.6.66",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -130407,14 +130609,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nyan-doom-1.6.5",
+        "name": "nyan-doom-1.6.66",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nyan-doom",
         "system": "x86_64-linux",
-        "version": "1.6.5",
+        "version": "1.6.66",
         "_attr": "nyan-doom",
         "_repo": "bandithedoge"
     },
@@ -134316,7 +134518,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/schrammel-ojd/package.nix",
                 "line": 61
             },
-            "name": "schrammel-ojd-0.9.9-unstable-2026-12-14",
+            "name": "schrammel-ojd-0.9.9-unstable-2026-12-23",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -134360,14 +134562,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "schrammel-ojd-0.9.9-unstable-2026-12-14",
+        "name": "schrammel-ojd-0.9.9-unstable-2026-12-23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "schrammel-ojd",
         "system": "x86_64-linux",
-        "version": "0.9.9-unstable-2026-12-14",
+        "version": "0.9.9-unstable-2026-12-23",
         "_attr": "schrammel-ojd",
         "_repo": "bandithedoge"
     },
@@ -134432,7 +134634,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/scrob/package.nix",
                 "line": 42
             },
-            "name": "scrob-0.3.3",
+            "name": "scrob-0.4.0",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -134497,14 +134699,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "scrob-0.3.3",
+        "name": "scrob-0.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "scrob",
         "system": "x86_64-linux",
-        "version": "0.3.3",
+        "version": "0.4.0",
         "_attr": "scrob",
         "_repo": "bandithedoge"
     },
@@ -134642,7 +134844,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "serena",
+                    "product": "serena-agent",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -134656,7 +134858,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "serena",
+                        "product": "serena-agent",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -134725,7 +134927,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/serena/package.nix",
                 "line": 64
             },
-            "name": "serena-2.1.0",
+            "name": "serena-agent-2.1.0",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -134790,13 +134992,13 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "serena-2.1.0",
+        "name": "serena-agent-2.1.0",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "serena",
+        "pname": "serena-agent",
         "system": "x86_64-linux",
         "version": "2.1.0",
         "_attr": "serena",
@@ -136196,7 +136398,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/spectralsuite/package.nix",
                 "line": 41
             },
-            "name": "spectralsuite-2.3.0",
+            "name": "spectralsuite-2.3.1",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -136240,14 +136442,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "spectralsuite-2.3.0",
+        "name": "spectralsuite-2.3.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "spectralsuite",
         "system": "x86_64-linux",
-        "version": "2.3.0",
+        "version": "2.3.1",
         "_attr": "spectralsuite",
         "_repo": "bandithedoge"
     },
@@ -137500,7 +137702,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/two-filters/package.nix",
                 "line": 80
             },
-            "name": "two-filters-Nightly-unstable-2026-12-21",
+            "name": "two-filters-Nightly-unstable-2026-12-23",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -137544,14 +137746,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "two-filters-Nightly-unstable-2026-12-21",
+        "name": "two-filters-Nightly-unstable-2026-12-23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "two-filters-Nightly-unstable",
         "system": "x86_64-linux",
-        "version": "2026-12-21",
+        "version": "2026-12-23",
         "_attr": "two-filters",
         "_repo": "bandithedoge"
     },
@@ -138349,7 +138551,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/valafmt/package.nix",
                 "line": 32
             },
-            "name": "valafmt-0-unstable-2026-11-08",
+            "name": "valafmt-0-unstable-2026-12-28",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -138403,14 +138605,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "valafmt-0-unstable-2026-11-08",
+        "name": "valafmt-0-unstable-2026-12-28",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "valafmt",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-11-08",
+        "version": "0-unstable-2026-12-28",
         "_attr": "valafmt",
         "_repo": "bandithedoge"
     },
@@ -139533,7 +139735,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "vimplugin-agentic.nvim-39d8c4f0d1b6f5ed6630cb946b2b700e76f37aa1",
+            "name": "vimplugin-agentic.nvim-cbc1fc974aca2891fe3e50c37e0f9458de3bef79",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -139625,14 +139827,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vimplugin-agentic.nvim-39d8c4f0d1b6f5ed6630cb946b2b700e76f37aa1",
+        "name": "vimplugin-agentic.nvim-cbc1fc974aca2891fe3e50c37e0f9458de3bef79",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "vimplugin-agentic.nvim",
+        "pname": "vimplugin-agentic.nvim-cbc1fc974aca2891fe3e50c37e0f9458de3bef79",
         "system": "x86_64-linux",
-        "version": "39d8c4f0d1b6f5ed6630cb946b2b700e76f37aa1",
+        "version": "",
         "_attr": "vimPlugins.agentic-nvim",
         "_repo": "bandithedoge"
     },
@@ -157342,7 +157544,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "vimplugin-opencode.nvim-963e3af7e4ea205891637740ae42f4efa7dbd52b",
+            "name": "vimplugin-opencode.nvim-10c01c85fca1685e6e24585140e32122b289ef77",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -157434,14 +157636,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vimplugin-opencode.nvim-963e3af7e4ea205891637740ae42f4efa7dbd52b",
+        "name": "vimplugin-opencode.nvim-10c01c85fca1685e6e24585140e32122b289ef77",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "vimplugin-opencode.nvim",
         "system": "x86_64-linux",
-        "version": "963e3af7e4ea205891637740ae42f4efa7dbd52b",
+        "version": "10c01c85fca1685e6e24585140e32122b289ef77",
         "_attr": "vimPlugins.opencode-nvim",
         "_repo": "bandithedoge"
     },
@@ -163089,7 +163291,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "vimplugin-tree-sitter-hypr-cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+            "name": "vimplugin-tree-sitter-hypr-e4f30407068eb1d1a077822668bb3f2add888124",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -163181,12 +163383,12 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vimplugin-tree-sitter-hypr-cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+        "name": "vimplugin-tree-sitter-hypr-e4f30407068eb1d1a077822668bb3f2add888124",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "vimplugin-tree-sitter-hypr-cecd6b748107d9da1f7b4ca03ef95f1f71d93b8f",
+        "pname": "vimplugin-tree-sitter-hypr-e4f30407068eb1d1a077822668bb3f2add888124",
         "system": "x86_64-linux",
         "version": "",
         "_attr": "vimPlugins.tree-sitter-hypr",
@@ -165145,6 +165347,136 @@
         "_attr": "wavetable-bin",
         "_repo": "bandithedoge"
     },
+    "nur.repos.bandithedoge.web-tree-sitter": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "WebAssembly bindings to the Tree-sitter parsing library",
+            "homepage": "https://github.com/tree-sitter/tree-sitter",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "web-tree-sitter",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "web-tree-sitter",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/web-tree-sitter/package.nix",
+                "line": 67
+            },
+            "name": "web-tree-sitter-0.27.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bandithedoge@protonmail.com",
+                    "github": "bandithedoge",
+                    "githubId": 26331682,
+                    "matrix": "@bandithedoge:matrix.org",
+                    "name": "Miko\u0142aj Lercher"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/web-tree-sitter/package.nix#L66",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "web-tree-sitter-0.27.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "web-tree-sitter",
+        "system": "x86_64-linux",
+        "version": "0.27.1",
+        "_attr": "web-tree-sitter",
+        "_repo": "bandithedoge"
+    },
     "nur.repos.bandithedoge.whisper-vamp-plugin-bin": {
         "meta": {
             "available": true,
@@ -165302,9 +165634,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/winegui/package.nix",
-                "line": 42
+                "line": 44
             },
-            "name": "winegui-4.5.2",
+            "name": "winegui-5.0.0",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -165343,19 +165675,19 @@
                 "s390-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/winegui/package.nix#L37",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bandithedoge/pkgs/winegui/package.nix#L39",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "winegui-4.5.2",
+        "name": "winegui-5.0.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "winegui",
         "system": "x86_64-linux",
-        "version": "4.5.2",
+        "version": "5.0.0",
         "_attr": "winegui",
         "_repo": "bandithedoge"
     },
@@ -171687,7 +172019,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bandithedoge/pkgs/zerostack/package.nix",
                 "line": 61
             },
-            "name": "zerostack-1.8.7",
+            "name": "zerostack-1.8.8",
             "nonTeamMaintainers": [
                 {
                     "email": "bandithedoge@protonmail.com",
@@ -171741,14 +172073,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "zerostack-1.8.7",
+        "name": "zerostack-1.8.8",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "zerostack",
         "system": "x86_64-linux",
-        "version": "1.8.7",
+        "version": "1.8.8",
         "_attr": "zerostack",
         "_repo": "bandithedoge"
     },
