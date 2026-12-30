@@ -20290,7 +20290,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.7949",
+            "name": "magpie-0.1.8045",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -20308,14 +20308,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.7949",
+        "name": "magpie-0.1.8045",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.7949",
+        "version": "0.1.8045",
         "_attr": "magpie",
         "_repo": "Emin017"
     },
@@ -285673,6 +285673,248 @@
         "system": "x86_64-linux",
         "version": "7.2.1",
         "_attr": "tide",
+        "_repo": "duncannah"
+    },
+    "nur.repos.duncannah.wivrn-nightly": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/WiVRn/WiVRn/releases/tag/vacfb0a1017498f52693e7b64b0cd9e8128c3f17f",
+            "description": "WiVRn nightly with my own patches",
+            "homepage": "https://github.com/WiVRn/WiVRn/",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "wivrn-nightly-patched",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "wivrn-nightly-patched",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Plus",
+                "spdxId": "GPL-3.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
+            },
+            "mainProgram": "wivrn-server",
+            "maintainers": [
+                {
+                    "email": "imsapphire0@gmail.com",
+                    "github": "ImSapphire",
+                    "githubId": 48931512,
+                    "keys": [
+                        {
+                            "fingerprint": "D303 4473 1843 D27B 5D4E  2273 6429 11AA 4025 C8CC"
+                        }
+                    ],
+                    "name": "Sapphire"
+                },
+                {
+                    "email": "jeremyseber@gmail.com",
+                    "github": "PassiveLemon",
+                    "githubId": 72527881,
+                    "name": "PassiveLemon"
+                },
+                {
+                    "email": "contact@scrumplex.net",
+                    "github": "Scrumplex",
+                    "githubId": 11587657,
+                    "keys": [
+                        {
+                            "fingerprint": "E173 237A C782 296D 98F5  ADAC E13D FD4B 4712 7951"
+                        }
+                    ],
+                    "matrix": "@Scrumplex:duckhub.io",
+                    "name": "Sefa Eyeoglu"
+                },
+                {
+                    "email": "contact@mistyttm.dev",
+                    "github": "Mistyttm",
+                    "githubId": 51770769,
+                    "name": "Emmey Rose"
+                },
+                {
+                    "email": "ShyAssassin@assassin.dev",
+                    "github": "ShyAssassin",
+                    "githubId": 49711232,
+                    "keys": [
+                        {
+                            "fingerprint": "370E 8296 12AF D0E1 9A1A  88F6 AA81 2447 4716 E56D"
+                        }
+                    ],
+                    "name": "[Assassin]"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/nix/store/gzgxd1c17w7qrprnv9mgf9d2d0bbq6fz-source/pkgs/by-name/wi/wivrn/package.nix",
+                "line": 212
+            },
+            "name": "wivrn-nightly-patched-acfb0a1017498f52693e7b64b0cd9e8128c3f17f",
+            "nonTeamMaintainers": [
+                {
+                    "email": "imsapphire0@gmail.com",
+                    "github": "ImSapphire",
+                    "githubId": 48931512,
+                    "keys": [
+                        {
+                            "fingerprint": "D303 4473 1843 D27B 5D4E  2273 6429 11AA 4025 C8CC"
+                        }
+                    ],
+                    "name": "Sapphire"
+                },
+                {
+                    "email": "jeremyseber@gmail.com",
+                    "github": "PassiveLemon",
+                    "githubId": 72527881,
+                    "name": "PassiveLemon"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/duncannah/pkgs/wivrn-nightly/default.nix#L17",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": true,
+                    "shortName": "fromSource"
+                }
+            ],
+            "teams": [
+                {
+                    "github": "xr",
+                    "githubId": 21155607,
+                    "githubMaintainers": [
+                        {
+                            "email": "contact@scrumplex.net",
+                            "github": "Scrumplex",
+                            "githubId": 11587657,
+                            "keys": [
+                                {
+                                    "fingerprint": "E173 237A C782 296D 98F5  ADAC E13D FD4B 4712 7951"
+                                }
+                            ],
+                            "matrix": "@Scrumplex:duckhub.io",
+                            "name": "Sefa Eyeoglu"
+                        }
+                    ],
+                    "members": [
+                        {
+                            "email": "contact@scrumplex.net",
+                            "github": "Scrumplex",
+                            "githubId": 11587657,
+                            "keys": [
+                                {
+                                    "fingerprint": "E173 237A C782 296D 98F5  ADAC E13D FD4B 4712 7951"
+                                }
+                            ],
+                            "matrix": "@Scrumplex:duckhub.io",
+                            "name": "Sefa Eyeoglu"
+                        },
+                        {
+                            "email": "imsapphire0@gmail.com",
+                            "github": "ImSapphire",
+                            "githubId": 48931512,
+                            "keys": [
+                                {
+                                    "fingerprint": "D303 4473 1843 D27B 5D4E  2273 6429 11AA 4025 C8CC"
+                                }
+                            ],
+                            "name": "Sapphire"
+                        },
+                        {
+                            "email": "contact@mistyttm.dev",
+                            "github": "Mistyttm",
+                            "githubId": 51770769,
+                            "name": "Emmey Rose"
+                        },
+                        {
+                            "email": "ShyAssassin@assassin.dev",
+                            "github": "ShyAssassin",
+                            "githubId": 49711232,
+                            "keys": [
+                                {
+                                    "fingerprint": "370E 8296 12AF D0E1 9A1A  88F6 AA81 2447 4716 E56D"
+                                }
+                            ],
+                            "name": "[Assassin]"
+                        }
+                    ],
+                    "scope": "Maintain extended reality (augmented/virtual reality) packages and modules.",
+                    "shortName": "XR"
+                }
+            ],
+            "teamsPosition": {
+                "column": 5,
+                "file": "/nix/store/gzgxd1c17w7qrprnv9mgf9d2d0bbq6fz-source/pkgs/by-name/wi/wivrn/package.nix",
+                "line": 216
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "wivrn-nightly-patched-acfb0a1017498f52693e7b64b0cd9e8128c3f17f",
+        "outputName": "out",
+        "outputs": {
+            "debug": null,
+            "out": null
+        },
+        "pname": "wivrn-nightly-patched-acfb0a1017498f52693e7b64b0cd9e8128c3f17f",
+        "system": "x86_64-linux",
+        "version": "",
+        "_attr": "wivrn-nightly",
         "_repo": "duncannah"
     },
     "nur.repos.dustinblackman.languagetool-code-comments": {
@@ -765669,6 +765911,252 @@
         "version": "0.1.12",
         "_attr": "ugdb",
         "_repo": "kuflierl"
+    },
+    "nur.repos.kugland.abnt2ext": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Extended version of the Brazilian ABNT2 keyboard layout",
+            "homepage": "https://github.com/kugland/abnt2ext",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "abnt2ext",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "abnt2ext",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "maintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kugland/pkgs/abnt2ext/default.nix",
+                "line": 64
+            },
+            "name": "abnt2ext-3.2.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/abnt2ext/default.nix#L61",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "abnt2ext-3.2.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "abnt2ext",
+        "system": "x86_64-linux",
+        "version": "3.2.0",
+        "_attr": "abnt2ext",
+        "_repo": "kugland"
+    },
+    "nur.repos.kugland.abnt2ext-keymap": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "ABNT2 Extended keyboard layout, compiled to a complete XKB keymap",
+            "homepage": "https://github.com/kugland/abnt2ext",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "abnt2ext",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "abnt2ext",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v2.0 or later",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl2Plus",
+                "spdxId": "GPL-2.0-or-later",
+                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
+            },
+            "maintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/kugland/pkgs/abnt2ext/default.nix",
+                "line": 64
+            },
+            "name": "abnt2ext-3.2.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "kugland@gmail.com",
+                    "github": "kugland",
+                    "githubId": 1173932,
+                    "keys": [
+                        {
+                            "fingerprint": "6A62 5E60 E3FF FCAE B3AA  50DC 1DA9 3817 80CD D833"
+                        }
+                    ],
+                    "name": "Andr\u00e9 Kugland"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/abnt2ext/keymap.nix#L13",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "abnt2ext-3.2.0.xkb",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "abnt2ext",
+        "system": "x86_64-linux",
+        "version": "3.2.0.xkb",
+        "_attr": "abnt2ext-keymap",
+        "_repo": "kugland"
     },
     "nur.repos.kugland.adobe-font-folio": {
         "meta": {
@@ -1465259,7 +1465747,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/toyvo/pkgs/papermcServers/derivation.nix",
                 "line": 53
             },
-            "name": "papermc-26.4.1-93",
+            "name": "papermc-26.4.1-94",
             "nonTeamMaintainers": [
                 {
                     "email": "Collin@Diekvoss.com",
@@ -1465289,14 +1465777,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "papermc-26.4.1-93",
+        "name": "papermc-26.4.1-94",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "papermc",
         "system": "x86_64-linux",
-        "version": "26.4.1-93",
+        "version": "26.4.1-94",
         "_attr": "papermc",
         "_repo": "toyvo"
     },
