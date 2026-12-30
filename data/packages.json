@@ -74649,7 +74649,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/abszero/pkgs/v2/v2ray-rules-dat/package.nix",
                 "line": 69
             },
-            "name": "v2ray-rules-dat-202612290344",
+            "name": "v2ray-rules-dat-202612292203",
             "nonTeamMaintainers": [
                 {
                     "email": "weathercold.scr@proton.me",
@@ -74755,7 +74755,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-202612290344",
+        "name": "v2ray-rules-dat-202612292203",
         "outputName": "out",
         "outputs": {
             "geoip": null,
@@ -74764,7 +74764,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "202612290344",
+        "version": "202612292203",
         "_attr": "v2ray-rules-dat",
         "_repo": "abszero"
     },
@@ -174039,7 +174039,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bartoostveen/pkgs/downdoc/package.nix",
-                "line": 45
+                "line": 65
             },
             "name": "downdoc-1.1.0",
             "nonTeamMaintainers": [
@@ -174141,7 +174141,7 @@
                 "aarch64-uefi",
                 "x86_64-uefi"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bartoostveen/pkgs/downdoc/package.nix#L41",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bartoostveen/pkgs/downdoc/package.nix#L61",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -174155,6 +174155,189 @@
         "system": "x86_64-linux",
         "version": "1.1.0",
         "_attr": "_bartPackages.downdoc",
+        "_repo": "bartoostveen"
+    },
+    "nur.repos.bartoostveen._bartPackages.downdoc-unstable": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": null,
+            "description": "Rapidly converts AsciiDoc to Markdown",
+            "homepage": "https://github.com/opendevise/downdoc",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "downdoc",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "downdoc",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "downdoc",
+            "maintainers": [
+                {
+                    "email": "bart@bartoostveen.nl",
+                    "github": "bartoostveen",
+                    "githubId": 50515369,
+                    "keys": [
+                        {
+                            "fingerprint": "81FF AB19 BAA5 6FFD 6571  890B 992D 94B5 7AC4 3430"
+                        }
+                    ],
+                    "matrix": "@bart:bartoostveen.nl",
+                    "name": "Bart Oostveen"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/bartoostveen/pkgs/downdoc/package.nix",
+                "line": 65
+            },
+            "name": "downdoc-1.1.0-stable-unstable-2026-10-11",
+            "nonTeamMaintainers": [
+                {
+                    "email": "bart@bartoostveen.nl",
+                    "github": "bartoostveen",
+                    "githubId": 50515369,
+                    "keys": [
+                        {
+                            "fingerprint": "81FF AB19 BAA5 6FFD 6571  890B 992D 94B5 7AC4 3430"
+                        }
+                    ],
+                    "matrix": "@bart:bartoostveen.nl",
+                    "name": "Bart Oostveen"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-cygwin",
+                "x86_64-cygwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "aarch64-genode",
+                "i686-genode",
+                "x86_64-genode",
+                "x86_64-solaris",
+                "javascript-ghcjs",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "mmix-mmixware",
+                "aarch64-netbsd",
+                "armv6l-netbsd",
+                "armv7a-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "m68k-netbsd",
+                "mipsel-netbsd",
+                "powerpc-netbsd",
+                "riscv32-netbsd",
+                "riscv64-netbsd",
+                "x86_64-netbsd",
+                "aarch64_be-none",
+                "aarch64-none",
+                "arm-none",
+                "armv6l-none",
+                "avr-none",
+                "i686-none",
+                "microblaze-none",
+                "microblazeel-none",
+                "mips-none",
+                "mips64-none",
+                "msp430-none",
+                "or1k-none",
+                "m68k-none",
+                "powerpc-none",
+                "powerpcle-none",
+                "riscv32-none",
+                "riscv64-none",
+                "rx-none",
+                "s390-none",
+                "s390x-none",
+                "vc4-none",
+                "x86_64-none",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "x86_64-redox",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "aarch64-windows",
+                "arm64ec-windows",
+                "x86_64-windows",
+                "i686-windows",
+                "aarch64-uefi",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/bartoostveen/pkgs/downdoc/package.nix#L61",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "downdoc-1.1.0-stable-unstable-2026-10-11",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "downdoc",
+        "system": "x86_64-linux",
+        "version": "1.1.0-stable-unstable-2026-10-11",
+        "_attr": "_bartPackages.downdoc-unstable",
         "_repo": "bartoostveen"
     },
     "nur.repos.bartoostveen._bartPackages.ed25519-orlp": {
@@ -197101,7 +197284,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/YUCLing/open-orpheus/releases/tag/v0.22.4-unstable-2026-12-25",
+            "changelog": "https://github.com/YUCLing/open-orpheus/releases/tag/v0.22.4-unstable-2026-12-29",
             "description": "Open-source Netease Cloud Music client",
             "homepage": "https://github.com/YUCLing/open-orpheus",
             "identifiers": {
@@ -197159,7 +197342,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/open-orpheus-dev/package.nix",
                 "line": 208
             },
-            "name": "open-orpheus-dev-0.22.4-unstable-2026-12-25",
+            "name": "open-orpheus-dev-0.22.4-unstable-2026-12-29",
             "nonTeamMaintainers": [
                 {
                     "email": "ccicnce113424@gmail.com",
@@ -197203,14 +197386,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "open-orpheus-dev-0.22.4-unstable-2026-12-25",
+        "name": "open-orpheus-dev-0.22.4-unstable-2026-12-29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "open-orpheus-dev",
         "system": "x86_64-linux",
-        "version": "0.22.4-unstable-2026-12-25",
+        "version": "0.22.4-unstable-2026-12-29",
         "_attr": "open-orpheus-dev",
         "_repo": "ccicnce113424"
     },
@@ -198149,7 +198332,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/reboot-to-windows/default.nix",
                 "line": 74
             },
-            "name": "reboot-to-windows-0-unstable-2026-12-28",
+            "name": "reboot-to-windows-0-unstable-2026-12-29",
             "nonTeamMaintainers": [
                 {
                     "email": "ccicnce113424@gmail.com",
@@ -198167,14 +198350,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "reboot-to-windows-0-unstable-2026-12-28",
+        "name": "reboot-to-windows-0-unstable-2026-12-29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "reboot-to-windows",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-28",
+        "version": "0-unstable-2026-12-29",
         "_attr": "reboot-to-windows",
         "_repo": "ccicnce113424"
     },
@@ -199513,7 +199696,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ccicnce113424/pkgs/uosc-danmaku-git/default.nix",
                 "line": 19
             },
-            "name": "uosc-danmaku-git-2.1.0-unstable-2026-12-27",
+            "name": "uosc-danmaku-git-2.1.0-unstable-2026-12-29",
             "nonTeamMaintainers": [
                 {
                     "email": "puiyongqing@gmail.com",
@@ -199537,14 +199720,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "uosc-danmaku-git-2.1.0-unstable-2026-12-27",
+        "name": "uosc-danmaku-git-2.1.0-unstable-2026-12-29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uosc-danmaku-git",
         "system": "x86_64-linux",
-        "version": "2.1.0-unstable-2026-12-27",
+        "version": "2.1.0-unstable-2026-12-29",
         "_attr": "uosc-danmaku-git",
         "_repo": "ccicnce113424"
     },
@@ -935092,19 +935275,19 @@
         "_attr": "vphone-cli",
         "_repo": "mio"
     },
-    "nur.repos.mio.vscode-oss": {
+    "nur.repos.mio.vscode": {
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Open source VS Code build from microsoft/vscode source (Code - OSS)",
-            "homepage": "https://github.com/microsoft/vscode",
+            "description": "Open source Visual Studio Code build from microsoft/vscode source",
+            "homepage": "https://code.visualstudio.com/",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "vscode-oss",
+                    "product": "vscode",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -935118,7 +935301,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "vscode-oss",
+                        "product": "vscode",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -935138,10 +935321,11 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "longDescription": "Upstream microsoft/vscode (Code - OSS) sources, compiled in this\nrepository instead of using the upstream binary release.\n",
+            "longDescription": "Upstream microsoft/vscode sources, compiled in this repository instead\nof using the upstream binary release, with the Microsoft stable product\nidentity and configuration paths.\n",
+            "mainDarwinApp": "Visual Studio Code.app",
             "mainProgram": "code",
             "maintainers": [],
-            "name": "vscode-oss-1.151.1",
+            "name": "vscode-1.151.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -935151,7 +935335,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscode-oss/package.nix#L396",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscode/package.nix#L447",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -935167,30 +935351,30 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vscode-oss-1.151.1",
+        "name": "vscode-1.151.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "vscode-oss",
+        "pname": "vscode",
         "system": "x86_64-linux",
         "version": "1.151.1",
-        "_attr": "vscode-oss",
+        "_attr": "vscode",
         "_repo": "mio"
     },
-    "nur.repos.mio.vscode-oss_patched": {
+    "nur.repos.mio.vscode_patched": {
         "meta": {
             "available": true,
             "broken": false,
-            "description": "Open source VS Code build from microsoft/vscode source (Code - OSS; prompt for workspace trust on first open; escape leading #/! in .gitignore)",
-            "homepage": "https://github.com/microsoft/vscode",
+            "description": "Open source Visual Studio Code build from microsoft/vscode source (prompt for workspace trust on first open; escape leading #/! in .gitignore)",
+            "homepage": "https://code.visualstudio.com/",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "vscode-oss_patched",
+                    "product": "vscode_patched",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -935204,7 +935388,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "vscode-oss_patched",
+                        "product": "vscode_patched",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -935224,10 +935408,11 @@
                 "spdxId": "MIT",
                 "url": "https://spdx.org/licenses/MIT.html"
             },
-            "longDescription": "Upstream microsoft/vscode (Code - OSS) sources, compiled in this\nrepository instead of using the upstream binary release.\n",
+            "longDescription": "Upstream microsoft/vscode sources, compiled in this repository instead\nof using the upstream binary release, with the Microsoft stable product\nidentity and configuration paths.\n",
+            "mainDarwinApp": "Visual Studio Code.app",
             "mainProgram": "code",
             "maintainers": [],
-            "name": "vscode-oss_patched-1.151.1",
+            "name": "vscode_patched-1.151.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -935237,7 +935422,7 @@
                 "aarch64-linux",
                 "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscode-oss/package.nix#L396",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/vs/vscode/package.nix#L447",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -935253,15 +935438,15 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "vscode-oss_patched-1.151.1",
+        "name": "vscode_patched-1.151.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
-        "pname": "vscode-oss_patched",
+        "pname": "vscode_patched",
         "system": "x86_64-linux",
         "version": "1.151.1",
-        "_attr": "vscode-oss_patched",
+        "_attr": "vscode_patched",
         "_repo": "mio"
     },
     "nur.repos.mio.vscodium": {
