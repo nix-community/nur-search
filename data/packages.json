@@ -911855,7 +911855,7 @@
                     "url": "https://spdx.org/licenses/MIT.html"
                 }
             ],
-            "longDescription": "MeshChatX is an all-in-one Reticulum client built with a Python backend\nand a web frontend. This package provides the headless web application\n(`meshchatx --headless --host 127.0.0.1`) and the Wails v3 Linux\ndesktop application (`meshchatx-desktop`). The Android app is not\nincluded.\n\nThe source is fetched from the canonical rngit repository over Reticulum\nusing this repository's fetchrns fetcher.\n",
+            "longDescription": "MeshChatX is an all-in-one Reticulum client built with a Python backend\nand a web frontend. This package provides the headless web application\n(`meshchatx --headless --host 127.0.0.1`) and the Wails v3 desktop\napplication (`meshchatx-desktop`). The Android app is not\nincluded.\n\nThe source is fetched from the canonical rngit repository over Reticulum\nusing this repository's fetchrns fetcher.\n",
             "mainProgram": "meshchatx",
             "maintainers": [],
             "maintainersPosition": {
@@ -911892,9 +911892,10 @@
                 "riscv32-linux",
                 "riscv64-linux",
                 "s390-linux",
-                "s390x-linux"
+                "s390x-linux",
+                "aarch64-darwin"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/me/meshchatx/package.nix#L249",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/mio/by-name/me/meshchatx/package.nix#L270",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
