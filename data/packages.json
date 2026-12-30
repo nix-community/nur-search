@@ -82899,7 +82899,7 @@
             },
             "mainProgram": "droast",
             "maintainers": [],
-            "name": "droast-1.10.0",
+            "name": "droast-1.12.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -82955,14 +82955,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "droast-1.10.0",
+        "name": "droast-1.12.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "droast",
         "system": "x86_64-linux",
-        "version": "1.10.0",
+        "version": "1.12.0",
         "_attr": "droast",
         "_repo": "adam0"
     },
@@ -83433,7 +83433,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-29",
+            "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-30",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -83474,14 +83474,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-29",
+        "name": "gruvbox-plus-icons-6.7.0-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gruvbox-plus-icons",
         "system": "x86_64-linux",
-        "version": "6.7.0-unstable-2026-12-29",
+        "version": "6.7.0-unstable-2026-12-30",
         "_attr": "gruvbox-plus-icons",
         "_repo": "adam0"
     },
@@ -84250,7 +84250,7 @@
             },
             "mainProgram": "nixdiag",
             "maintainers": [],
-            "name": "nixdiag-26.12.2",
+            "name": "nixdiag-26.12.3",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -84286,14 +84286,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nixdiag-26.12.2",
+        "name": "nixdiag-26.12.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nixdiag",
         "system": "x86_64-linux",
-        "version": "26.12.2",
+        "version": "26.12.3",
         "_attr": "nixdiag",
         "_repo": "adam0"
     },
@@ -329192,6 +329192,102 @@
         "system": "x86_64-linux",
         "version": "0.2.0",
         "_attr": "rhythia",
+        "_repo": "forkprince"
+    },
+    "nur.repos.forkprince.rhythm-typer": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Free browser-based rhythm game that uses your whole keyboard",
+            "homepage": "https://github.com/andrewli336/RhythmTyper",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "rhythm-typer",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "rhythm-typer",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "rhythm-typer",
+            "maintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/rhythm-typer/default.nix",
+                "line": 17
+            },
+            "name": "rhythm-typer-1.0.0",
+            "nonTeamMaintainers": [
+                {
+                    "github": "Prince527Github",
+                    "githubId": 75485262,
+                    "name": "Prinky"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/forkprince/pkgs/rhythm-typer/default.nix#L14",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "rhythm-typer-1.0.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "rhythm-typer",
+        "system": "x86_64-linux",
+        "version": "1.0.0",
+        "_attr": "rhythm-typer",
         "_repo": "forkprince"
     },
     "nur.repos.forkprince.roblox": {
@@ -748684,6 +748780,104 @@
         "_attr": "AAXtoMP3",
         "_repo": "jo1gi"
     },
+    "nur.repos.johnrtitor.chrome-devtools-mcp": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Chrome DevTools MCP server for AI coding agents",
+            "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "chrome-devtools-mcp",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "chrome-devtools-mcp",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "chrome-devtools-mcp",
+            "maintainers": [
+                {
+                    "email": "nixpkgs@natsukium.com",
+                    "github": "natsukium",
+                    "githubId": 25083790,
+                    "keys": [
+                        {
+                            "fingerprint": "3D14 6004 004C F882 D519  6CD4 9EA4 5A31 DB99 4C53"
+                        }
+                    ],
+                    "name": "Tomoya Otabi"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/johnrtitor/pkgs/chrome-devtools-mcp/default.nix",
+                "line": 47
+            },
+            "name": "chrome-devtools-mcp-1.17.0",
+            "nonTeamMaintainers": [
+                {
+                    "email": "nixpkgs@natsukium.com",
+                    "github": "natsukium",
+                    "githubId": 25083790,
+                    "keys": [
+                        {
+                            "fingerprint": "3D14 6004 004C F882 D519  6CD4 9EA4 5A31 DB99 4C53"
+                        }
+                    ],
+                    "name": "Tomoya Otabi"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/johnrtitor/pkgs/chrome-devtools-mcp/default.nix#L44",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "chrome-devtools-mcp-1.17.0",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "chrome-devtools-mcp",
+        "system": "x86_64-linux",
+        "version": "1.17.0",
+        "_attr": "chrome-devtools-mcp",
+        "_repo": "johnrtitor"
+    },
     "nur.repos.johnrtitor.microcode-amd-platomav": {
         "meta": {
             "available": true,
@@ -932003,7 +932197,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ch/chimera/package.nix",
                 "line": 94
             },
-            "name": "chimera-0-unstable-2026-12-28",
+            "name": "chimera-0-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -932049,14 +932243,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "chimera-0-unstable-2026-12-28",
+        "name": "chimera-0-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chimera",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-28",
+        "version": "0-unstable-2026-12-30",
         "_attr": "chimera",
         "_repo": "prince213"
     },
@@ -932482,7 +932676,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ga/gallant/package.nix",
                 "line": 55
             },
-            "name": "gallant-0.1-unstable-2026-10-10",
+            "name": "gallant-0.1-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -932505,14 +932699,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gallant-0.1-unstable-2026-10-10",
+        "name": "gallant-0.1-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gallant",
         "system": "x86_64-linux",
-        "version": "0.1-unstable-2026-10-10",
+        "version": "0.1-unstable-2026-12-30",
         "_attr": "gallant",
         "_repo": "prince213"
     },
@@ -933710,7 +933904,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ks/ksh93/package.nix",
                 "line": 84
             },
-            "name": "ksh93-1.0.10-unstable-2026-12-27",
+            "name": "ksh93-1.0.10-unstable-2026-12-29",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -933780,14 +933974,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ksh93-1.0.10-unstable-2026-12-27",
+        "name": "ksh93-1.0.10-unstable-2026-12-29",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ksh93",
         "system": "x86_64-linux",
-        "version": "1.0.10-unstable-2026-12-27",
+        "version": "1.0.10-unstable-2026-12-29",
         "_attr": "ksh93",
         "_repo": "prince213"
     },
@@ -1119783,7 +1119977,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.73.0/packages/pi-usage/CHANGELOG.md",
+            "changelog": "https://github.com/narumiruna/pi-extensions/blob/@narumitw/pi-usage@0.74.0/packages/pi-usage/CHANGELOG.md",
             "description": "Pi extension that shows current-account usage and DeepSeek API balance for supported providers",
             "downloadPage": "https://github.com/narumiruna/pi-extensions/releases",
             "homepage": "https://github.com/narumiruna/pi-extensions/tree/main/packages/pi-usage",
@@ -1119846,7 +1120040,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/na/narumitw-pi-usage/package.nix",
                 "line": 48
             },
-            "name": "narumitw-pi-usage-0.73.0",
+            "name": "narumitw-pi-usage-0.74.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1119892,14 +1120086,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "narumitw-pi-usage-0.73.0",
+        "name": "narumitw-pi-usage-0.74.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "narumitw-pi-usage",
         "system": "x86_64-linux",
-        "version": "0.73.0",
+        "version": "0.74.0",
         "_attr": "narumitw-pi-usage",
         "_repo": "prince213"
     },
@@ -1119907,7 +1120101,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/fitchmultz/pi-agent-browser-native/blob/v0.9.23/CHANGELOG.md",
+            "changelog": "https://github.com/fitchmultz/pi-agent-browser-native/blob/v0.9.98/CHANGELOG.md",
             "description": "Pi extension that exposes agent-browser as a native tool for browser automation",
             "downloadPage": "https://github.com/fitchmultz/pi-agent-browser-native/releases",
             "homepage": "https://github.com/fitchmultz/pi-agent-browser-native",
@@ -1119970,7 +1120164,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/pi/pi-agent-browser-native/package.nix",
                 "line": 29
             },
-            "name": "pi-agent-browser-native-0.9.23",
+            "name": "pi-agent-browser-native-0.9.98",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1120016,14 +1120210,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-agent-browser-native-0.9.23",
+        "name": "pi-agent-browser-native-0.9.98",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-agent-browser-native",
         "system": "x86_64-linux",
-        "version": "0.9.23",
+        "version": "0.9.98",
         "_attr": "pi-agent-browser-native",
         "_repo": "prince213"
     },
@@ -1120351,9 +1120545,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/pi/pi-claude-code-ui/package.nix",
-                "line": 39
+                "line": 37
             },
-            "name": "pi-claude-code-ui-1.0.119",
+            "name": "pi-claude-code-ui-1.1.1",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1120394,19 +1120588,19 @@
                 "riscv64-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/pi/pi-claude-code-ui/package.nix#L35",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/prince213/pkgs/by-name/pi/pi-claude-code-ui/package.nix#L33",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-claude-code-ui-1.0.119",
+        "name": "pi-claude-code-ui-1.1.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-claude-code-ui",
         "system": "x86_64-linux",
-        "version": "1.0.119",
+        "version": "1.1.1",
         "_attr": "pi-claude-code-ui",
         "_repo": "prince213"
     },
@@ -1122341,7 +1122535,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/si/sing-box-dashboard/package.nix",
                 "line": 57
             },
-            "name": "sing-box-dashboard-0-unstable-2026-12-21",
+            "name": "sing-box-dashboard-0-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1122387,14 +1122581,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-dashboard-0-unstable-2026-12-21",
+        "name": "sing-box-dashboard-0-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-dashboard",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-21",
+        "version": "0-unstable-2026-12-30",
         "_attr": "sing-box-dashboard",
         "_repo": "prince213"
     },
@@ -1122465,7 +1122659,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/si/sing-box-dashboard/package.nix",
                 "line": 57
             },
-            "name": "sing-box-dashboard-beta-0-unstable-2026-12-28",
+            "name": "sing-box-dashboard-beta-0-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1122511,14 +1122705,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-box-dashboard-beta-0-unstable-2026-12-28",
+        "name": "sing-box-dashboard-beta-0-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sing-box-dashboard-beta",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-28",
+        "version": "0-unstable-2026-12-30",
         "_attr": "sing-box-dashboard-beta",
         "_repo": "prince213"
     },
@@ -1123070,7 +1123264,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.4",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.5",
             "description": "LLM gateway",
             "downloadPage": "https://github.com/TokenFlux/TokenRouter/releases",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
@@ -1123146,7 +1123340,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 122
             },
-            "name": "tokenrouter-0.10.4",
+            "name": "tokenrouter-0.10.5",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1123201,14 +1123395,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.10.4",
+        "name": "tokenrouter-0.10.5",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.10.4",
+        "version": "0.10.5",
         "_attr": "tokenrouter",
         "_repo": "prince213"
     },
@@ -1126543,7 +1126737,7 @@
             },
             "mainProgram": "paseo",
             "maintainers": [],
-            "name": "paseo-0.23.0",
+            "name": "paseo-0.23.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1126567,14 +1126761,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "paseo-0.23.0",
+        "name": "paseo-0.23.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "paseo",
         "system": "x86_64-linux",
-        "version": "0.23.0",
+        "version": "0.23.2",
         "_attr": "qrzCustomized.paseo",
         "_repo": "qrzbing"
     },
@@ -1378435,7 +1378629,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/aeri/default.nix#L58",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/aeri/default.nix#L93",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1378510,7 +1378704,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/strize404/pkgs/audio-relay/default.nix",
-                "line": 101
+                "line": 111
             },
             "name": "audio-relay-0.27.5",
             "nonTeamMaintainers": [],
@@ -1378520,7 +1378714,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/audio-relay/default.nix#L97",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/audio-relay/default.nix#L107",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1378598,7 +1378792,7 @@
                 "aarch64-linux",
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/lap/default.nix#L64",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/lap/default.nix#L67",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1378681,7 +1378875,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/shutter-encoder/default.nix#L91",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/shutter-encoder/default.nix#L165",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1378756,7 +1378950,7 @@
             },
             "mainProgram": "wave-app",
             "maintainers": [],
-            "name": "synkopa-0.9.70",
+            "name": "synkopa-0.9.71",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1378764,7 +1378958,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/synkopa/default.nix#L63",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/strize404/pkgs/synkopa/default.nix#L85",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1378780,14 +1378974,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "synkopa-0.9.70",
+        "name": "synkopa-0.9.71",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "synkopa",
         "system": "x86_64-linux",
-        "version": "0.9.70",
+        "version": "0.9.71",
         "_attr": "synkopa",
         "_repo": "strize404"
     },
