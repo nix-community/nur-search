@@ -67608,9 +67608,9 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/tpm2sh/package.nix",
-                "line": 64
+                "line": 73
             },
-            "name": "tpm2sh-1.9.18",
+            "name": "tpm2sh-1.10.3",
             "nonTeamMaintainers": [
                 {
                     "email": "skye@soss.website",
@@ -67644,19 +67644,19 @@
                 "mips64el-linux",
                 "riscv32-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Skyb0rg007/NixOS/pkgs/by-name/tpm2sh/package.nix#L60",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Skyb0rg007/NixOS/pkgs/by-name/tpm2sh/package.nix#L69",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "tpm2sh-1.9.18",
+        "name": "tpm2sh-1.10.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tpm2sh",
         "system": "x86_64-linux",
-        "version": "1.9.18",
+        "version": "1.10.3",
         "_attr": "tpm2sh",
         "_repo": "Skyb0rg007"
     },
@@ -290277,99 +290277,6 @@
         "system": "x86_64-linux",
         "version": "2022-11-28",
         "_attr": "bof4-text-extractor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.daslang": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
-            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
-            "homepage": "https://github.com/GaijinEntertainment/daScript",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "daslang",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "daslang",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "bsd3",
-                "spdxId": "BSD-3-Clause",
-                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-            },
-            "mainProgram": "daslang",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
-                "line": 159
-            },
-            "name": "daslang-0.6.6-RC1",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "daslang-0.6.6-RC1",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "daslang",
-        "system": "x86_64-linux",
-        "version": "0.6.6-RC1",
-        "_attr": "daslang",
         "_repo": "elzorrorebelde"
     },
     "nur.repos.elzorrorebelde.emi-extractor": {
@@ -784718,7 +784625,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/crabport/default.nix",
                 "line": 89
             },
-            "name": "crabport-0.2.1",
+            "name": "crabport-0.2.2",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -784745,14 +784652,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crabport-0.2.1",
+        "name": "crabport-0.2.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crabport",
         "system": "x86_64-linux",
-        "version": "0.2.1",
+        "version": "0.2.2",
         "_attr": "crabport",
         "_repo": "lonerOrz"
     },
@@ -785170,7 +785077,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/fabric/default.nix",
                 "line": 77
             },
-            "name": "python3.14-fabric-0-unstable-20261230-45bdff8ea",
+            "name": "python3.14-fabric-0-unstable-20261231-45bdff8ea",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -785213,7 +785120,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-fabric-0-unstable-20261230-45bdff8ea",
+        "name": "python3.14-fabric-0-unstable-20261231-45bdff8ea",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -785221,7 +785128,7 @@
         },
         "pname": "python3.14-fabric",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261230-45bdff8ea",
+        "version": "0-unstable-20261231-45bdff8ea",
         "_attr": "fabric",
         "_repo": "lonerOrz"
     },
@@ -787146,7 +787053,7 @@
             },
             "mainProgram": "linux-wallpaperengine",
             "maintainers": [],
-            "name": "linux-wallpaperengine-0-unstable-2026-12-30",
+            "name": "linux-wallpaperengine-0-unstable-2026-12-31",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -787187,14 +787094,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linux-wallpaperengine-0-unstable-2026-12-30",
+        "name": "linux-wallpaperengine-0-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linux-wallpaperengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-30",
+        "version": "0-unstable-2026-12-31",
         "_attr": "linux-wallpaperengine",
         "_repo": "lonerOrz"
     },
@@ -787317,7 +787224,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/huxint/lyren/releases/tag/v0.1.14",
+            "changelog": "https://github.com/huxint/lyren/releases/tag/v0.1.15",
             "description": "Lightweight Wayland music player built with C++26, Vulkan and PipeWire",
             "homepage": "https://github.com/huxint/lyren",
             "identifiers": {
@@ -787374,7 +787281,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/lyren/default.nix",
                 "line": 217
             },
-            "name": "lyren-0.1.14",
+            "name": "lyren-0.1.15",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -787400,14 +787307,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lyren-0.1.14",
+        "name": "lyren-0.1.15",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lyren",
         "system": "x86_64-linux",
-        "version": "0.1.14",
+        "version": "0.1.15",
         "_attr": "lyren",
         "_repo": "lonerOrz"
     },
@@ -787415,7 +787322,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8089",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8172",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -787472,7 +787379,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/magpie/default.nix",
                 "line": 149
             },
-            "name": "magpie-0.1.8089",
+            "name": "magpie-0.1.8172",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -787516,14 +787423,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8089",
+        "name": "magpie-0.1.8172",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8089",
+        "version": "0.1.8172",
         "_attr": "magpie",
         "_repo": "lonerOrz"
     },
@@ -787886,7 +787793,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/mydouyin/default.nix",
                 "line": 128
             },
-            "name": "mydouyin-0.3.45",
+            "name": "mydouyin-0.3.47",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -787912,14 +787819,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mydouyin-0.3.45",
+        "name": "mydouyin-0.3.47",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mydouyin",
         "system": "x86_64-linux",
-        "version": "0.3.45",
+        "version": "0.3.47",
         "_attr": "mydouyin",
         "_repo": "lonerOrz"
     },
@@ -787995,7 +787902,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/niri-git/default.nix",
                 "line": 156
             },
-            "name": "niri-git-26.12-unstable-2026-12-29",
+            "name": "niri-git-26.12-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -788033,7 +787940,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "niri-git-26.12-unstable-2026-12-29",
+        "name": "niri-git-26.12-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "doc": null,
@@ -788041,7 +787948,7 @@
         },
         "pname": "niri-git",
         "system": "x86_64-linux",
-        "version": "26.12-unstable-2026-12-29",
+        "version": "26.12-unstable-2026-12-31",
         "_attr": "niri-git",
         "_repo": "lonerOrz"
     },
@@ -788373,7 +788280,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/noctalia-qs/default.nix",
                 "line": 133
             },
-            "name": "noctalia-qs-0-unstable-20261230-606adedbf",
+            "name": "noctalia-qs-0-unstable-20261231-606adedbf",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -788416,7 +788323,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "noctalia-qs-0-unstable-20261230-606adedbf",
+        "name": "noctalia-qs-0-unstable-20261231-606adedbf",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -788424,7 +788331,7 @@
         },
         "pname": "noctalia-qs",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261230-606adedbf",
+        "version": "0-unstable-20261231-606adedbf",
         "_attr": "noctalia-qs",
         "_repo": "lonerOrz"
     },
@@ -788687,7 +788594,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/orca/default.nix",
                 "line": 50
             },
-            "name": "orca-1.4.328",
+            "name": "orca-1.4.329",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -788713,14 +788620,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "orca-1.4.328",
+        "name": "orca-1.4.329",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "orca",
         "system": "x86_64-linux",
-        "version": "1.4.328",
+        "version": "1.4.329",
         "_attr": "orca",
         "_repo": "lonerOrz"
     },
@@ -789608,7 +789515,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/qwen-code-bin/default.nix",
                 "line": 46
             },
-            "name": "qwen-code-0.35.0",
+            "name": "qwen-code-0.35.1",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -789707,14 +789614,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "qwen-code-0.35.0",
+        "name": "qwen-code-0.35.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qwen-code",
         "system": "x86_64-linux",
-        "version": "0.35.0",
+        "version": "0.35.1",
         "_attr": "qwen-code-bin",
         "_repo": "lonerOrz"
     },
@@ -790040,7 +789947,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/sparkle/default.nix",
                 "line": 119
             },
-            "name": "sparkle-1.26.11",
+            "name": "sparkle-1.26.12",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -790061,14 +789968,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sparkle-1.26.11",
+        "name": "sparkle-1.26.12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sparkle",
         "system": "x86_64-linux",
-        "version": "1.26.11",
+        "version": "1.26.12",
         "_attr": "sparkle",
         "_repo": "lonerOrz"
     },
