@@ -66254,7 +66254,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/rune/package.nix",
                 "line": 130
             },
-            "name": "rune-0.3-unstable-2026-12-27",
+            "name": "rune-0.3-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "skye@soss.website",
@@ -66276,14 +66276,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "rune-0.3-unstable-2026-12-27",
+        "name": "rune-0.3-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "rune",
         "system": "x86_64-linux",
-        "version": "0.3-unstable-2026-12-27",
+        "version": "0.3-unstable-2026-12-31",
         "_attr": "rune",
         "_repo": "Skyb0rg007"
     },
@@ -290279,6 +290279,99 @@
         "_attr": "bof4-text-extractor",
         "_repo": "elzorrorebelde"
     },
+    "nur.repos.elzorrorebelde.daslang": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
+            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
+            "homepage": "https://github.com/GaijinEntertainment/daScript",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "daslang",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "daslang",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "daslang",
+            "maintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
+                "line": 159
+            },
+            "name": "daslang-0.6.6-RC1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "daslang-0.6.6-RC1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "daslang",
+        "system": "x86_64-linux",
+        "version": "0.6.6-RC1",
+        "_attr": "daslang",
+        "_repo": "elzorrorebelde"
+    },
     "nur.repos.elzorrorebelde.emi-extractor": {
         "meta": {
             "available": true,
@@ -315182,7 +315275,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/beeper-nightly/default.nix",
                 "line": 26
             },
-            "name": "beeper-nightly-4.3.482",
+            "name": "beeper-nightly-4.3.484",
             "nonTeamMaintainers": [
                 {
                     "email": "me@joshuadcampbell.com",
@@ -315241,14 +315334,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "beeper-nightly-4.3.482",
+        "name": "beeper-nightly-4.3.484",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "beeper-nightly",
         "system": "x86_64-linux",
-        "version": "4.3.482",
+        "version": "4.3.484",
         "_attr": "beeper-nightly",
         "_repo": "forkprince"
     },
@@ -316751,7 +316844,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/craft-anything/default.nix",
                 "line": 16
             },
-            "name": "craft-anything-0.7.0",
+            "name": "craft-anything-0.8.0",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -316800,14 +316893,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "craft-anything-0.7.0",
+        "name": "craft-anything-0.8.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "craft-anything",
         "system": "x86_64-linux",
-        "version": "0.7.0",
+        "version": "0.8.0",
         "_attr": "craft-anything",
         "_repo": "forkprince"
     },
@@ -318245,7 +318338,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/flux-markdown/default.nix",
                 "line": 20
             },
-            "name": "flux-markdown-1.66.973",
+            "name": "flux-markdown-1.67.1347",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -318270,14 +318363,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "flux-markdown-1.66.973",
+        "name": "flux-markdown-1.67.1347",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "flux-markdown",
         "system": "x86_64-linux",
-        "version": "1.66.973",
+        "version": "1.67.1347",
         "_attr": "flux-markdown",
         "_repo": "forkprince"
     },
@@ -320601,7 +320694,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/horizon/default.nix",
                 "line": 43
             },
-            "name": "horizon-launcher-0.2.170",
+            "name": "horizon-launcher-0.2.175",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -320627,14 +320720,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "horizon-launcher-0.2.170",
+        "name": "horizon-launcher-0.2.175",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "horizon-launcher",
         "system": "x86_64-linux",
-        "version": "0.2.170",
+        "version": "0.2.175",
         "_attr": "horizon",
         "_repo": "forkprince"
     },
@@ -323321,7 +323414,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/nightcap/default.nix",
                 "line": 132
             },
-            "name": "nightcap-0.7.3",
+            "name": "nightcap-0.7.4",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -323346,14 +323439,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nightcap-0.7.3",
+        "name": "nightcap-0.7.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nightcap",
         "system": "x86_64-linux",
-        "version": "0.7.3",
+        "version": "0.7.4",
         "_attr": "nightcap",
         "_repo": "forkprince"
     },
@@ -323416,7 +323509,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/nightcap-mac/default.nix",
                 "line": 120
             },
-            "name": "nightcap-mac-0.3.3",
+            "name": "nightcap-mac-0.3.4",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -323441,14 +323534,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nightcap-mac-0.3.3",
+        "name": "nightcap-mac-0.3.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nightcap-mac",
         "system": "x86_64-linux",
-        "version": "0.3.3",
+        "version": "0.3.4",
         "_attr": "nightcap-mac",
         "_repo": "forkprince"
     },
@@ -327276,7 +327369,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/prism/default.nix",
                 "line": 26
             },
-            "name": "prism-1.4.5",
+            "name": "prism-1.4.6",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -327302,14 +327395,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "prism-1.4.5",
+        "name": "prism-1.4.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "prism",
         "system": "x86_64-linux",
-        "version": "1.4.5",
+        "version": "1.4.6",
         "_attr": "prism",
         "_repo": "forkprince"
     },
@@ -1545543,7 +1545636,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8128",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8171",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1545600,7 +1545693,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 163
             },
-            "name": "magpie-0.1.8128",
+            "name": "magpie-0.1.8171",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1545644,14 +1545737,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8128",
+        "name": "magpie-0.1.8171",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8128",
+        "version": "0.1.8171",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
