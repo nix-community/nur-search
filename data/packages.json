@@ -52206,7 +52206,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/blueferry/package.nix",
                 "line": 148
             },
-            "name": "python3.13-blueferry-0.9.1",
+            "name": "python3.14-blueferry-0.9.1",
             "nonTeamMaintainers": [
                 {
                     "email": "skye@soss.website",
@@ -52250,13 +52250,13 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.13-blueferry-0.9.1",
+        "name": "python3.14-blueferry-0.9.1",
         "outputName": "out",
         "outputs": {
             "dist": null,
             "out": null
         },
-        "pname": "python3.13-blueferry",
+        "pname": "python3.14-blueferry",
         "system": "x86_64-linux",
         "version": "0.9.1",
         "_attr": "blueferry",
@@ -290279,6 +290279,99 @@
         "_attr": "bof4-text-extractor",
         "_repo": "elzorrorebelde"
     },
+    "nur.repos.elzorrorebelde.daslang": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
+            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
+            "homepage": "https://github.com/GaijinEntertainment/daScript",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "daslang",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "daslang",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "daslang",
+            "maintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
+                "line": 159
+            },
+            "name": "daslang-0.6.6-RC1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "daslang-0.6.6-RC1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "daslang",
+        "system": "x86_64-linux",
+        "version": "0.6.6-RC1",
+        "_attr": "daslang",
+        "_repo": "elzorrorebelde"
+    },
     "nur.repos.elzorrorebelde.emi-extractor": {
         "meta": {
             "available": true,
@@ -316527,7 +316620,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/cordial/default.nix",
                 "line": 90
             },
-            "name": "cordial-0.37.7",
+            "name": "cordial-0.37.8",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -316575,14 +316668,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cordial-0.37.7",
+        "name": "cordial-0.37.8",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cordial",
         "system": "x86_64-linux",
-        "version": "0.37.7",
+        "version": "0.37.8",
         "_attr": "cordial",
         "_repo": "forkprince"
     },
@@ -318542,7 +318635,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/fluxer-stable-bin/default.nix",
                 "line": 22
             },
-            "name": "fluxer-stable-bin-2026.1229.191201",
+            "name": "fluxer-stable-bin-2026.1230.214704",
             "nonTeamMaintainers": [
                 {
                     "github": "WoutFontaine",
@@ -318596,14 +318689,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "fluxer-stable-bin-2026.1229.191201",
+        "name": "fluxer-stable-bin-2026.1230.214704",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "fluxer-stable-bin",
         "system": "x86_64-linux",
-        "version": "2026.1229.191201",
+        "version": "2026.1230.214704",
         "_attr": "fluxer-stable-bin",
         "_repo": "forkprince"
     },
@@ -318820,7 +318913,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/CodebuffAI/codebuff-community/releases/tag/freebuff-v0.2.39",
+            "changelog": "https://github.com/CodebuffAI/codebuff-community/releases/tag/freebuff-v0.2.40",
             "description": "The 100% free coding agent (terminal)",
             "homepage": "https://freebuff.com/",
             "identifiers": {
@@ -318877,7 +318970,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/freebuff/default.nix",
                 "line": 37
             },
-            "name": "freebuff-0.2.39",
+            "name": "freebuff-0.2.40",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -318926,14 +319019,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "freebuff-0.2.39",
+        "name": "freebuff-0.2.40",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "freebuff",
         "system": "x86_64-linux",
-        "version": "0.2.39",
+        "version": "0.2.40",
         "_attr": "freebuff",
         "_repo": "forkprince"
     },
@@ -319704,7 +319797,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/gitcraft/default.nix",
                 "line": 16
             },
-            "name": "gitcraft-0.1.83",
+            "name": "gitcraft-0.1.84",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -319753,14 +319846,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gitcraft-0.1.83",
+        "name": "gitcraft-0.1.84",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gitcraft",
         "system": "x86_64-linux",
-        "version": "0.1.83",
+        "version": "0.1.84",
         "_attr": "gitcraft",
         "_repo": "forkprince"
     },
@@ -320601,7 +320694,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/horizon/default.nix",
                 "line": 43
             },
-            "name": "horizon-launcher-0.2.166",
+            "name": "horizon-launcher-0.2.170",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -320627,14 +320720,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "horizon-launcher-0.2.166",
+        "name": "horizon-launcher-0.2.170",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "horizon-launcher",
         "system": "x86_64-linux",
-        "version": "0.2.166",
+        "version": "0.2.170",
         "_attr": "horizon",
         "_repo": "forkprince"
     },
@@ -325520,7 +325613,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/orca/default.nix",
                 "line": 20
             },
-            "name": "orca-1.4.328",
+            "name": "orca-1.4.329",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -325545,14 +325638,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "orca-1.4.328",
+        "name": "orca-1.4.329",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "orca",
         "system": "x86_64-linux",
-        "version": "1.4.328",
+        "version": "1.4.329",
         "_attr": "orca",
         "_repo": "forkprince"
     },
@@ -325856,7 +325949,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/osu-tachyon/default.nix",
                 "line": 44
             },
-            "name": "osu-tachyon-2026.1223.1-lazer",
+            "name": "osu-tachyon-2026.1231.0-lazer",
             "nonTeamMaintainers": [
                 {
                     "email": "gutyina.gergo.2@gmail.com",
@@ -325927,14 +326020,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "osu-tachyon-2026.1223.1-lazer",
+        "name": "osu-tachyon-2026.1231.0-lazer",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "osu-tachyon",
         "system": "x86_64-linux",
-        "version": "2026.1223.1-lazer",
+        "version": "2026.1231.0-lazer",
         "_attr": "osu-tachyon",
         "_repo": "forkprince"
     },
@@ -329004,7 +329097,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261230.151",
+            "changelog": "https://github.com/ViceVerse-cz/Serein/releases/tag/v1.0.0-nightly.20261231.152",
             "description": "Tiny, performant & 100% native client for Discord made in Rust",
             "homepage": "https://github.com/ViceVerse-cz/Serein",
             "identifiers": {
@@ -329072,7 +329165,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/serein/default.nix",
                 "line": 36
             },
-            "name": "serein-1.0.0-nightly.20261230.151",
+            "name": "serein-1.0.0-nightly.20261231.152",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -329098,14 +329191,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "serein-1.0.0-nightly.20261230.151",
+        "name": "serein-1.0.0-nightly.20261231.152",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "serein",
         "system": "x86_64-linux",
-        "version": "1.0.0-nightly.20261230.151",
+        "version": "1.0.0-nightly.20261231.152",
         "_attr": "serein",
         "_repo": "forkprince"
     },
@@ -331041,7 +331134,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/transit-audio/transit/releases/tag/v0.8.0",
+            "changelog": "https://github.com/transit-audio/transit/releases/tag/v0.8.1",
             "description": "A free, open-source digital audio workstation (DAW) written in Rust",
             "homepage": "https://github.com/transit-audio/transit",
             "identifiers": {
@@ -331109,7 +331202,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/transit/default.nix",
                 "line": 18
             },
-            "name": "transit-0.8.0",
+            "name": "transit-0.8.1",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -331135,14 +331228,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "transit-0.8.0",
+        "name": "transit-0.8.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "transit",
         "system": "x86_64-linux",
-        "version": "0.8.0",
+        "version": "0.8.1",
         "_attr": "transit",
         "_repo": "forkprince"
     },
@@ -331630,7 +331723,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/videre/default.nix",
                 "line": 113
             },
-            "name": "videre-1.22.70-6eee97d",
+            "name": "videre-1.22.77-935ac40",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -331655,14 +331748,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "videre-1.22.70-6eee97d",
+        "name": "videre-1.22.77-935ac40",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "videre",
         "system": "x86_64-linux",
-        "version": "1.22.70-6eee97d",
+        "version": "1.22.77-935ac40",
         "_attr": "videre",
         "_repo": "forkprince"
     },
@@ -333579,7 +333672,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/forkprince/pkgs/yapfast/default.nix",
                 "line": 18
             },
-            "name": "yapfast-0.6.0-nightly.20261229.33",
+            "name": "yapfast-0.6.0-nightly.20261230.35",
             "nonTeamMaintainers": [
                 {
                     "github": "Prince527Github",
@@ -333604,14 +333697,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "yapfast-0.6.0-nightly.20261229.33",
+        "name": "yapfast-0.6.0-nightly.20261230.35",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "yapfast",
         "system": "x86_64-linux",
-        "version": "0.6.0-nightly.20261229.33",
+        "version": "0.6.0-nightly.20261230.35",
         "_attr": "yapfast",
         "_repo": "forkprince"
     },
@@ -765916,7 +766009,7 @@
             "platforms": [
                 "x86_64-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/alpine-recovery/default.nix#L264",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/kugland/pkgs/alpine-recovery/default.nix#L299",
             "problems": {
                 "maintainerless": {
                     "kind": "maintainerless",
@@ -1429744,7 +1429837,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/mapillary/mapillary_tools/releases/tag/v0.14.7",
+            "changelog": "https://github.com/mapillary/mapillary_tools/releases/tag/v0.15.2",
             "description": "Mapillary image and video import pipeline",
             "homepage": "https://github.com/mapillary/mapillary_tools",
             "identifiers": {
@@ -1429823,7 +1429916,7 @@
             },
             "mainProgram": "mapillary_tools",
             "maintainers": [],
-            "name": "mapillary-tools-0.14.7",
+            "name": "mapillary-tools-0.15.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1429872,7 +1429965,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mapillary-tools-0.14.7",
+        "name": "mapillary-tools-0.15.2",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -1429880,7 +1429973,7 @@
         },
         "pname": "mapillary-tools",
         "system": "x86_64-linux",
-        "version": "0.14.7",
+        "version": "0.15.2",
         "_attr": "mapillary-tools",
         "_repo": "vladexa"
     },
