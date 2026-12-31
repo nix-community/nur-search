@@ -285718,2387 +285718,6 @@
         "_attr": "vlmcsd",
         "_repo": "eh5"
     },
-    "nur.repos.elzorrorebelde.abw-abcde": {
-        "meta": {
-            "available": false,
-            "broken": false,
-            "description": "Script extraction/insertion utility for ROM hacking (replacement for Atlas & Cartographer)",
-            "homepage": "https://www.romhacking.net/utilities/1392/",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "abw-abcde",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "abw-abcde",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": false,
-                "fullName": "Unfree redistributable",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "unfreeRedistributable"
-            },
-            "longDescription": "abcde is a script extraction/insertion utility that aims to take as many of\nthe things that are good about Atlas and Cartographer as possible and make\nthem even better.\n\nIt implements all features supported by Cartographer and Atlas, corrects many\nbugs, and adds new features including: expanded table file syntax with support\nfor non-octet text encodings (e.g. 6-bit tokens, Huffman encodings),\nmid-string encoding changes (table switching), new extraction and insertion\ncommands, and an improved text-to-binary algorithm based on A* search.\n",
-            "mainProgram": "abw-abcde",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/abw-abcde/default.nix",
-                "line": 79
-            },
-            "name": "abw-abcde-0.0.10",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/abw-abcde/default.nix#L65",
-            "problems": {},
-            "unfree": true,
-            "unsupported": false
-        },
-        "name": "abw-abcde-0.0.10",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "abw-abcde",
-        "system": "x86_64-linux",
-        "version": "0.0.10",
-        "_attr": "abw-abcde",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.bof-text-editor": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Command line tool for editing Breath of Fire III and IV text sections",
-            "homepage": "https://github.com/glitch-in-the-herring/bof-text-editor",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "bof-text",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "bof-text",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "isBuildPythonPackage": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "longDescription": "Extractor and markup intermediary for editing text sections found in\nBreath of Fire III and IV. Can extract text from .EMI files into a\nmarkup representation, and patch edited text back into the game files.\n",
-            "mainProgram": "bof-text",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/bof-text-editor/default.nix",
-                "line": 43
-            },
-            "name": "python3.14-bof-text-unstable-2025-09-05",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/bof-text-editor/default.nix#L35",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "python3.14-bof-text-unstable-2025-09-05",
-        "outputName": "out",
-        "outputs": {
-            "dist": null,
-            "out": null
-        },
-        "pname": "python3.14-bof-text-unstable",
-        "system": "x86_64-linux",
-        "version": "2025-09-05",
-        "_attr": "bof-text-editor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.bof3-text-extractor": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Text extractor for Breath of Fire III",
-            "homepage": "https://github.com/glitch-in-the-herring/bof3-text-extractor",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "bof3-text-extractor",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "bof3-text-extractor",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "longDescription": "A tool to extract the dialogue sections from AREAxxx.EMI files found in\nBreath of Fire III's game files. Supports both English and Japanese text\nextraction.\n",
-            "mainProgram": "bof3-extractor",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/bof3-text-extractor/default.nix",
-                "line": 68
-            },
-            "name": "bof3-text-extractor-unstable-2022-11-30",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/bof3-text-extractor/default.nix#L60",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "bof3-text-extractor-unstable-2022-11-30",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "bof3-text-extractor-unstable",
-        "system": "x86_64-linux",
-        "version": "2022-11-30",
-        "_attr": "bof3-text-extractor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.bof4-text-extractor": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Text extractor for Breath of Fire IV",
-            "homepage": "https://github.com/glitch-in-the-herring/bof4-text-extractor",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "bof4-text-extractor",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "bof4-text-extractor",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "longDescription": "A tool to extract the dialogue sections from AREAxxx.EMI files found in\nBreath of Fire IV's game files. Supports both English and Japanese text\nextraction.\n",
-            "mainProgram": "bof4-extractor",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/bof4-text-extractor/default.nix",
-                "line": 80
-            },
-            "name": "bof4-text-extractor-unstable-2022-11-28",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/bof4-text-extractor/default.nix#L72",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "bof4-text-extractor-unstable-2022-11-28",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "bof4-text-extractor-unstable",
-        "system": "x86_64-linux",
-        "version": "2022-11-28",
-        "_attr": "bof4-text-extractor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.daslang": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
-            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
-            "homepage": "https://github.com/GaijinEntertainment/daScript",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "daslang",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "daslang",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "bsd3",
-                "spdxId": "BSD-3-Clause",
-                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-            },
-            "mainProgram": "daslang",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
-                "line": 159
-            },
-            "name": "daslang-0.6.6-RC1",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "daslang-0.6.6-RC1",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "daslang",
-        "system": "x86_64-linux",
-        "version": "0.6.6-RC1",
-        "_attr": "daslang",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.emi-extractor": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Extractor for .EMI Files",
-            "homepage": "https://github.com/glitch-in-the-herring/emi-extractor",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "emi-extractor",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "emi-extractor",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "longDescription": "A tool to extract all sections from .EMI files found in Breath of Fire III\nand IV. Separates the various sections of the EMI file into multiple files.\n",
-            "mainProgram": "emi_extractor",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/emi-extractor/default.nix",
-                "line": 43
-            },
-            "name": "emi-extractor-unstable-2022-02-28",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/emi-extractor/default.nix#L36",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "emi-extractor-unstable-2022-02-28",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "emi-extractor-unstable",
-        "system": "x86_64-linux",
-        "version": "2022-02-28",
-        "_attr": "emi-extractor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.gtkcsslanguageserver": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Language server for GTK CSS",
-            "homepage": "https://github.com/JCWasmx86/GTKCssLanguageServer",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "gtk-css-language-server",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "gtk-css-language-server",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": true,
-                "free": true,
-                "fullName": "GNU General Public License v3.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl3",
-                "spdxId": "GPL-3.0",
-                "url": "https://spdx.org/licenses/GPL-3.0.html"
-            },
-            "mainProgram": "gtkcsslanguageserver",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/gtk-css-language-server/default.nix",
-                "line": 63
-            },
-            "name": "gtk-css-language-server-2023.12",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/gtk-css-language-server/default.nix#L60",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "gtk-css-language-server-2023.12",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "gtk-css-language-server",
-        "system": "x86_64-linux",
-        "version": "2023.12",
-        "_attr": "gtkcsslanguageserver",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.kiri": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Scrollable tiling KWin script in the style of niri",
-            "homepage": "https://github.com/SeniorMatt/kiri",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "kiri",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "kiri",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU General Public License v3.0 or later",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl3Plus",
-                "spdxId": "GPL-3.0-or-later",
-                "url": "https://spdx.org/licenses/GPL-3.0-or-later.html"
-            },
-            "longDescription": "Kiri is a KWin script that tiles windows in columns on an endless\nhorizontal strip, like niri. It is a fork of Karousel and supports\nmultiple monitors, dynamic desktops and the Kiri/Plasma mode switch.\n",
-            "mainProgram": "kiri-mode",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/kiri/default.nix",
-                "line": 162
-            },
-            "name": "kiri-1.2",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/kiri/default.nix#L154",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "kiri-1.2",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "kiri",
-        "system": "x86_64-linux",
-        "version": "1.2",
-        "_attr": "kiri",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.media-rpc": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Discord Rich Presence client for Jellyfin, Audiobookshelf and Navidrome",
-            "homepage": "https://github.com/MakD/media-rpc",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "media-rpc",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "media-rpc",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "isBuildPythonPackage": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-darwin",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd"
-            ],
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "longDescription": "media-rpc polls your Jellyfin, Audiobookshelf or Navidrome instance and\npublishes what is currently playing as Discord Rich Presence, including\ncover art, timestamps and links. It talks to Discord either through the\nlocal RPC socket or through the gateway.\n\nThe main script lives in $out/share/media-rpc. Configuration is read from\n$XDG_CONFIG_HOME/media-rpc/env (a dotenv file) and caches are stored in\n$XDG_CACHE_HOME/media-rpc.\n",
-            "mainProgram": "media-rpc",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/media-rpc/default.nix",
-                "line": 113
-            },
-            "name": "media-rpc-unstable-2026-11-11",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "x86_64-solaris",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/media-rpc/default.nix#L100",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "media-rpc-unstable-2026-11-11",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "media-rpc-unstable",
-        "system": "x86_64-linux",
-        "version": "2026-11-11",
-        "_attr": "media-rpc",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.mkpsxiso": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "PlayStation ISO image maker & dumping tool",
-            "homepage": "https://github.com/Lameguy64/mkpsxiso",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "mkpsxiso",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "mkpsxiso",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU General Public License v2.0 only",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl2Only",
-                "spdxId": "GPL-2.0-only",
-                "url": "https://spdx.org/licenses/GPL-2.0-only.html"
-            },
-            "longDescription": "mkpsxiso is a PlayStation ISO image maker and dumping tool. It can build\nPlayStation-compatible ISO images from XML project files and dump/extract\nexisting PlayStation ISO images into XML project files.\n",
-            "mainProgram": "mkpsxiso",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/mkpsxiso/default.nix",
-                "line": 43
-            },
-            "name": "mkpsxiso-2.30",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/mkpsxiso/default.nix#L35",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "mkpsxiso-2.30",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "mkpsxiso",
-        "system": "x86_64-linux",
-        "version": "2.30",
-        "_attr": "mkpsxiso",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.ngpost": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "Command Line and sexy GUI Usenet poster for binaries",
-            "homepage": "https://github.com/mbruel/ngPost",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "ngpost",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "ngpost",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": true,
-                "free": true,
-                "fullName": "GNU General Public License v3.0",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl3",
-                "spdxId": "GPL-3.0",
-                "url": "https://spdx.org/licenses/GPL-3.0.html"
-            },
-            "mainProgram": "ngPost",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/ngpost/default.nix",
-                "line": 58
-            },
-            "name": "ngpost-4.16",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/ngpost/default.nix#L55",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "ngpost-4.16",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "ngpost",
-        "system": "x86_64-linux",
-        "version": "4.16",
-        "_attr": "ngpost",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.ppf": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "description": "PPF3.0 patch creation and application tool",
-            "homepage": "https://github.com/meunierd/ppf",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "ppf",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "ppf",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "Unspecified free software license",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "free"
-            },
-            "longDescription": "PPF (PlayStation Patch File) is a binary patch format widely used in the\nconsole modding scene, particularly for PlayStation and PlayStation 2\ndisc images. This package provides both the creation tool (makeppf3) and\nthe application tool (applyppf3) for PPF3.0 patches, as well as\nlegacy support for PPF1.0 and PPF2.0 patches in the application tool.\n",
-            "mainProgram": "makeppf3",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/ppf/default.nix",
-                "line": 71
-            },
-            "name": "ppf-3.0-unstable-2018-09-01",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/ppf/default.nix#L61",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "ppf-3.0-unstable-2018-09-01",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "ppf",
-        "system": "x86_64-linux",
-        "version": "3.0-unstable-2018-09-01",
-        "_attr": "ppf",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.redot-engine": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/Redot-Engine/redot-engine/releases/tag/redot-26.3-stable",
-            "description": "Free and Open Source 2D and 3D game engine (Redot fork of Godot)",
-            "homepage": "https://redotengine.org",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "redot-mono",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "redot-mono",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "redot-engine-mono",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 11,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/redot-engine/common.nix",
-                "line": 331
-            },
-            "name": "redot-mono-26.3",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out",
-                "man"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/redot-engine/common.nix#L324",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "redot-mono-wrapper-26.3",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "man": null,
-            "out": null
-        },
-        "pname": "redot-mono-wrapper",
-        "system": "x86_64-linux",
-        "version": "26.3",
-        "_attr": "redot-engine",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.redot-engine-lts": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/Redot-Engine/redot-engine/releases/tag/redot-26.2-stable",
-            "description": "Free and Open Source 2D and 3D game engine (Redot fork of Godot)",
-            "homepage": "https://redotengine.org",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "redot-mono",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "redot-mono",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "MIT License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "mit",
-                "spdxId": "MIT",
-                "url": "https://spdx.org/licenses/MIT.html"
-            },
-            "mainProgram": "redot-engine-mono",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 11,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/redot-engine/common.nix",
-                "line": 331
-            },
-            "name": "redot-mono-26.2-stable",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out",
-                "man"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/redot-engine/common.nix#L324",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "redot-mono-wrapper-26.2-stable",
-        "outputName": "out",
-        "outputs": {
-            "debug": null,
-            "man": null,
-            "out": null
-        },
-        "pname": "redot-mono-wrapper",
-        "system": "x86_64-linux",
-        "version": "26.2-stable",
-        "_attr": "redot-engine-lts",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.rustel": {
-        "meta": {
-            "available": true,
-            "badPlatforms": [
-                {
-                    "abi": {
-                        "abi": "n32"
-                    },
-                    "cpu": {
-                        "bits": 64,
-                        "family": "mips"
-                    }
-                }
-            ],
-            "broken": false,
-            "description": "A native Rust engine for the Strudel pattern language",
-            "homepage": "https://github.com/tzfm/rustel",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "rustel",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "rustel",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU Affero General Public License v3.0 only",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "agpl3Only",
-                "spdxId": "AGPL-3.0-only",
-                "url": "https://spdx.org/licenses/AGPL-3.0-only.html"
-            },
-            "longDescription": "rustel is a native Rust engine for the Strudel pattern language, a live\ncoding environment for algorithmic music. It includes a command-line\nrenderer and an interactive terminal studio.\n",
-            "mainProgram": "rustel",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/rustel/default.nix",
-                "line": 76
-            },
-            "name": "rustel-0.1.9",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/rustel/default.nix#L68",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "rustel-0.1.9",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "rustel",
-        "system": "x86_64-linux",
-        "version": "0.1.9",
-        "_attr": "rustel",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.tilemolester": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/toruzz/TileMolester/releases",
-            "description": "Multi-format, user-extensible graphics data editor for arbitrary binary files",
-            "homepage": "https://github.com/toruzz/TileMolester",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "tilemolester",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "tilemolester",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "GNU General Public License v2.0 or later",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "gpl2Plus",
-                "spdxId": "GPL-2.0-or-later",
-                "url": "https://spdx.org/licenses/GPL-2.0-or-later.html"
-            },
-            "longDescription": "Tile Molester is a multi-format, user-extensible graphics data editor\nthat lets you create, view and edit graphics in arbitrary binary files,\nwith a particular focus on binaries for game consoles.\n",
-            "mainProgram": "tilemolester",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/tilemolester/default.nix",
-                "line": 75
-            },
-            "name": "tilemolester-0.21",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-darwin",
-                "aarch64-linux",
-                "i686-cygwin",
-                "x86_64-cygwin",
-                "i686-freebsd",
-                "x86_64-freebsd",
-                "aarch64-freebsd",
-                "aarch64-genode",
-                "i686-genode",
-                "x86_64-genode",
-                "x86_64-solaris",
-                "javascript-ghcjs",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux",
-                "mmix-mmixware",
-                "aarch64-netbsd",
-                "armv6l-netbsd",
-                "armv7a-netbsd",
-                "armv7l-netbsd",
-                "i686-netbsd",
-                "m68k-netbsd",
-                "mipsel-netbsd",
-                "powerpc-netbsd",
-                "riscv32-netbsd",
-                "riscv64-netbsd",
-                "x86_64-netbsd",
-                "aarch64_be-none",
-                "aarch64-none",
-                "arm-none",
-                "armv6l-none",
-                "avr-none",
-                "i686-none",
-                "microblaze-none",
-                "microblazeel-none",
-                "mips-none",
-                "mips64-none",
-                "msp430-none",
-                "or1k-none",
-                "m68k-none",
-                "powerpc-none",
-                "powerpcle-none",
-                "riscv32-none",
-                "riscv64-none",
-                "rx-none",
-                "s390-none",
-                "s390x-none",
-                "vc4-none",
-                "x86_64-none",
-                "i686-openbsd",
-                "x86_64-openbsd",
-                "x86_64-redox",
-                "wasm64-wasip1",
-                "wasm32-wasip1",
-                "aarch64-windows",
-                "arm64ec-windows",
-                "x86_64-windows",
-                "i686-windows",
-                "aarch64-uefi",
-                "x86_64-uefi"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/tilemolester/default.nix#L66",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "tilemolester-0.21",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "tilemolester",
-        "system": "x86_64-linux",
-        "version": "0.21",
-        "_attr": "tilemolester",
-        "_repo": "elzorrorebelde"
-    },
     "nur.repos.endle.xcodegen": {
         "meta": {
             "available": true,
@@ -881514,7 +879133,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/al/aliasmode-unwrapped/package.nix",
                 "line": 121
             },
-            "name": "aliasmode-unwrapped-0.1.0-beta.82",
+            "name": "aliasmode-unwrapped-0.1.0-beta.83",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -881550,14 +879169,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "aliasmode-0.1.0-beta.82",
+        "name": "aliasmode-0.1.0-beta.83",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "aliasmode",
         "system": "x86_64-linux",
-        "version": "0.1.0-beta.82",
+        "version": "0.1.0-beta.83",
         "_attr": "aliasmode",
         "_repo": "moraxyc"
     },
@@ -881878,7 +879497,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/al/aliasmode-unwrapped/package.nix",
                 "line": 121
             },
-            "name": "aliasmode-unwrapped-0.1.0-beta.82",
+            "name": "aliasmode-unwrapped-0.1.0-beta.83",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -881914,14 +879533,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "aliasmode-unwrapped-0.1.0-beta.82",
+        "name": "aliasmode-unwrapped-0.1.0-beta.83",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "aliasmode-unwrapped",
         "system": "x86_64-linux",
-        "version": "0.1.0-beta.82",
+        "version": "0.1.0-beta.83",
         "_attr": "aliasmode-unwrapped",
         "_repo": "moraxyc"
     },
@@ -882099,7 +879718,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/badrisnarayanan/antigravity-claude-proxy/releases/tag/v3.2.5",
+            "changelog": "https://github.com/badrisnarayanan/antigravity-claude-proxy/releases/tag/v3.2.6",
             "description": "Proxy server to use Antigravity's Claude models with Claude Code CLI",
             "homepage": "https://github.com/badrisnarayanan/antigravity-claude-proxy",
             "identifiers": {
@@ -882162,7 +879781,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-claude-proxy/package.nix",
                 "line": 60
             },
-            "name": "antigravity-claude-proxy-3.2.5",
+            "name": "antigravity-claude-proxy-3.2.6",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -882208,14 +879827,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "antigravity-claude-proxy-3.2.5",
+        "name": "antigravity-claude-proxy-3.2.6",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-claude-proxy",
         "system": "x86_64-linux",
-        "version": "3.2.5",
+        "version": "3.2.6",
         "_attr": "antigravity-claude-proxy",
         "_repo": "moraxyc"
     },
@@ -882284,7 +879903,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-cli/package.nix",
                 "line": 35
             },
-            "name": "antigravity-cli-1.6.6",
+            "name": "antigravity-cli-1.6.7",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -882319,14 +879938,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-cli-1.6.6",
+        "name": "antigravity-cli-1.6.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-cli",
         "system": "x86_64-linux",
-        "version": "1.6.6",
+        "version": "1.6.7",
         "_attr": "antigravity-cli",
         "_repo": "moraxyc"
     },
@@ -882606,7 +880225,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Finb/bark-server/releases/tag/v2.4.1-unstable-2026-12-23",
+            "changelog": "https://github.com/Finb/bark-server/releases/tag/v2.4.2-unstable-2026-12-31",
             "description": "Backend of Bark, an iOS App which allows you to push customed notifications to your iPhone",
             "homepage": "https://github.com/Finb/bark-server",
             "identifiers": {
@@ -882669,7 +880288,7 @@
                 "file": "/nix/store/y1i1qswbwckjpm8a9arigaj83w1d8v10-source/pkgs/by-name/ba/bark-server/package.nix",
                 "line": 63
             },
-            "name": "bark-server-2.4.1-unstable-2026-12-23",
+            "name": "bark-server-2.4.2-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -882724,14 +880343,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "bark-server-2.4.1-unstable-2026-12-23",
+        "name": "bark-server-2.4.2-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "bark-server",
         "system": "x86_64-linux",
-        "version": "2.4.1-unstable-2026-12-23",
+        "version": "2.4.2-unstable-2026-12-31",
         "_attr": "bark-server",
         "_repo": "moraxyc"
     },
@@ -883341,7 +880960,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.41",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.43",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -883418,7 +881037,7 @@
                 "file": "/nix/store/y1i1qswbwckjpm8a9arigaj83w1d8v10-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.41",
+            "name": "cliproxyapi-8.1.43",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -883487,14 +881106,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.41",
+        "name": "cliproxyapi-8.1.43",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.41",
+        "version": "8.1.43",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -883690,7 +881309,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.3.0-unstable-2026-12-29",
+            "name": "cpa-usage-keeper-2.3.1-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -883745,14 +881364,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.3.0-unstable-2026-12-29",
+        "name": "cpa-usage-keeper-2.3.1-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.3.0-unstable-2026-12-29",
+        "version": "2.3.1-unstable-2026-12-30",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -883760,7 +881379,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/a8cb3b6bda7bd547a08546ba56ec77a182166025",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/5b49f8cc29e729c07c89e295232dc4b4d7e1283a",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -883823,7 +881442,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 308
             },
-            "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-30",
+            "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -883873,14 +881492,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-30",
+        "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.14-1-20261228-unstable-2026-12-30",
+        "version": "1.7.14-1-20261228-unstable-2026-12-31",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -883888,7 +881507,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.60",
+            "changelog": "https://github.com/kunkundi/crossdesk-server/releases/tag/v1.1.61",
             "description": "Signaling server for the CrossDesk remote desktop",
             "homepage": "https://github.com/kunkundi/crossdesk-server",
             "identifiers": {
@@ -883951,7 +881570,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk-server/package.nix",
                 "line": 145
             },
-            "name": "crossdesk-server-1.1.60",
+            "name": "crossdesk-server-1.1.61",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -884000,14 +881619,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-server-1.1.60",
+        "name": "crossdesk-server-1.1.61",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk-server",
         "system": "x86_64-linux",
-        "version": "1.1.60",
+        "version": "1.1.61",
         "_attr": "crossdesk-server",
         "_repo": "moraxyc"
     },
@@ -885938,7 +883557,7 @@
             },
             "mainProgram": "jiufenxuezhang-ielts",
             "maintainers": [],
-            "name": "jiufenxuezhang-ielts-0.9.24-rc.7",
+            "name": "jiufenxuezhang-ielts-0.9.25-rc.1",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -885963,14 +883582,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "jiufenxuezhang-ielts-0.9.24-rc.7",
+        "name": "jiufenxuezhang-ielts-0.9.25-rc.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "jiufenxuezhang-ielts",
         "system": "x86_64-linux",
-        "version": "0.9.24-rc.7",
+        "version": "0.9.25-rc.1",
         "_attr": "jiufenxuezhang-ielts",
         "_repo": "moraxyc"
     },
@@ -886215,7 +883834,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/lm/lm-detector/package.nix",
                 "line": 131
             },
-            "name": "lm-detector-0-unstable-2026-12-30",
+            "name": "lm-detector-0-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -886261,14 +883880,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "lm-detector-0-unstable-2026-12-30",
+        "name": "lm-detector-0-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "lm-detector",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-30",
+        "version": "0-unstable-2026-12-31",
         "_attr": "lm-detector",
         "_repo": "moraxyc"
     },
@@ -886331,7 +883950,7 @@
                 }
             ],
             "maintainers": [],
-            "name": "loyalsoldier-geoip-2026-12-24",
+            "name": "loyalsoldier-geoip-2026-12-31",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -886346,7 +883965,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "loyalsoldier-geoip-2026-12-24",
+        "name": "loyalsoldier-geoip-2026-12-31",
         "outputName": "out",
         "outputs": {
             "clash": null,
@@ -886362,7 +883981,7 @@
         },
         "pname": "loyalsoldier-geoip",
         "system": "x86_64-linux",
-        "version": "2026-12-24",
+        "version": "2026-12-31",
         "_attr": "loyalsoldier-geoip",
         "_repo": "moraxyc"
     },
@@ -886432,7 +884051,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.182",
+            "name": "magic-context-0.49.184",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -886478,14 +884097,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.182",
+        "name": "magic-context-0.49.184",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.182",
+        "version": "0.49.184",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -886847,7 +884466,7 @@
                 "shortName": "unfree"
             },
             "maintainers": [],
-            "name": "maxmind-geolite2-2026.12.28",
+            "name": "maxmind-geolite2-2026.12.31",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -886862,14 +884481,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "maxmind-geolite2-2026.12.28",
+        "name": "maxmind-geolite2-2026.12.31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "maxmind-geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.28",
+        "version": "2026.12.31",
         "_attr": "maxmind-geolite2",
         "_repo": "moraxyc"
     },
@@ -887069,7 +884688,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-30",
+            "name": "meta-rules-dat-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -887092,7 +884711,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-30",
+        "name": "meta-rules-dat-2026-12-31",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -887104,7 +884723,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-30",
+        "version": "2026-12-31",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -887602,7 +885221,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ni/nipaplay-reload/package.nix",
                 "line": 27
             },
-            "name": "nipaplay-reload-1.11.13",
+            "name": "nipaplay-reload-1.11.14",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -887636,14 +885255,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nipaplay-reload-1.11.13",
+        "name": "nipaplay-reload-1.11.14",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nipaplay-reload",
         "system": "x86_64-linux",
-        "version": "1.11.13",
+        "version": "1.11.14",
         "_attr": "nipaplay-reload",
         "_repo": "moraxyc"
     },
@@ -890282,7 +887901,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.182",
+            "name": "pi-magic-context-0.49.184",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -890328,14 +887947,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.182",
+        "name": "pi-magic-context-0.49.184",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.182",
+        "version": "0.49.184",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -930093,7 +927712,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ch/chimera/package.nix",
                 "line": 94
             },
-            "name": "chimera-0-unstable-2026-12-30",
+            "name": "chimera-0-unstable-2026-12-31",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -930139,14 +927758,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "chimera-0-unstable-2026-12-30",
+        "name": "chimera-0-unstable-2026-12-31",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chimera",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-30",
+        "version": "0-unstable-2026-12-31",
         "_attr": "chimera",
         "_repo": "prince213"
     },
@@ -930610,7 +928229,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v58.1.1/packages/pi-permission-system/CHANGELOG.md",
+            "changelog": "https://github.com/gotgenes/pi-packages/blob/pi-permission-system-v58.1.3/packages/pi-permission-system/CHANGELOG.md",
             "description": "Permission enforcement extension for the Pi coding agent",
             "downloadPage": "https://github.com/gotgenes/pi-packages/releases",
             "homepage": "https://github.com/gotgenes/pi-packages/tree/main/packages/pi-permission-system",
@@ -930673,7 +928292,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/go/gotgenes-pi-permission-system/package.nix",
                 "line": 65
             },
-            "name": "gotgenes-pi-permission-system-58.1.1",
+            "name": "gotgenes-pi-permission-system-58.1.3",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -930719,14 +928338,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "gotgenes-pi-permission-system-58.1.1",
+        "name": "gotgenes-pi-permission-system-58.1.3",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gotgenes-pi-permission-system",
         "system": "x86_64-linux",
-        "version": "58.1.1",
+        "version": "58.1.3",
         "_attr": "gotgenes-pi-permission-system",
         "_repo": "prince213"
     },
@@ -931800,7 +929419,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/ks/ksh93/package.nix",
                 "line": 84
             },
-            "name": "ksh93-1.0.10-unstable-2026-12-29",
+            "name": "ksh93-1.0.10-unstable-2026-12-30",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -931870,14 +929489,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ksh93-1.0.10-unstable-2026-12-29",
+        "name": "ksh93-1.0.10-unstable-2026-12-30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ksh93",
         "system": "x86_64-linux",
-        "version": "1.0.10-unstable-2026-12-29",
+        "version": "1.0.10-unstable-2026-12-30",
         "_attr": "ksh93",
         "_repo": "prince213"
     },
@@ -1117395,7 +1115014,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.57.0",
+            "changelog": "https://github.com/jfarcand/mirroir-mcp/releases/tag/v0.58.0",
             "description": "MCP server for controlling a real iPhone via macOS iPhone Mirroring",
             "downloadPage": "https://github.com/jfarcand/mirroir-mcp/releases",
             "homepage": "https://mirroir.dev/",
@@ -1117459,7 +1115078,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/prince213/pkgs/by-name/mi/mirroir-mcp/package.nix",
                 "line": 45
             },
-            "name": "mirroir-mcp-0.57.0",
+            "name": "mirroir-mcp-0.58.0",
             "nonTeamMaintainers": [
                 {
                     "email": "prc.zhao@outlook.com",
@@ -1117485,14 +1115104,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mirroir-mcp-0.57.0",
+        "name": "mirroir-mcp-0.58.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mirroir-mcp",
         "system": "x86_64-linux",
-        "version": "0.57.0",
+        "version": "0.58.0",
         "_attr": "mirroir-mcp",
         "_repo": "prince213"
     },
@@ -1388008,6 +1385627,117 @@
         "system": "x86_64-linux",
         "version": "0.1.3-2",
         "_attr": "asyar",
+        "_repo": "tnmt"
+    },
+    "nur.repos.tnmt.fcitx5-karukan": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Neural kana-kanji input method addon for fcitx5",
+            "homepage": "https://github.com/togatoga/karukan",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "fcitx5-karukan",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "fcitx5-karukan",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": [
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "MIT License",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "mit",
+                    "spdxId": "MIT",
+                    "url": "https://spdx.org/licenses/MIT.html"
+                },
+                {
+                    "deprecated": false,
+                    "free": true,
+                    "fullName": "Apache License 2.0",
+                    "licenseType": "simple",
+                    "redistributable": true,
+                    "shortName": "asl20",
+                    "spdxId": "Apache-2.0",
+                    "url": "https://spdx.org/licenses/Apache-2.0.html"
+                }
+            ],
+            "maintainers": [],
+            "name": "fcitx5-karukan-0.1.0-unstable-2026-12-06",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/tnmt/pkgs/fcitx5-karukan/default.nix#L75",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "fcitx5-karukan-0.1.0-unstable-2026-12-06",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "fcitx5-karukan",
+        "system": "x86_64-linux",
+        "version": "0.1.0-unstable-2026-12-06",
+        "_attr": "fcitx5-karukan",
         "_repo": "tnmt"
     },
     "nur.repos.tnmt.givy": {
