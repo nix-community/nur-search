@@ -95088,6 +95088,100 @@
         "_attr": "pi-roam",
         "_repo": "akshatagarwl"
     },
+    "nur.repos.akshatagarwl.pi-roam-tailnet": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/enkelm/pi-roam-tailnet/blob/v0.1.1/CHANGELOG.md",
+            "description": "Pi Roam plugin: tailnet machines and port forwards through an embedded Tailscale node",
+            "homepage": "https://github.com/enkelm/pi-roam-tailnet",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pi-roam-tailnet",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pi-roam-tailnet",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "maintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/akshatagarwl/pkgs/pi-roam-tailnet/default.nix",
+                "line": 59
+            },
+            "name": "pi-roam-tailnet-0.1.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/pi-roam-tailnet/default.nix#L55",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pi-roam-tailnet-0.1.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "pi-roam-tailnet",
+        "system": "x86_64-linux",
+        "version": "0.1.1",
+        "_attr": "pi-roam-tailnet",
+        "_repo": "akshatagarwl"
+    },
     "nur.repos.akshatagarwl.pmat": {
         "meta": {
             "available": true,
@@ -784275,7 +784369,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/fabric/default.nix",
                 "line": 77
             },
-            "name": "python3.14-fabric-0-unstable-20261231-45bdff8ea",
+            "name": "python3.14-fabric-0-unstable-20270101-45bdff8ea",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -784318,7 +784412,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "python3.14-fabric-0-unstable-20261231-45bdff8ea",
+        "name": "python3.14-fabric-0-unstable-20270101-45bdff8ea",
         "outputName": "out",
         "outputs": {
             "dist": null,
@@ -784326,7 +784420,7 @@
         },
         "pname": "python3.14-fabric",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261231-45bdff8ea",
+        "version": "0-unstable-20270101-45bdff8ea",
         "_attr": "fabric",
         "_repo": "lonerOrz"
     },
@@ -785796,7 +785890,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/hongguo-desktop/default.nix",
                 "line": 143
             },
-            "name": "hongguo-desktop-0.2.213",
+            "name": "hongguo-desktop-0.2.218",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -785822,14 +785916,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "hongguo-desktop-0.2.213",
+        "name": "hongguo-desktop-0.2.218",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hongguo-desktop",
         "system": "x86_64-linux",
-        "version": "0.2.213",
+        "version": "0.2.218",
         "_attr": "hongguo-desktop",
         "_repo": "lonerOrz"
     },
@@ -786251,7 +786345,7 @@
             },
             "mainProgram": "linux-wallpaperengine",
             "maintainers": [],
-            "name": "linux-wallpaperengine-0-unstable-2026-12-31",
+            "name": "linux-wallpaperengine-0-unstable-2027-01-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -786292,14 +786386,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "linux-wallpaperengine-0-unstable-2026-12-31",
+        "name": "linux-wallpaperengine-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "linux-wallpaperengine",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-31",
+        "version": "0-unstable-2027-01-01",
         "_attr": "linux-wallpaperengine",
         "_repo": "lonerOrz"
     },
@@ -786520,7 +786614,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8172",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8233",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -786577,7 +786671,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/magpie/default.nix",
                 "line": 149
             },
-            "name": "magpie-0.1.8172",
+            "name": "magpie-0.1.8233",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -786621,14 +786715,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8172",
+        "name": "magpie-0.1.8233",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8172",
+        "version": "0.1.8233",
         "_attr": "magpie",
         "_repo": "lonerOrz"
     },
@@ -786636,7 +786730,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/elianiva/meiro/releases/tag/desktop-v0.9.11",
+            "changelog": "https://github.com/elianiva/meiro/releases/tag/desktop-v0.9.13",
             "description": "Lightweight desktop music player for YouTube Music",
             "homepage": "https://github.com/elianiva/meiro",
             "identifiers": {
@@ -786681,7 +786775,7 @@
             },
             "mainProgram": "meiro",
             "maintainers": [],
-            "name": "meiro-0.9.11",
+            "name": "meiro-0.9.13",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -786700,14 +786794,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meiro-0.9.11",
+        "name": "meiro-0.9.13",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "meiro",
         "system": "x86_64-linux",
-        "version": "0.9.11",
+        "version": "0.9.13",
         "_attr": "meiro",
         "_repo": "lonerOrz"
     },
@@ -786991,7 +787085,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/mydouyin/default.nix",
                 "line": 128
             },
-            "name": "mydouyin-0.3.47",
+            "name": "mydouyin-0.3.48",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -787017,14 +787111,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mydouyin-0.3.47",
+        "name": "mydouyin-0.3.48",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mydouyin",
         "system": "x86_64-linux",
-        "version": "0.3.47",
+        "version": "0.3.48",
         "_attr": "mydouyin",
         "_repo": "lonerOrz"
     },
@@ -787100,7 +787194,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/niri-git/default.nix",
                 "line": 156
             },
-            "name": "niri-git-26.12-unstable-2026-12-31",
+            "name": "niri-git-26.12-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -787138,7 +787232,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "niri-git-26.12-unstable-2026-12-31",
+        "name": "niri-git-26.12-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "doc": null,
@@ -787146,7 +787240,7 @@
         },
         "pname": "niri-git",
         "system": "x86_64-linux",
-        "version": "26.12-unstable-2026-12-31",
+        "version": "26.12-unstable-2027-01-01",
         "_attr": "niri-git",
         "_repo": "lonerOrz"
     },
@@ -787478,7 +787572,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/noctalia-qs/default.nix",
                 "line": 133
             },
-            "name": "noctalia-qs-0-unstable-20261231-606adedbf",
+            "name": "noctalia-qs-0-unstable-20270101-606adedbf",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -787521,7 +787615,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "noctalia-qs-0-unstable-20261231-606adedbf",
+        "name": "noctalia-qs-0-unstable-20270101-606adedbf",
         "outputName": "out",
         "outputs": {
             "debug": null,
@@ -787529,7 +787623,7 @@
         },
         "pname": "noctalia-qs",
         "system": "x86_64-linux",
-        "version": "0-unstable-20261231-606adedbf",
+        "version": "0-unstable-20270101-606adedbf",
         "_attr": "noctalia-qs",
         "_repo": "lonerOrz"
     },
@@ -788372,7 +788466,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/postman-gpui/default.nix",
                 "line": 71
             },
-            "name": "postman-gpui-0.1.8-unstable-2026-12-28",
+            "name": "postman-gpui-0.1.8-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -788430,14 +788524,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "postman-gpui-0.1.8-unstable-2026-12-28",
+        "name": "postman-gpui-0.1.8-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "postman-gpui",
         "system": "x86_64-linux",
-        "version": "0.1.8-unstable-2026-12-28",
+        "version": "0.1.8-unstable-2027-01-01",
         "_attr": "postman-gpui",
         "_repo": "lonerOrz"
     },
@@ -788713,7 +788807,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/lonerOrz/pkgs/qwen-code-bin/default.nix",
                 "line": 46
             },
-            "name": "qwen-code-0.35.1",
+            "name": "qwen-code-0.36.0",
             "nonTeamMaintainers": [
                 {
                     "email": "2788892716@qq.com",
@@ -788812,14 +788906,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "qwen-code-0.35.1",
+        "name": "qwen-code-0.36.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "qwen-code",
         "system": "x86_64-linux",
-        "version": "0.35.1",
+        "version": "0.36.0",
         "_attr": "qwen-code-bin",
         "_repo": "lonerOrz"
     },
@@ -882251,7 +882345,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/johanohly/AirTrail/releases/tag/v3.16.0",
+            "changelog": "https://github.com/johanohly/AirTrail/releases/tag/v3.17.0",
             "description": "Self-hosted personal flight tracker",
             "homepage": "https://github.com/johanohly/AirTrail",
             "identifiers": {
@@ -882314,7 +882408,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ai/airtrail/package.nix",
                 "line": 80
             },
-            "name": "airtrail-3.16.0",
+            "name": "airtrail-3.17.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -882360,14 +882454,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "airtrail-3.16.0",
+        "name": "airtrail-3.17.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "airtrail",
         "system": "x86_64-linux",
-        "version": "3.16.0",
+        "version": "3.17.0",
         "_attr": "airtrail",
         "_repo": "moraxyc"
     },
@@ -884706,7 +884800,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/kunkundi/crossdesk/commits/5b49f8cc29e729c07c89e295232dc4b4d7e1283a",
+            "changelog": "https://github.com/kunkundi/crossdesk/commits/4074ee179fdc1300262cd441aefb495db87d8363",
             "description": "Lightweight cross-platform remote desktop software",
             "homepage": "https://github.com/kunkundi/crossdesk",
             "identifiers": {
@@ -884769,7 +884863,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cr/crossdesk/package.nix",
                 "line": 309
             },
-            "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-31",
+            "name": "crossdesk-1.7.14-1-20261228-unstable-2027-01-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -884819,14 +884913,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crossdesk-1.7.14-1-20261228-unstable-2026-12-31",
+        "name": "crossdesk-1.7.14-1-20261228-unstable-2027-01-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crossdesk",
         "system": "x86_64-linux",
-        "version": "1.7.14-1-20261228-unstable-2026-12-31",
+        "version": "1.7.14-1-20261228-unstable-2027-01-02",
         "_attr": "crossdesk",
         "_repo": "moraxyc"
     },
@@ -887499,7 +887593,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.185",
+            "name": "magic-context-0.49.187",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -887545,14 +887639,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.185",
+        "name": "magic-context-0.49.187",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.185",
+        "version": "0.49.187",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -890049,7 +890143,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-btw/package.nix",
                 "line": 52
             },
-            "name": "pi-btw-0.11.1",
+            "name": "pi-btw-0.12.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -890095,14 +890189,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-btw-0.11.1",
+        "name": "pi-btw-0.12.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-btw",
         "system": "x86_64-linux",
-        "version": "0.11.1",
+        "version": "0.12.0",
         "_attr": "pi-btw",
         "_repo": "moraxyc"
     },
@@ -891349,7 +891443,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.185",
+            "name": "pi-magic-context-0.49.187",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -891395,14 +891489,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.185",
+        "name": "pi-magic-context-0.49.187",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.185",
+        "version": "0.49.187",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -891593,7 +891687,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-nix-build/package.nix",
                 "line": 37
             },
-            "name": "pi-nix-build-0.2.6",
+            "name": "pi-nix-build-0.2.7",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -891616,14 +891710,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-nix-build-0.2.6",
+        "name": "pi-nix-build-0.2.7",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-nix-build",
         "system": "x86_64-linux",
-        "version": "0.2.6",
+        "version": "0.2.7",
         "_attr": "pi-nix-build",
         "_repo": "moraxyc"
     },
@@ -894475,7 +894569,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-12-31",
+            "name": "sing-rules-geo-2027-01-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -894490,7 +894584,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-12-31",
+        "name": "sing-rules-geo-2027-01-01",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -894500,7 +894594,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-12-31",
+        "version": "2027-01-01",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -895267,7 +895361,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-12-31",
+            "name": "v2ray-rules-dat-2027-01-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -895282,7 +895376,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-12-31",
+        "name": "v2ray-rules-dat-2027-01-01",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -895290,7 +895384,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-31",
+        "version": "2027-01-01",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
