@@ -287125,7 +287125,7 @@
                 "url": "https://spdx.org/licenses/BSD-3-Clause.html"
             },
             "maintainers": [],
-            "name": "proton-wineland-11.0-20261226",
+            "name": "proton-wineland-11.0-20261231",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -287149,7 +287149,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "proton-wineland-11.0-20261226",
+        "name": "proton-wineland-11.0-20261231",
         "outputName": "out",
         "outputs": {
             "out": null,
@@ -287157,7 +287157,7 @@
         },
         "pname": "proton-wineland",
         "system": "x86_64-linux",
-        "version": "11.0-20261226",
+        "version": "11.0-20261231",
         "_attr": "proton-wineland",
         "_repo": "duncannah"
     },
@@ -290308,99 +290308,6 @@
         "system": "x86_64-linux",
         "version": "2022-11-28",
         "_attr": "bof4-text-extractor",
-        "_repo": "elzorrorebelde"
-    },
-    "nur.repos.elzorrorebelde.daslang": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
-            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
-            "homepage": "https://github.com/GaijinEntertainment/daScript",
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "daslang",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "daslang",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "license": {
-                "deprecated": false,
-                "free": true,
-                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
-                "licenseType": "simple",
-                "redistributable": true,
-                "shortName": "bsd3",
-                "spdxId": "BSD-3-Clause",
-                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
-            },
-            "mainProgram": "daslang",
-            "maintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
-                "line": 159
-            },
-            "name": "daslang-0.6.6-RC1",
-            "nonTeamMaintainers": [
-                {
-                    "email": "jorge@esavara.cr",
-                    "github": "elzorrorebelde",
-                    "githubId": 1055216,
-                    "name": "Jorge Javier Araya Navarro"
-                }
-            ],
-            "outputsToInstall": [
-                "out"
-            ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "daslang-0.6.6-RC1",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "daslang",
-        "system": "x86_64-linux",
-        "version": "0.6.6-RC1",
-        "_attr": "daslang",
         "_repo": "elzorrorebelde"
     },
     "nur.repos.elzorrorebelde.emi-extractor": {
@@ -1303456,6 +1303363,138 @@
         "system": "x86_64-linux",
         "version": "0-unstable-2025-06-29",
         "_attr": "go-staticmaps",
+        "_repo": "sikmir"
+    },
+    "nur.repos.sikmir.go-winres": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Command line tool for adding Windows resources to executable files",
+            "homepage": "https://github.com/tc-hib/go-winres",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "go-winres",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "go-winres",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD Zero Clause License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd0",
+                "spdxId": "0BSD",
+                "url": "https://spdx.org/licenses/0BSD.html"
+            },
+            "mainProgram": "go-winres",
+            "maintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/go/go-winres/package.nix",
+                "line": 28
+            },
+            "name": "go-winres-0.3.3",
+            "nonTeamMaintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sikmir/pkgs/by-name/go/go-winres/package.nix#L25",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "go-winres-0.3.3",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "go-winres",
+        "system": "x86_64-linux",
+        "version": "0.3.3",
+        "_attr": "go-winres",
         "_repo": "sikmir"
     },
     "nur.repos.sikmir.goestools": {
