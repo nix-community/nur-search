@@ -50381,7 +50381,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Sittymin/pkgs/claude-desktop/default.nix",
                 "line": 241
             },
-            "name": "claude-desktop-20.10192.1",
+            "name": "claude-desktop-20.12914.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -50406,14 +50406,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "claude-desktop-20.10192.1",
+        "name": "claude-desktop-20.12914.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "claude-desktop",
         "system": "x86_64-linux",
-        "version": "20.10192.1",
+        "version": "20.12914.0",
         "_attr": "claude-desktop",
         "_repo": "Sittymin"
     },
@@ -268291,7 +268291,7 @@
             },
             "mainProgram": "dartotsu-alpha",
             "maintainers": [],
-            "name": "dartotsu-alpha-73c3f97",
+            "name": "dartotsu-alpha-994bf6d",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -268315,14 +268315,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "dartotsu-alpha-73c3f97",
+        "name": "dartotsu-alpha-994bf6d",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dartotsu-alpha",
         "system": "x86_64-linux",
-        "version": "73c3f97",
+        "version": "994bf6d",
         "_attr": "alpha",
         "_repo": "dartotsu"
     },
@@ -268706,7 +268706,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.8185",
+            "name": "magpie-0.1.8195",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -268732,14 +268732,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8185",
+        "name": "magpie-0.1.8195",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8185",
+        "version": "0.1.8195",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -290308,6 +290308,99 @@
         "system": "x86_64-linux",
         "version": "2022-11-28",
         "_attr": "bof4-text-extractor",
+        "_repo": "elzorrorebelde"
+    },
+    "nur.repos.elzorrorebelde.daslang": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
+            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
+            "homepage": "https://github.com/GaijinEntertainment/daScript",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "daslang",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "daslang",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "daslang",
+            "maintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
+                "line": 159
+            },
+            "name": "daslang-0.6.6-RC1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "daslang-0.6.6-RC1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "daslang",
+        "system": "x86_64-linux",
+        "version": "0.6.6-RC1",
+        "_attr": "daslang",
         "_repo": "elzorrorebelde"
     },
     "nur.repos.elzorrorebelde.emi-extractor": {
@@ -902258,7 +902351,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.26.33",
+            "changelog": "https://cnb.cool/cnb/skills/cnb-skill/-/releases/tag/1.26.38",
             "description": "CNB CLI is the command line tool of CNB platform OpenAPI",
             "homepage": "https://docs.cnb.cool/zh/develops/cnb-cli.html",
             "identifiers": {
@@ -902312,7 +902405,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/cnb-cli/default.nix",
                 "line": 43
             },
-            "name": "cnb-cli-1.26.33",
+            "name": "cnb-cli-1.26.38",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -902331,14 +902424,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cnb-cli-1.26.33",
+        "name": "cnb-cli-1.26.38",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cnb-cli",
         "system": "x86_64-linux",
-        "version": "1.26.33",
+        "version": "1.26.38",
         "_attr": "cnb-cli",
         "_repo": "mzwing"
     },
@@ -903376,7 +903469,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/a26e58b376987a3305b201ec87fbc8918f620ad3",
+            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/02d2e32910641500e1192910556f316798cbc91c",
             "description": "Hiddify fork of the universal proxy platform sing-box",
             "homepage": "https://github.com/hiddify/hiddify-sing-box",
             "identifiers": {
@@ -903430,7 +903523,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/hiddify-sing-box/package.nix",
                 "line": 1494
             },
-            "name": "hiddify-sing-box-1.15.0-alpha.13-hiddify-5.9.15",
+            "name": "hiddify-sing-box-1.15.0-beta.6-hiddify-6.4.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -903449,14 +903542,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hiddify-sing-box-1.15.0-alpha.13-hiddify-5.9.15",
+        "name": "hiddify-sing-box-1.15.0-beta.6-hiddify-6.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hiddify-sing-box",
         "system": "x86_64-linux",
-        "version": "1.15.0-alpha.13-hiddify-5.9.15",
+        "version": "1.15.0-beta.6-hiddify-6.4.0",
         "_attr": "hiddify-sing-box",
         "_repo": "mzwing"
     },
@@ -903464,7 +903557,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/5a7894ca3148a27fc2eab43709dab7c6f13c63e8",
+            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/02d2e32910641500e1192910556f316798cbc91c",
             "description": "Hiddify fork of the universal proxy platform sing-box",
             "homepage": "https://github.com/hiddify/hiddify-sing-box",
             "identifiers": {
@@ -903518,7 +903611,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/hiddify-sing-box/package.nix",
                 "line": 1494
             },
-            "name": "hiddify-sing-box-alpha-1.15.0-beta.4-hiddify-6.2.1",
+            "name": "hiddify-sing-box-alpha-1.15.0-beta.6-hiddify-6.4.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -903537,14 +903630,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hiddify-sing-box-alpha-1.15.0-beta.4-hiddify-6.2.1",
+        "name": "hiddify-sing-box-alpha-1.15.0-beta.6-hiddify-6.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hiddify-sing-box-alpha",
         "system": "x86_64-linux",
-        "version": "1.15.0-beta.4-hiddify-6.2.1",
+        "version": "1.15.0-beta.6-hiddify-6.4.0",
         "_attr": "hiddify-sing-box-alpha",
         "_repo": "mzwing"
     },
@@ -903552,7 +903645,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/5a7894ca3148a27fc2eab43709dab7c6f13c63e8",
+            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/02d2e32910641500e1192910556f316798cbc91c",
             "description": "Hiddify fork of the universal proxy platform sing-box",
             "homepage": "https://github.com/hiddify/hiddify-sing-box",
             "identifiers": {
@@ -903606,7 +903699,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/hiddify-sing-box/package.nix",
                 "line": 1494
             },
-            "name": "hiddify-sing-box-alpha-musl-1.15.0-beta.4-hiddify-6.2.1",
+            "name": "hiddify-sing-box-alpha-musl-1.15.0-beta.6-hiddify-6.4.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -903624,14 +903717,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hiddify-sing-box-alpha-musl-static-x86_64-unknown-linux-musl-1.15.0-beta.4-hiddify-6.2.1",
+        "name": "hiddify-sing-box-alpha-musl-static-x86_64-unknown-linux-musl-1.15.0-beta.6-hiddify-6.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hiddify-sing-box-alpha-musl-static-x86_64-unknown-linux-musl",
         "system": "x86_64-linux",
-        "version": "1.15.0-beta.4-hiddify-6.2.1",
+        "version": "1.15.0-beta.6-hiddify-6.4.0",
         "_attr": "hiddify-sing-box-alpha-musl",
         "_repo": "mzwing"
     },
@@ -903639,7 +903732,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/5a7894ca3148a27fc2eab43709dab7c6f13c63e8",
+            "changelog": "https://github.com/hiddify/hiddify-sing-box/commits/02d2e32910641500e1192910556f316798cbc91c",
             "description": "Hiddify fork of the universal proxy platform sing-box",
             "homepage": "https://github.com/hiddify/hiddify-sing-box",
             "identifiers": {
@@ -903693,7 +903786,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/hiddify-sing-box/package.nix",
                 "line": 1494
             },
-            "name": "hiddify-sing-box-beta-1.15.0-beta.4-hiddify-6.2.1",
+            "name": "hiddify-sing-box-beta-1.15.0-beta.6-hiddify-6.4.0",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -903712,14 +903805,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "hiddify-sing-box-beta-1.15.0-beta.4-hiddify-6.2.1",
+        "name": "hiddify-sing-box-beta-1.15.0-beta.6-hiddify-6.4.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "hiddify-sing-box-beta",
         "system": "x86_64-linux",
-        "version": "1.15.0-beta.4-hiddify-6.2.1",
+        "version": "1.15.0-beta.6-hiddify-6.4.0",
         "_attr": "hiddify-sing-box-beta",
         "_repo": "mzwing"
     },
@@ -903866,7 +903959,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/instabox/default.nix",
                 "line": 71
             },
-            "name": "instabox-0.8.990",
+            "name": "instabox-0.8.995",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -903891,14 +903984,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "instabox-0.8.990",
+        "name": "instabox-0.8.995",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "instabox",
         "system": "x86_64-linux",
-        "version": "0.8.990",
+        "version": "0.8.995",
         "_attr": "instabox",
         "_repo": "mzwing"
     },
@@ -904815,7 +904908,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/tag/v0.7.0",
+            "changelog": "https://github.com/oh-my-webbridge/oh-my-webbridge/releases/tag/v0.7.1",
             "description": "Local daemon and browser extensions that let an agent or script work in Chrome or Firefox",
             "homepage": "https://oh-my-webbridge.github.io",
             "identifiers": {
@@ -904869,7 +904962,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/mzwing/pkgs/oh-my-webbridge/default.nix",
                 "line": 57
             },
-            "name": "oh-my-webbridge-0.7.0",
+            "name": "oh-my-webbridge-0.7.1",
             "nonTeamMaintainers": [
                 {
                     "name": "mzwing"
@@ -904888,14 +904981,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "oh-my-webbridge-0.7.0",
+        "name": "oh-my-webbridge-0.7.1",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "oh-my-webbridge",
         "system": "x86_64-linux",
-        "version": "0.7.0",
+        "version": "0.7.1",
         "_attr": "oh-my-webbridge",
         "_repo": "mzwing"
     },
