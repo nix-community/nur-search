@@ -91246,7 +91246,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ahmet-cetinkaya/nixos/pkgs/craft-apps/builder.nix",
                 "line": 100
             },
-            "name": "deckcraft-bin-0.20.0",
+            "name": "deckcraft-bin-0.21.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -91271,14 +91271,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "deckcraft-bin-0.20.0",
+        "name": "deckcraft-bin-0.21.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "deckcraft-bin",
         "system": "x86_64-linux",
-        "version": "0.20.0",
+        "version": "0.21.0",
         "_attr": "deckcraft-bin",
         "_repo": "ahmet-cetinkaya"
     },
@@ -91443,7 +91443,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ahmet-cetinkaya/nixos/pkgs/dikte-bin/default.nix",
                 "line": 98
             },
-            "name": "dikte-2.5.0",
+            "name": "dikte-2.6.0",
             "nonTeamMaintainers": [
                 {
                     "email": "contact@ahmetcetinkaya.me",
@@ -91469,14 +91469,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "dikte-2.5.0",
+        "name": "dikte-2.6.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "dikte",
         "system": "x86_64-linux",
-        "version": "2.5.0",
+        "version": "2.6.0",
         "_attr": "dikte-bin",
         "_repo": "ahmet-cetinkaya"
     },
@@ -92865,7 +92865,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/ahmet-cetinkaya/nixos/pkgs/craft-apps/builder.nix",
                 "line": 100
             },
-            "name": "photocraft-bin-0.24.6",
+            "name": "photocraft-bin-0.25.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -92890,14 +92890,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "photocraft-bin-0.24.6",
+        "name": "photocraft-bin-0.25.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "photocraft-bin",
         "system": "x86_64-linux",
-        "version": "0.24.6",
+        "version": "0.25.0",
         "_attr": "photocraft-bin",
         "_repo": "ahmet-cetinkaya"
     },
@@ -290308,6 +290308,99 @@
         "system": "x86_64-linux",
         "version": "2022-11-28",
         "_attr": "bof4-text-extractor",
+        "_repo": "elzorrorebelde"
+    },
+    "nur.repos.elzorrorebelde.daslang": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "changelog": "https://github.com/GaijinEntertainment/daScript/releases/tag/v0.6.6-RC1",
+            "description": "daslang programming language SDK with LSP, DAP and MCP tooling",
+            "homepage": "https://github.com/GaijinEntertainment/daScript",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "daslang",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "daslang",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "BSD 3-clause \"New\" or \"Revised\" License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "bsd3",
+                "spdxId": "BSD-3-Clause",
+                "url": "https://spdx.org/licenses/BSD-3-Clause.html"
+            },
+            "mainProgram": "daslang",
+            "maintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/elzorrorebelde/packages/daslang/default.nix",
+                "line": 159
+            },
+            "name": "daslang-0.6.6-RC1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "jorge@esavara.cr",
+                    "github": "elzorrorebelde",
+                    "githubId": 1055216,
+                    "name": "Jorge Javier Araya Navarro"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/elzorrorebelde/packages/daslang/default.nix#L155",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "daslang-0.6.6-RC1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "daslang",
+        "system": "x86_64-linux",
+        "version": "0.6.6-RC1",
+        "_attr": "daslang",
         "_repo": "elzorrorebelde"
     },
     "nur.repos.elzorrorebelde.emi-extractor": {
@@ -826376,7 +826469,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://raw.githubusercontent.com/gtk-gnutella/gtk-gnutella/v1.2.3/ChangeLog",
+            "changelog": "https://raw.githubusercontent.com/gtk-gnutella/gtk-gnutella/v1.3.2/ChangeLog",
             "description": "GTK Gnutella client, optimized for speed and scalability",
             "homepage": "https://gtk-gnutella.sourceforge.net/",
             "identifiers": {
@@ -826430,10 +826523,10 @@
             ],
             "maintainersPosition": {
                 "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/milahu/pkgs/tools/networking/p2p/gtk-gnutella/default.nix",
-                "line": 69
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/milahu/pkgs/by-name/gt/gtk-gnutella/package.nix",
+                "line": 74
             },
-            "name": "gtk-gnutella-1.2.3",
+            "name": "gtk-gnutella-1.3.2",
             "nonTeamMaintainers": [
                 {
                     "email": "me@doronbehar.com",
@@ -826492,19 +826585,19 @@
                 "x86_64-openbsd",
                 "x86_64-redox"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/pkgs/tools/networking/p2p/gtk-gnutella/default.nix#L65",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/milahu/pkgs/by-name/gt/gtk-gnutella/package.nix#L70",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "gtk-gnutella-1.2.3",
+        "name": "gtk-gnutella-1.3.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "gtk-gnutella",
         "system": "x86_64-linux",
-        "version": "1.2.3",
+        "version": "1.3.2",
         "_attr": "gtk-gnutella",
         "_repo": "milahu"
     },
@@ -884059,7 +884152,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/an/antigravity-cli/package.nix",
                 "line": 35
             },
-            "name": "antigravity-cli-1.6.7",
+            "name": "antigravity-cli-1.6.8",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -884094,14 +884187,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "antigravity-cli-1.6.7",
+        "name": "antigravity-cli-1.6.8",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "antigravity-cli",
         "system": "x86_64-linux",
-        "version": "1.6.7",
+        "version": "1.6.8",
         "_attr": "antigravity-cli",
         "_repo": "moraxyc"
     },
@@ -885116,7 +885209,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.43",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.2.0",
             "description": "Proxy that provides OpenAI/Gemini/Claude/Codex/Grok compatible API interfaces",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -885193,7 +885286,7 @@
                 "file": "/nix/store/y1i1qswbwckjpm8a9arigaj83w1d8v10-source/pkgs/by-name/cl/cliproxyapi/package.nix",
                 "line": 55
             },
-            "name": "cliproxyapi-8.1.43",
+            "name": "cliproxyapi-8.2.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@anish.land",
@@ -885262,14 +885355,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.43",
+        "name": "cliproxyapi-8.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.43",
+        "version": "8.2.0",
         "_attr": "cliproxyapi",
         "_repo": "moraxyc"
     },
@@ -885465,7 +885558,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/cp/cpa-usage-keeper/package.nix",
                 "line": 57
             },
-            "name": "cpa-usage-keeper-2.3.1-unstable-2026-12-30",
+            "name": "cpa-usage-keeper-2.3.1-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -885520,14 +885613,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cpa-usage-keeper-2.3.1-unstable-2026-12-30",
+        "name": "cpa-usage-keeper-2.3.1-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cpa-usage-keeper",
         "system": "x86_64-linux",
-        "version": "2.3.1-unstable-2026-12-30",
+        "version": "2.3.1-unstable-2027-01-01",
         "_attr": "cpa-usage-keeper",
         "_repo": "moraxyc"
     },
@@ -888328,7 +888421,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ma/magic-context/package.nix",
                 "line": 70
             },
-            "name": "magic-context-0.49.184",
+            "name": "magic-context-0.49.185",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -888374,14 +888467,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magic-context-0.49.184",
+        "name": "magic-context-0.49.185",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.184",
+        "version": "0.49.185",
         "_attr": "magic-context",
         "_repo": "moraxyc"
     },
@@ -888743,7 +888836,7 @@
                 "shortName": "unfree"
             },
             "maintainers": [],
-            "name": "maxmind-geolite2-2026.12.31",
+            "name": "maxmind-geolite2-2027.01.01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -888758,14 +888851,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "maxmind-geolite2-2026.12.31",
+        "name": "maxmind-geolite2-2027.01.01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "maxmind-geolite2",
         "system": "x86_64-linux",
-        "version": "2026.12.31",
+        "version": "2027.01.01",
         "_attr": "maxmind-geolite2",
         "_repo": "moraxyc"
     },
@@ -888965,7 +889058,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2026-12-31",
+            "name": "meta-rules-dat-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -888988,7 +889081,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2026-12-31",
+        "name": "meta-rules-dat-2027-01-01",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -889000,7 +889093,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-31",
+        "version": "2027-01-01",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -892178,7 +892271,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/pi/pi-magic-context/package.nix",
                 "line": 160
             },
-            "name": "pi-magic-context-0.49.184",
+            "name": "pi-magic-context-0.49.185",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -892224,14 +892317,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-magic-context-0.49.184",
+        "name": "pi-magic-context-0.49.185",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-magic-context",
         "system": "x86_64-linux",
-        "version": "0.49.184",
+        "version": "0.49.185",
         "_attr": "pi-magic-context",
         "_repo": "moraxyc"
     },
@@ -895304,7 +895397,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "sing-rules-geo-2026-12-30",
+            "name": "sing-rules-geo-2026-12-31",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -895319,7 +895412,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "sing-rules-geo-2026-12-30",
+        "name": "sing-rules-geo-2026-12-31",
         "outputName": "out",
         "outputs": {
             "db": null,
@@ -895329,7 +895422,7 @@
         },
         "pname": "sing-rules-geo",
         "system": "x86_64-linux",
-        "version": "2026-12-30",
+        "version": "2026-12-31",
         "_attr": "sing-rules-geo",
         "_repo": "moraxyc"
     },
@@ -895664,7 +895757,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-client/package.nix",
                 "line": 77
             },
-            "name": "sunrise-client-0-unstable-2026-12-30",
+            "name": "sunrise-client-0-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -895692,14 +895785,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-client-0-unstable-2026-12-30",
+        "name": "sunrise-client-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-client",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-30",
+        "version": "0-unstable-2027-01-01",
         "_attr": "sunrise-client",
         "_repo": "moraxyc"
     },
@@ -895777,7 +895870,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-prepare/package.nix",
                 "line": 62
             },
-            "name": "sunrise-prepare-0-unstable-2026-12-30",
+            "name": "sunrise-prepare-0-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -895805,14 +895898,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-prepare-0-unstable-2026-12-30",
+        "name": "sunrise-prepare-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-prepare",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-30",
+        "version": "0-unstable-2027-01-01",
         "_attr": "sunrise-prepare",
         "_repo": "moraxyc"
     },
@@ -895820,7 +895913,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.10.5",
+            "changelog": "https://github.com/TokenFlux/TokenRouter/releases/tag/v0.11.0",
             "description": "Open source unified LLM gateway",
             "homepage": "https://github.com/TokenFlux/TokenRouter",
             "identifiers": {
@@ -895883,7 +895976,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/to/tokenrouter/package.nix",
                 "line": 66
             },
-            "name": "tokenrouter-0.10.5",
+            "name": "tokenrouter-0.11.0",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -895938,14 +896031,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "tokenrouter-0.10.5",
+        "name": "tokenrouter-0.11.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "tokenrouter",
         "system": "x86_64-linux",
-        "version": "0.10.5",
+        "version": "0.11.0",
         "_attr": "tokenrouter",
         "_repo": "moraxyc"
     },
@@ -896096,7 +896189,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "v2ray-rules-dat-2026-12-30",
+            "name": "v2ray-rules-dat-2026-12-31",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -896111,7 +896204,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "v2ray-rules-dat-2026-12-30",
+        "name": "v2ray-rules-dat-2026-12-31",
         "outputName": "out",
         "outputs": {
             "lists": null,
@@ -896119,7 +896212,7 @@
         },
         "pname": "v2ray-rules-dat",
         "system": "x86_64-linux",
-        "version": "2026-12-30",
+        "version": "2026-12-31",
         "_attr": "v2ray-rules-dat",
         "_repo": "moraxyc"
     },
@@ -1319121,6 +1319214,138 @@
         "system": "x86_64-linux",
         "version": "2025-10-05",
         "_attr": "maptourist",
+        "_repo": "sikmir"
+    },
+    "nur.repos.sikmir.maputnik": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "An open source visual editor for the 'MapLibre Style Specification'",
+            "homepage": "https://github.com/maplibre/maputnik",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "maputnik",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "maputnik",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "maputnik",
+            "maintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/sikmir/pkgs/by-name/ma/maputnik/package.nix",
+                "line": 69
+            },
+            "name": "maputnik-3.1.0-unstable-2026-12-31",
+            "nonTeamMaintainers": [
+                {
+                    "email": "sikmir@disroot.org",
+                    "github": "sikmir",
+                    "githubId": 688044,
+                    "keys": [
+                        {
+                            "fingerprint": "ADF4 C13D 0E36 1240 BD01  9B51 D1DE 6D7F 6936 63A5"
+                        }
+                    ],
+                    "matrix": "@sikmir:matrix.org",
+                    "name": "Nikolay Korotkiy"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "x86_64-linux",
+                "aarch64-linux",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "m68k-linux",
+                "sh4-linux",
+                "microblaze-linux",
+                "microblazeel-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390-linux",
+                "s390x-linux",
+                "wasm64-wasip1",
+                "wasm32-wasip1",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/sikmir/pkgs/by-name/ma/maputnik/package.nix#L66",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "maputnik-3.1.0-unstable-2026-12-31",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "maputnik",
+        "system": "x86_64-linux",
+        "version": "3.1.0-unstable-2026-12-31",
+        "_attr": "maputnik",
         "_repo": "sikmir"
     },
     "nur.repos.sikmir.maradns": {
