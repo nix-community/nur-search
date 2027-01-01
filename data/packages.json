@@ -29422,7 +29422,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/GriefNorth/pkgs/ps5upload/default.nix",
                 "line": 97
             },
-            "name": "ps5upload-14.0.21",
+            "name": "ps5upload-14.0.23",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -29447,14 +29447,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "ps5upload-14.0.21",
+        "name": "ps5upload-14.0.23",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ps5upload",
         "system": "x86_64-linux",
-        "version": "14.0.21",
+        "version": "14.0.23",
         "_attr": "ps5upload",
         "_repo": "GriefNorth"
     },
@@ -886891,6 +886891,127 @@
         "system": "x86_64-linux",
         "version": "0.7.1",
         "_attr": "git-cow",
+        "_repo": "moraxyc"
+    },
+    "nur.repos.moraxyc.github-issue-sync-bot": {
+        "meta": {
+            "available": false,
+            "broken": false,
+            "description": "Matrix bot that syncs chat discussions with GitHub issues",
+            "homepage": "https://github.com/Lhcfl/github-issue-sync-bot",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "github-issue-sync-bot",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "github-issue-sync-bot",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": false,
+                "fullName": "Unfree",
+                "licenseType": "simple",
+                "redistributable": false,
+                "shortName": "unfree"
+            },
+            "mainProgram": "github-issue-sync-bot",
+            "maintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/gi/github-issue-sync-bot/package.nix",
+                "line": 86
+            },
+            "name": "github-issue-sync-bot-0-unstable-2027-01-01",
+            "nonTeamMaintainers": [
+                {
+                    "email": "i@qaq.li",
+                    "github": "Moraxyc",
+                    "githubId": 69713071,
+                    "keys": [
+                        {
+                            "fingerprint": "7DD1 A4DF 7DD6 AEEB F07B  1108 8296 4F3A B1D9 DE79"
+                        }
+                    ],
+                    "matrix": "@moraxyc:qaq.li",
+                    "name": "Moraxyc Xu"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "x86_64-linux",
+                "aarch64-darwin",
+                "aarch64-linux",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "aarch64-freebsd",
+                "arc-linux",
+                "armv5tel-linux",
+                "armv6l-linux",
+                "armv7a-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "sh4-linux",
+                "microblazeel-linux",
+                "mips64el-linux",
+                "mipsel-linux",
+                "powerpc64le-linux",
+                "riscv32-linux",
+                "riscv64-linux",
+                "s390x-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/moraxyc/pkgs/by-name/gi/github-issue-sync-bot/package.nix#L82",
+            "problems": {},
+            "unfree": true,
+            "unsupported": false
+        },
+        "name": "github-issue-sync-bot-0-unstable-2027-01-01",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "github-issue-sync-bot",
+        "system": "x86_64-linux",
+        "version": "0-unstable-2027-01-01",
+        "_attr": "github-issue-sync-bot",
         "_repo": "moraxyc"
     },
     "nur.repos.moraxyc.happydeliver": {
