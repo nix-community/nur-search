@@ -70943,7 +70943,7 @@
                 "url": "https://spdx.org/licenses/MIT.html"
             },
             "maintainers": [],
-            "name": "teldrive-2.0.21",
+            "name": "teldrive-2.0.22",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -70961,14 +70961,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "teldrive-2.0.21",
+        "name": "teldrive-2.0.22",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "teldrive",
         "system": "x86_64-linux",
-        "version": "2.0.21",
+        "version": "2.0.22",
         "_attr": "teldrive",
         "_repo": "XiaoXioe"
     },
@@ -218455,19 +218455,17 @@
         "_attr": "cassini",
         "_repo": "colinsane"
     },
-    "nur.repos.colinsane.catgirl-downloader": {
+    "nur.repos.colinsane.cat": {
         "meta": {
             "available": true,
             "broken": false,
-            "description": "GTK4 application that downloads images of catgirl based on https://nekos.moe",
-            "homepage": "https://github.com/NyarchLinux/CatgirlDownloader",
             "identifiers": {
                 "cpeParts": {
                     "edition": "*",
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "catgirl-downloader",
+                    "product": "coreutils-full",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -218481,7 +218479,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "catgirl-downloader",
+                        "product": "coreutils-full",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -218491,74 +218489,30 @@
                 }
             },
             "insecure": false,
-            "mainProgram": "catgirldownloader",
-            "maintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
-            "maintainersPosition": {
-                "column": 5,
-                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/catgirl-downloader/package.nix",
-                "line": 75
-            },
-            "name": "catgirl-downloader-0.6.1",
-            "nonTeamMaintainers": [
-                {
-                    "email": "colin@uninsane.org",
-                    "github": "uninsane",
-                    "githubId": 106709944,
-                    "matrix": "@colin:uninsane.org",
-                    "name": "Colin Sane"
-                }
-            ],
+            "mainProgram": "cat",
+            "maintainers": [],
+            "name": "coreutils-full-bin-cat-9.12",
+            "nonTeamMaintainers": [],
             "outputsToInstall": [
-                "out"
+                "out",
+                "man"
             ],
-            "platforms": [
-                "x86_64-linux",
-                "aarch64-linux",
-                "arc-linux",
-                "armv5tel-linux",
-                "armv6l-linux",
-                "armv7a-linux",
-                "armv7l-linux",
-                "i686-linux",
-                "loongarch64-linux",
-                "m68k-linux",
-                "sh4-linux",
-                "microblaze-linux",
-                "microblazeel-linux",
-                "mips-linux",
-                "mips64-linux",
-                "mips64el-linux",
-                "mipsel-linux",
-                "powerpc-linux",
-                "powerpc64-linux",
-                "powerpc64le-linux",
-                "riscv32-linux",
-                "riscv64-linux",
-                "s390-linux",
-                "s390x-linux"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/catgirl-downloader/package.nix#L74",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
             "problems": {},
             "unfree": false,
             "unsupported": false
         },
-        "name": "catgirl-downloader-0.6.1",
+        "name": "coreutils-full-bin-cat-9.12",
         "outputName": "out",
         "outputs": {
+            "doc": null,
+            "man": null,
             "out": null
         },
-        "pname": "catgirl-downloader",
+        "pname": "coreutils-full-bin-cat",
         "system": "x86_64-linux",
-        "version": "0.6.1",
-        "_attr": "catgirl-downloader",
+        "version": "9.12",
+        "_attr": "cat",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.ck": {
@@ -219396,7 +219350,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/crowdgpt/package.nix",
                 "line": 153
             },
-            "name": "crowdgpt-4.68",
+            "name": "crowdgpt-4.70",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -219440,14 +219394,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "crowdgpt-4.68",
+        "name": "crowdgpt-4.70",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "crowdgpt",
         "system": "x86_64-linux",
-        "version": "4.68",
+        "version": "4.70",
         "_attr": "crowdgpt",
         "_repo": "colinsane"
     },
@@ -219755,6 +219709,126 @@
         "system": "x86_64-linux",
         "version": "",
         "_attr": "curlftprs",
+        "_repo": "colinsane"
+    },
+    "nur.repos.colinsane.cut": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "cut",
+            "maintainers": [],
+            "name": "coreutils-full-bin-cut-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-cut-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-cut",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "cut",
+        "_repo": "colinsane"
+    },
+    "nur.repos.colinsane.date": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "date",
+            "maintainers": [],
+            "name": "coreutils-full-bin-date-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-date-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-date",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "date",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.diff": {
@@ -222429,7 +222503,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "ublacklist-10.1.3",
+            "name": "ublacklist-10.1.4",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -222439,14 +222513,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "ublacklist-10.1.3",
+        "name": "ublacklist-10.1.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "ublacklist",
         "system": "x86_64-linux",
-        "version": "10.1.3",
+        "version": "10.1.4",
         "_attr": "firefox-extensions.ublacklist",
         "_repo": "colinsane"
     },
@@ -223296,7 +223370,7 @@
             "outputsToInstall": [
                 "out"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/git-sane/package.nix#L43",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/git-sane/package.nix#L47",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -227020,7 +227094,7 @@
                 "file": "/nix/store/z0mk6sigm5fldx7c1ssgvsndnpdnv1r2-source/pkgs/by-name/ll/llama-cpp/package.nix",
                 "line": 310
             },
-            "name": "llama-cpp-13810",
+            "name": "llama-cpp-13894",
             "nonTeamMaintainers": [
                 {
                     "email": "ihar.hrachyshka@gmail.com",
@@ -227220,7 +227294,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "llama-cpp-13810",
+        "name": "llama-cpp-13894",
         "outputName": "out",
         "outputs": {
             "dev": null,
@@ -227228,7 +227302,7 @@
         },
         "pname": "llama-cpp",
         "system": "x86_64-linux",
-        "version": "13810",
+        "version": "13894",
         "_attr": "llama-cpp-latest",
         "_repo": "colinsane"
     },
@@ -227778,13 +227852,13 @@
                     "target_sw": "*"
                 },
                 "possibleCPEs": [],
-                "purl": "pkg:github/natsukium/mcp-servers-nix@7eb84037328dd74f3ba0f90722c655deaacf6708",
+                "purl": "pkg:github/natsukium/mcp-servers-nix@a16c7157881f4317fb0830d02a0dc2b82db021de",
                 "purlParts": {
-                    "spec": "natsukium/mcp-servers-nix@7eb84037328dd74f3ba0f90722c655deaacf6708",
+                    "spec": "natsukium/mcp-servers-nix@a16c7157881f4317fb0830d02a0dc2b82db021de",
                     "type": "github"
                 },
                 "purls": [
-                    "pkg:github/natsukium/mcp-servers-nix@7eb84037328dd74f3ba0f90722c655deaacf6708"
+                    "pkg:github/natsukium/mcp-servers-nix@a16c7157881f4317fb0830d02a0dc2b82db021de"
                 ],
                 "v1": {
                     "cpeParts": {
@@ -227798,15 +227872,15 @@
                         "target_sw": "*"
                     },
                     "possibleCPEs": [],
-                    "purl": "pkg:github/natsukium/mcp-servers-nix@7eb84037328dd74f3ba0f90722c655deaacf6708",
+                    "purl": "pkg:github/natsukium/mcp-servers-nix@a16c7157881f4317fb0830d02a0dc2b82db021de",
                     "purls": [
-                        "pkg:github/natsukium/mcp-servers-nix@7eb84037328dd74f3ba0f90722c655deaacf6708"
+                        "pkg:github/natsukium/mcp-servers-nix@a16c7157881f4317fb0830d02a0dc2b82db021de"
                     ]
                 }
             },
             "insecure": false,
             "maintainers": [],
-            "name": "mcp-servers-nix-0-unstable-2026-12-29",
+            "name": "mcp-servers-nix-0-unstable-2027-01-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -227816,14 +227890,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "mcp-servers-nix-0-unstable-2026-12-29",
+        "name": "mcp-servers-nix-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "mcp-servers-nix",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-29",
+        "version": "0-unstable-2027-01-01",
         "_attr": "mcp-servers-nix",
         "_repo": "colinsane"
     },
@@ -234000,7 +234074,7 @@
             },
             "insecure": false,
             "maintainers": [],
-            "name": "nanogpt-data-0-unstable-2026-12-27",
+            "name": "nanogpt-data-0-unstable-2027-01-01",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -234041,14 +234115,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "nanogpt-data-0-unstable-2026-12-27",
+        "name": "nanogpt-data-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "nanogpt-data",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-27",
+        "version": "0-unstable-2027-01-01",
         "_attr": "nanogpt-data",
         "_repo": "colinsane"
     },
@@ -234860,7 +234934,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/opencellid/package.nix",
                 "line": 78
             },
-            "name": "opencellid-0-unstable-2026-12-25",
+            "name": "opencellid-0-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -234878,14 +234952,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opencellid-0-unstable-2026-12-25",
+        "name": "opencellid-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opencellid",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-25",
+        "version": "0-unstable-2027-01-01",
         "_attr": "opencellid",
         "_repo": "colinsane"
     },
@@ -235297,7 +235371,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-btw/package.nix",
                 "line": 29
             },
-            "name": "pi-btw-0.11.1",
+            "name": "pi-btw-0.12.0",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -235341,14 +235415,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-btw-0.11.1",
+        "name": "pi-btw-0.12.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-btw",
         "system": "x86_64-linux",
-        "version": "0.11.1",
+        "version": "0.12.0",
         "_attr": "pi-btw",
         "_repo": "colinsane"
     },
@@ -235717,7 +235791,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-codex-goal/package.nix",
                 "line": 43
             },
-            "name": "pi-codex-goal-0.7.29",
+            "name": "pi-codex-goal-0.7.30",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -235761,14 +235835,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pi-codex-goal-0.7.29",
+        "name": "pi-codex-goal-0.7.30",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pi-codex-goal",
         "system": "x86_64-linux",
-        "version": "0.7.29",
+        "version": "0.7.30",
         "_attr": "pi-codex-goal",
         "_repo": "colinsane"
     },
@@ -236692,7 +236766,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix",
-                "line": 32
+                "line": 30
             },
             "name": "pi-offline-provider-0.1.0",
             "nonTeamMaintainers": [
@@ -236730,7 +236804,7 @@
                 "riscv64-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix#L31",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-offline-provider/package.nix#L29",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -236793,7 +236867,7 @@
             "maintainersPosition": {
                 "column": 5,
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pi-sane/package.nix",
-                "line": 19
+                "line": 42
             },
             "name": "pi-sane-0.1.0",
             "nonTeamMaintainers": [
@@ -236831,7 +236905,7 @@
                 "riscv64-linux",
                 "s390x-linux"
             ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-sane/package.nix#L18",
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/pi-sane/package.nix#L41",
             "problems": {},
             "unfree": false,
             "unsupported": false
@@ -237765,7 +237839,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/pikeru/package.nix",
                 "line": 153
             },
-            "name": "pikeru-1.18",
+            "name": "pikeru-1.19",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -237804,14 +237878,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "pikeru-1.18",
+        "name": "pikeru-1.19",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "pikeru",
         "system": "x86_64-linux",
-        "version": "1.18",
+        "version": "1.19",
         "_attr": "pikeru",
         "_repo": "colinsane"
     },
@@ -238075,7 +238149,7 @@
                     "language": "*",
                     "other": "*",
                     "part": "a",
-                    "product": "coreutils",
+                    "product": "coreutils-full",
                     "sw_edition": "*",
                     "target_hw": "*",
                     "target_sw": "*"
@@ -238089,7 +238163,7 @@
                         "language": "*",
                         "other": "*",
                         "part": "a",
-                        "product": "coreutils",
+                        "product": "coreutils-full",
                         "sw_edition": "*",
                         "target_hw": "*",
                         "target_sw": "*"
@@ -238101,7 +238175,7 @@
             "insecure": false,
             "mainProgram": "printf",
             "maintainers": [],
-            "name": "coreutils-bin-printf-9.12",
+            "name": "coreutils-full-bin-printf-9.12",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out",
@@ -238112,14 +238186,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "coreutils-bin-printf-9.12",
+        "name": "coreutils-full-bin-printf-9.12",
         "outputName": "out",
         "outputs": {
             "doc": null,
             "man": null,
             "out": null
         },
-        "pname": "coreutils-bin-printf",
+        "pname": "coreutils-full-bin-printf",
         "system": "x86_64-linux",
         "version": "9.12",
         "_attr": "printf",
@@ -238197,7 +238271,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/probe/package.nix",
                 "line": 69
             },
-            "name": "probe-0.6.0-rc356",
+            "name": "probe-0.6.0-rc359",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -238236,14 +238310,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "probe-0.6.0-rc356",
+        "name": "probe-0.6.0-rc359",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "probe",
         "system": "x86_64-linux",
-        "version": "0.6.0-rc356",
+        "version": "0.6.0-rc359",
         "_attr": "probe",
         "_repo": "colinsane"
     },
@@ -238954,6 +239028,66 @@
         "_attr": "qmkPackages.ploopyco-pavonis",
         "_repo": "colinsane"
     },
+    "nur.repos.colinsane.readlink": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "readlink",
+            "maintainers": [],
+            "name": "coreutils-full-bin-readlink-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-readlink-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-readlink",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "readlink",
+        "_repo": "colinsane"
+    },
     "nur.repos.colinsane.reminders": {
         "meta": {
             "available": true,
@@ -239143,6 +239277,66 @@
         "system": "x86_64-linux",
         "version": "",
         "_attr": "rk2aw",
+        "_repo": "colinsane"
+    },
+    "nur.repos.colinsane.rm": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "rm",
+            "maintainers": [],
+            "name": "coreutils-full-bin-rm-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-rm-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-rm",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "rm",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.rofi-kagi": {
@@ -240796,63 +240990,6 @@
         "system": "x86_64-linux",
         "version": "0.1.0",
         "_attr": "sane-profile",
-        "_repo": "colinsane"
-    },
-    "nur.repos.colinsane.sane-rcp": {
-        "meta": {
-            "available": true,
-            "broken": false,
-            "identifiers": {
-                "cpeParts": {
-                    "edition": "*",
-                    "language": "*",
-                    "other": "*",
-                    "part": "a",
-                    "product": "sane-rcp",
-                    "sw_edition": "*",
-                    "target_hw": "*",
-                    "target_sw": "*"
-                },
-                "possibleCPEs": [],
-                "purlParts": {},
-                "purls": [],
-                "v1": {
-                    "cpeParts": {
-                        "edition": "*",
-                        "language": "*",
-                        "other": "*",
-                        "part": "a",
-                        "product": "sane-rcp",
-                        "sw_edition": "*",
-                        "target_hw": "*",
-                        "target_sw": "*"
-                    },
-                    "possibleCPEs": [],
-                    "purls": []
-                }
-            },
-            "insecure": false,
-            "mainProgram": "sane-rcp",
-            "maintainers": [],
-            "name": "sane-rcp-0.1.0",
-            "nonTeamMaintainers": [],
-            "outputsToInstall": [
-                "out"
-            ],
-            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/static-nix-shell/package.nix#L197",
-            "problems": {},
-            "unfree": false,
-            "unsupported": false
-        },
-        "name": "sane-rcp-0.1.0",
-        "outputName": "out",
-        "outputs": {
-            "out": null
-        },
-        "pname": "sane-rcp",
-        "system": "x86_64-linux",
-        "version": "0.1.0",
-        "_attr": "sane-rcp",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.sane-reboot": {
@@ -242789,6 +242926,66 @@
         "system": "x86_64-linux",
         "version": "0.6.1",
         "_attr": "skeletoken",
+        "_repo": "colinsane"
+    },
+    "nur.repos.colinsane.sleep": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "sleep",
+            "maintainers": [],
+            "name": "coreutils-full-bin-sleep-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-sleep-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-sleep",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "sleep",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.sofacoustics.ari-all": {
@@ -260327,7 +260524,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/colinsane/pkgs/by-name/uassets/package.nix",
                 "line": 45
             },
-            "name": "uassets-0-unstable-2026-12-25",
+            "name": "uassets-0-unstable-2027-01-01",
             "nonTeamMaintainers": [
                 {
                     "email": "colin@uninsane.org",
@@ -260371,14 +260568,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "uassets-0-unstable-2026-12-25",
+        "name": "uassets-0-unstable-2027-01-01",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "uassets",
         "system": "x86_64-linux",
-        "version": "0-unstable-2026-12-25",
+        "version": "0-unstable-2027-01-01",
         "_attr": "uassets",
         "_repo": "colinsane"
     },
@@ -261022,6 +261219,66 @@
         "_attr": "udevadm",
         "_repo": "colinsane"
     },
+    "nur.repos.colinsane.unlink": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "unlink",
+            "maintainers": [],
+            "name": "coreutils-full-bin-unlink-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-unlink-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-unlink",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "unlink",
+        "_repo": "colinsane"
+    },
     "nur.repos.colinsane.unshare": {
         "meta": {
             "available": true,
@@ -261251,6 +261508,66 @@
         "system": "x86_64-linux",
         "version": "4.0.7",
         "_attr": "uptime",
+        "_repo": "colinsane"
+    },
+    "nur.repos.colinsane.uuidgen": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "util-linux",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "util-linux",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "uuidgen",
+            "maintainers": [],
+            "name": "util-linux-bin-uuidgen-2.42.4",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "util-linux-bin-uuidgen-2.42.4",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "util-linux-bin-uuidgen",
+        "system": "x86_64-linux",
+        "version": "2.42.4",
+        "_attr": "uuidgen",
         "_repo": "colinsane"
     },
     "nur.repos.colinsane.vanilla-mobile-nixos": {
@@ -261998,6 +262315,66 @@
         "_attr": "xdg-settings",
         "_repo": "colinsane"
     },
+    "nur.repos.colinsane.yes": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "coreutils-full",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "coreutils-full",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "mainProgram": "yes",
+            "maintainers": [],
+            "name": "coreutils-full-bin-yes-9.12",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out",
+                "man"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/trivial-builders/package.nix#L148",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "coreutils-full-bin-yes-9.12",
+        "outputName": "out",
+        "outputs": {
+            "doc": null,
+            "man": null,
+            "out": null
+        },
+        "pname": "coreutils-full-bin-yes",
+        "system": "x86_64-linux",
+        "version": "9.12",
+        "_attr": "yes",
+        "_repo": "colinsane"
+    },
     "nur.repos.colinsane.zeal-lynx-cli": {
         "meta": {
             "available": true,
@@ -262267,14 +262644,14 @@
         "meta": {
             "position": "https://github.com/nix-community/nur-combined/tree/main/repos/colinsane/pkgs/by-name/zimPackages/devdocs_en_nix/package.nix#L5"
         },
-        "name": "devdocs_en_nix-2026-10",
+        "name": "devdocs_en_nix-2026-12",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "devdocs_en_nix",
         "system": "x86_64-linux",
-        "version": "2026-10",
+        "version": "2026-12",
         "_attr": "zimPackages.devdocs_en_nix",
         "_repo": "colinsane"
     },
