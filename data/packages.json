@@ -51994,6 +51994,281 @@
         "_attr": "attachment-converter",
         "_repo": "Skyb0rg007"
     },
+    "nur.repos.Skyb0rg007.bald": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Fast linker for ELF, Mach-O, PE/COFF, and WebAssembly (wrapper script)",
+            "homepage": "https://github.com/kevinheavey/bald",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "bald-unwrapped",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "bald-unwrapped",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "bald",
+            "maintainers": [
+                {
+                    "email": "skye@soss.website",
+                    "github": "Skyb0rg007",
+                    "githubId": 30806179,
+                    "matrix": "@skyesoss:matrix.org",
+                    "name": "Skye Soss"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/bald-unwrapped/package.nix",
+                "line": 114
+            },
+            "name": "bald-unwrapped-1.1.0-unstable-2026-12-30",
+            "nonTeamMaintainers": [
+                {
+                    "email": "skye@soss.website",
+                    "github": "Skyb0rg007",
+                    "githubId": 30806179,
+                    "matrix": "@skyesoss:matrix.org",
+                    "name": "Skye Soss"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/Skyb0rg007/packages/blob/HEAD/pkgs/build-support/bintools-wrapper/default.nix#L488",
+            "priority": 10,
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bald-unwrapped-wrapper-1.1.0-unstable-2026-12-30",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bald-unwrapped-wrapper",
+        "system": "x86_64-linux",
+        "version": "1.1.0-unstable-2026-12-30",
+        "_attr": "bald",
+        "_repo": "Skyb0rg007"
+    },
+    "nur.repos.Skyb0rg007.bald-unwrapped": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "Fast linker for ELF, Mach-O, PE/COFF, and WebAssembly",
+            "homepage": "https://github.com/kevinheavey/bald",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "bald-unwrapped",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "bald-unwrapped",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "bald",
+            "maintainers": [
+                {
+                    "email": "skye@soss.website",
+                    "github": "Skyb0rg007",
+                    "githubId": 30806179,
+                    "matrix": "@skyesoss:matrix.org",
+                    "name": "Skye Soss"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/Skyb0rg007/NixOS/pkgs/by-name/bald-unwrapped/package.nix",
+                "line": 114
+            },
+            "name": "bald-unwrapped-1.1.0-unstable-2026-12-30",
+            "nonTeamMaintainers": [
+                {
+                    "email": "skye@soss.website",
+                    "github": "Skyb0rg007",
+                    "githubId": 30806179,
+                    "matrix": "@skyesoss:matrix.org",
+                    "name": "Skye Soss"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "x86_64-redox"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/Skyb0rg007/NixOS/pkgs/by-name/bald-unwrapped/package.nix#L109",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "bald-unwrapped-1.1.0-unstable-2026-12-30",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "bald-unwrapped",
+        "system": "x86_64-linux",
+        "version": "1.1.0-unstable-2026-12-30",
+        "_attr": "bald-unwrapped",
+        "_repo": "Skyb0rg007"
+    },
     "nur.repos.Skyb0rg007.bgd-browser": {
         "meta": {
             "available": true,
@@ -270625,7 +270900,7 @@
             },
             "mainProgram": "magpie",
             "maintainers": [],
-            "name": "magpie-0.1.8266",
+            "name": "magpie-0.1.8283",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -270651,14 +270926,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8266",
+        "name": "magpie-0.1.8283",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8266",
+        "version": "0.1.8283",
         "_attr": "magpie",
         "_repo": "davinci42"
     },
@@ -762949,7 +763224,7 @@
                 }
             ],
             "broken": false,
-            "changelog": "https://github.com/Silicon-AI-Garden-Ecosystem/comfyui-workflow-mcp/releases/tag/v0.5.1",
+            "changelog": "https://github.com/Silicon-AI-Garden-Ecosystem/comfyui-workflow-mcp/releases/tag/v0.5.2",
             "description": "A ComfyUI workflow MCP friendly to both humans and agents",
             "homepage": "https://github.com/Silicon-AI-Garden-Ecosystem/comfyui-workflow-mcp",
             "identifiers": {
@@ -763006,7 +763281,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/knightfemale/outputs/_packages/comfyui-workflow-mcp/default.nix",
                 "line": 37
             },
-            "name": "comfyui-workflow-mcp-0.5.1",
+            "name": "comfyui-workflow-mcp-0.5.2",
             "nonTeamMaintainers": [
                 {
                     "email": "2067834160@qq.com",
@@ -763028,14 +763303,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "comfyui-workflow-mcp-0.5.1",
+        "name": "comfyui-workflow-mcp-0.5.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "comfyui-workflow-mcp",
         "system": "x86_64-linux",
-        "version": "0.5.1",
+        "version": "0.5.2",
         "_attr": "comfyui-workflow-mcp",
         "_repo": "knightfemale"
     },
@@ -799184,6 +799459,132 @@
         "system": "x86_64-linux",
         "version": "1.2304.79",
         "_attr": "jetbrains-maple-mono-nerd",
+        "_repo": "lwb-2021"
+    },
+    "nur.repos.lwb-2021.winc": {
+        "meta": {
+            "available": true,
+            "badPlatforms": [
+                {
+                    "abi": {
+                        "abi": "n32"
+                    },
+                    "cpu": {
+                        "bits": 64,
+                        "family": "mips"
+                    }
+                }
+            ],
+            "broken": false,
+            "description": "A desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once",
+            "homepage": "https://github.com/DEEIX-AI/Winc",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "winc",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "winc",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "GNU General Public License v3.0 only",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "gpl3Only",
+                "spdxId": "GPL-3.0-only",
+                "url": "https://spdx.org/licenses/GPL-3.0-only.html"
+            },
+            "mainProgram": "winc",
+            "maintainers": [],
+            "name": "winc-0.4.408",
+            "nonTeamMaintainers": [],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "i686-freebsd",
+                "x86_64-freebsd",
+                "x86_64-solaris",
+                "aarch64-linux",
+                "armv6l-linux",
+                "armv7l-linux",
+                "i686-linux",
+                "loongarch64-linux",
+                "powerpc-linux",
+                "powerpc64-linux",
+                "powerpc64le-linux",
+                "riscv64-linux",
+                "s390x-linux",
+                "x86_64-linux",
+                "aarch64-netbsd",
+                "armv7l-netbsd",
+                "i686-netbsd",
+                "powerpc-netbsd",
+                "x86_64-netbsd",
+                "i686-openbsd",
+                "x86_64-openbsd",
+                "i686-windows",
+                "x86_64-windows",
+                "armv5tel-linux",
+                "armv7a-linux",
+                "m68k-linux",
+                "mips-linux",
+                "mips64-linux",
+                "mipsel-linux",
+                "mips64el-linux",
+                "riscv32-linux",
+                "armv6l-netbsd",
+                "mipsel-netbsd",
+                "riscv64-netbsd",
+                "riscv32-none",
+                "x86_64-redox",
+                "wasm32-wasip1",
+                "x86_64-uefi"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/lwb-2021/pkgs/winc/default.nix#L51",
+            "problems": {
+                "maintainerless": {
+                    "kind": "maintainerless",
+                    "message": "This package has no declared maintainer, i.e. an empty `meta.maintainers` and `meta.teams` attribute."
+                }
+            },
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "winc-0.4.408",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "winc",
+        "system": "x86_64-linux",
+        "version": "0.4.408",
+        "_attr": "winc",
         "_repo": "lwb-2021"
     },
     "nur.repos.lxl66566.audio-loudness-batch-normalize": {
@@ -1547131,7 +1547532,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8252",
+            "changelog": "https://github.com/yetone/magpie/releases/tag/v0.1.8283",
             "description": "Manage models, providers, and accounts for AI coding agents in one place",
             "homepage": "https://github.com/yetone/magpie",
             "identifiers": {
@@ -1547188,7 +1547589,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/xyenon/pkgs/magpie/default.nix",
                 "line": 163
             },
-            "name": "magpie-0.1.8252",
+            "name": "magpie-0.1.8283",
             "nonTeamMaintainers": [
                 {
                     "email": "i@xyenon.bid",
@@ -1547232,14 +1547633,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "magpie-0.1.8252",
+        "name": "magpie-0.1.8283",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "magpie",
         "system": "x86_64-linux",
-        "version": "0.1.8252",
+        "version": "0.1.8283",
         "_attr": "magpie",
         "_repo": "xyenon"
     },
