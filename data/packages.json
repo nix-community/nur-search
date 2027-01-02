@@ -50213,7 +50213,7 @@
             },
             "mainProgram": "chatgpt",
             "maintainers": [],
-            "name": "chatgpt-26.1218.102019",
+            "name": "chatgpt-26.1218.151242",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -50231,14 +50231,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "chatgpt-26.1218.102019",
+        "name": "chatgpt-26.1218.151242",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "chatgpt",
         "system": "x86_64-linux",
-        "version": "26.1218.102019",
+        "version": "26.1218.151242",
         "_attr": "chatgpt",
         "_repo": "Sittymin"
     },
@@ -95330,6 +95330,99 @@
         "_attr": "pi-roam-tailnet",
         "_repo": "akshatagarwl"
     },
+    "nur.repos.akshatagarwl.pi-session-sync": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "Pi Roam plugin that keeps the sessions of two Pis the same, with its relay",
+            "homepage": "https://github.com/alessandrojcm/pi-session-sync",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "pi-session-sync",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "pi-session-sync",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "MIT License",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "mit",
+                "spdxId": "MIT",
+                "url": "https://spdx.org/licenses/MIT.html"
+            },
+            "mainProgram": "pi-session-sync-relay",
+            "maintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 5,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/akshatagarwl/pkgs/pi-session-sync/default.nix",
+                "line": 80
+            },
+            "name": "pi-session-sync-0.7.2",
+            "nonTeamMaintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/pi-session-sync/default.nix#L77",
+            "problems": {},
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "pi-session-sync-0.7.2",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "pi-session-sync",
+        "system": "x86_64-linux",
+        "version": "0.7.2",
+        "_attr": "pi-session-sync",
+        "_repo": "akshatagarwl"
+    },
     "nur.repos.akshatagarwl.pmat": {
         "meta": {
             "available": true,
@@ -96003,6 +96096,105 @@
         "system": "x86_64-linux",
         "version": "0.2.0",
         "_attr": "warnalyzer",
+        "_repo": "akshatagarwl"
+    },
+    "nur.repos.akshatagarwl.workerd": {
+        "meta": {
+            "available": true,
+            "broken": false,
+            "description": "JavaScript and WebAssembly runtime that powers Cloudflare Workers",
+            "homepage": "https://github.com/cloudflare/workerd",
+            "identifiers": {
+                "cpeParts": {
+                    "edition": "*",
+                    "language": "*",
+                    "other": "*",
+                    "part": "a",
+                    "product": "workerd",
+                    "sw_edition": "*",
+                    "target_hw": "*",
+                    "target_sw": "*"
+                },
+                "possibleCPEs": [],
+                "purlParts": {},
+                "purls": [],
+                "v1": {
+                    "cpeParts": {
+                        "edition": "*",
+                        "language": "*",
+                        "other": "*",
+                        "part": "a",
+                        "product": "workerd",
+                        "sw_edition": "*",
+                        "target_hw": "*",
+                        "target_sw": "*"
+                    },
+                    "possibleCPEs": [],
+                    "purls": []
+                }
+            },
+            "insecure": false,
+            "license": {
+                "deprecated": false,
+                "free": true,
+                "fullName": "Apache License 2.0",
+                "licenseType": "simple",
+                "redistributable": true,
+                "shortName": "asl20",
+                "spdxId": "Apache-2.0",
+                "url": "https://spdx.org/licenses/Apache-2.0.html"
+            },
+            "mainProgram": "workerd",
+            "maintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "maintainersPosition": {
+                "column": 7,
+                "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/akshatagarwl/pkgs/workerd/default.nix",
+                "line": 64
+            },
+            "name": "workerd-1.20261229.1",
+            "nonTeamMaintainers": [
+                {
+                    "email": "hey@akshat.dev",
+                    "github": "akshatagarwl",
+                    "githubId": 51334444,
+                    "name": "Akshat Agarwal"
+                }
+            ],
+            "outputsToInstall": [
+                "out"
+            ],
+            "platforms": [
+                "aarch64-darwin",
+                "aarch64-linux",
+                "x86_64-linux"
+            ],
+            "position": "https://github.com/nix-community/nur-combined/tree/main/repos/akshatagarwl/pkgs/workerd/default.nix#L61",
+            "problems": {},
+            "sourceProvenance": [
+                {
+                    "isSource": false,
+                    "shortName": "binaryNativeCode"
+                }
+            ],
+            "unfree": false,
+            "unsupported": false
+        },
+        "name": "workerd-1.20261229.1",
+        "outputName": "out",
+        "outputs": {
+            "out": null
+        },
+        "pname": "workerd",
+        "system": "x86_64-linux",
+        "version": "1.20261229.1",
+        "_attr": "workerd",
         "_repo": "akshatagarwl"
     },
     "nur.repos.alarsyo.grafanaDashboards.nginx": {
@@ -886316,7 +886508,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v1.0.3/CHANGELOG.md",
+            "changelog": "https://github.com/Ciao1019/ArcMD/blob/v1.0.4/CHANGELOG.md",
             "description": "Native Markdown editor with Arc-inspired design",
             "homepage": "https://arcmd.wl.do",
             "identifiers": {
@@ -886391,7 +886583,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/ar/arcmd/package.nix",
                 "line": 191
             },
-            "name": "arcmd-1.0.3",
+            "name": "arcmd-1.0.4",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -886441,14 +886633,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "arcmd-1.0.3",
+        "name": "arcmd-1.0.4",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "arcmd",
         "system": "x86_64-linux",
-        "version": "1.0.3",
+        "version": "1.0.4",
         "_attr": "arcmd",
         "_repo": "moraxyc"
     },
@@ -891172,7 +891364,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/me/meta-rules-dat/package.nix",
                 "line": 71
             },
-            "name": "meta-rules-dat-2027-01-01",
+            "name": "meta-rules-dat-2027-01-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -891195,7 +891387,7 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "meta-rules-dat-2027-01-01",
+        "name": "meta-rules-dat-2027-01-02",
         "outputName": "out",
         "outputs": {
             "dat": null,
@@ -891207,7 +891399,7 @@
         },
         "pname": "meta-rules-dat",
         "system": "x86_64-linux",
-        "version": "2027-01-01",
+        "version": "2027-01-02",
         "_attr": "meta-rules-dat",
         "_repo": "moraxyc"
     },
@@ -897871,7 +898063,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-client/package.nix",
                 "line": 77
             },
-            "name": "sunrise-client-0-unstable-2027-01-01",
+            "name": "sunrise-client-0-unstable-2027-01-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -897899,14 +898091,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-client-0-unstable-2027-01-01",
+        "name": "sunrise-client-0-unstable-2027-01-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-client",
         "system": "x86_64-linux",
-        "version": "0-unstable-2027-01-01",
+        "version": "0-unstable-2027-01-02",
         "_attr": "sunrise-client",
         "_repo": "moraxyc"
     },
@@ -897984,7 +898176,7 @@
                 "file": "/home/runner/work/nur-search/nur-search/nur-combined/repos/moraxyc/pkgs/by-name/su/sunrise-prepare/package.nix",
                 "line": 62
             },
-            "name": "sunrise-prepare-0-unstable-2027-01-01",
+            "name": "sunrise-prepare-0-unstable-2027-01-02",
             "nonTeamMaintainers": [
                 {
                     "email": "i@qaq.li",
@@ -898012,14 +898204,14 @@
             "unfree": true,
             "unsupported": false
         },
-        "name": "sunrise-prepare-0-unstable-2027-01-01",
+        "name": "sunrise-prepare-0-unstable-2027-01-02",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "sunrise-prepare",
         "system": "x86_64-linux",
-        "version": "0-unstable-2027-01-01",
+        "version": "0-unstable-2027-01-02",
         "_attr": "sunrise-prepare",
         "_repo": "moraxyc"
     },
@@ -1417553,7 +1417745,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.41",
+            "changelog": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.2.0",
             "description": "Proxy server providing OpenAI-compatible APIs for CLI models",
             "homepage": "https://github.com/router-for-me/CLIProxyAPI",
             "identifiers": {
@@ -1417598,7 +1417790,7 @@
             },
             "mainProgram": "cli-proxy-api",
             "maintainers": [],
-            "name": "cliproxyapi-8.1.41",
+            "name": "cliproxyapi-8.2.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1417660,14 +1417852,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "cliproxyapi-8.1.41",
+        "name": "cliproxyapi-8.2.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "cliproxyapi",
         "system": "x86_64-linux",
-        "version": "8.1.41",
+        "version": "8.2.0",
         "_attr": "cliproxyapi",
         "_repo": "trev"
     },
@@ -1421837,7 +1422029,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/opengrep/opengrep/releases/tag/v2.2.0",
+            "changelog": "https://github.com/opengrep/opengrep/releases/tag/v2.3.0",
             "description": "Static code analysis engine to find security issues in code",
             "homepage": "https://github.com/opengrep/opengrep",
             "identifiers": {
@@ -1421882,7 +1422074,7 @@
             },
             "mainProgram": "opengrep",
             "maintainers": [],
-            "name": "opengrep-2.2.0",
+            "name": "opengrep-2.3.0",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1421908,14 +1422100,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "opengrep-2.2.0",
+        "name": "opengrep-2.3.0",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "opengrep",
         "system": "x86_64-linux",
-        "version": "2.2.0",
+        "version": "2.3.0",
         "_attr": "opengrep",
         "_repo": "trev"
     },
@@ -1422772,7 +1422964,7 @@
         "meta": {
             "available": true,
             "broken": false,
-            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.60.0",
+            "changelog": "https://github.com/renovatebot/renovate/releases/tag/45.61.2",
             "description": "Cross-platform dependency automation, with a patch for nix",
             "homepage": "https://github.com/renovatebot/renovate",
             "identifiers": {
@@ -1422817,7 +1423009,7 @@
             },
             "mainProgram": "renovate",
             "maintainers": [],
-            "name": "renovate-45.60.0",
+            "name": "renovate-45.61.2",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1422855,14 +1423047,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "renovate-45.60.0",
+        "name": "renovate-45.61.2",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "renovate",
         "system": "x86_64-linux",
-        "version": "45.60.0",
+        "version": "45.61.2",
         "_attr": "renovate",
         "_repo": "trev"
     },
@@ -1424070,7 +1424262,7 @@
                 "url": "https://spdx.org/licenses/GPL-3.0-only.html"
             },
             "maintainers": [],
-            "name": "xdg-desktop-portal-luminous-0.1.23",
+            "name": "xdg-desktop-portal-luminous-0.1.24",
             "nonTeamMaintainers": [],
             "outputsToInstall": [
                 "out"
@@ -1424111,14 +1424303,14 @@
             "unfree": false,
             "unsupported": false
         },
-        "name": "xdg-desktop-portal-luminous-0.1.23",
+        "name": "xdg-desktop-portal-luminous-0.1.24",
         "outputName": "out",
         "outputs": {
             "out": null
         },
         "pname": "xdg-desktop-portal-luminous",
         "system": "x86_64-linux",
-        "version": "0.1.23",
+        "version": "0.1.24",
         "_attr": "xdg-desktop-portal-luminous",
         "_repo": "trev"
     },
